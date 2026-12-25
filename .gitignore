@@ -1,0 +1,26 @@
+# Godot 4 local caches and export credentials
+.godot/
+.godot.export_credentials.cfg
+export_credentials.cfg
+
+# .NET and IDE files
+[Bb]in/
+[Oo]bj/
+.vs/
+.idea/
+*.user
+*.suo
+
+# Local builds, saves and temporary files
+/build/
+/exports/
+/saves/
+*.sandworld
+*.blend[0-9]*
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
