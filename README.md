@@ -10,8 +10,8 @@
 
 ```bash
 git lfs install
-git clone https://github.com/Arturia-yun/sand.git
-cd sand
+git clone https://github.com/Arturia-yun/Sand.git
+cd Sand
 ```
 
 ## 两人协作
