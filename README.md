@@ -31,6 +31,10 @@ npm run dev
 
 ## 两人协作
 
+**美术开发**：按 [美术开发与提交规范](CONTRIBUTING.md) 在 `develop` 分支开发并直接推送到 `origin/develop`。资源目录与交付规格见 [美术资源清单](ART_ASSETS.md)。下面的 `main` 分支流程不适用于美术交付。
+
+### 其他工作
+
 开始一项工作前，先同步 `main` 并新建自己的分支。以下示例以修订方案为例。
 
 ```bash
