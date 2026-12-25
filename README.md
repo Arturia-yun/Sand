@@ -25,7 +25,7 @@ npm run dev
 
 打开终端输出的本地地址。左键拖动平移，右键拖动旋转或倾斜，滚轮缩放，点击「回到全图」复位。
 
-- `npm test`：运行地形自检。
+- `npm test`：运行源码旁的单元测试。
 - `npm run build`：构建静态文件到 `dist/`。
 - `npm run preview`：在本地预览构建产物。
 
@@ -53,3 +53,81 @@ git push -u origin HEAD
 ```
 
 在 GitHub 上向 `main` 提交 Pull Request，请另一人查看变更。开始修改同一个二进制模型前先沟通分工，避免两人同时编辑导致难以合并。
+
+## 项目结构
+
+以下是 v0.1 逐步完善后的目标结构，并非当前文件清单。未实现的模块和未交付的资源按需创建，不提交空目录。
+
+```text
+Sand/
+├── src/                         # 前端源代码
+│   ├── main.jsx                 # React 入口、WebGL 2 检查、动效偏好
+│   ├── App.jsx                  # 组合场景与界面，管理共享状态
+│   ├── style.css                # 全局样式
+│   │
+│   ├── scene/                   # 3D 场景、渲染与地表拾取
+│   │   ├── World.jsx            # 场景入口
+│   │   ├── CameraControls.jsx   # 相机控制
+│   │   ├── terrain.js           # 地形网格生成
+│   │   ├── terrain.test.js      # 地形测试
+│   │   ├── Markers.jsx          # 节点模型渲染
+│   │   └── lineTexture.js       # 贴地折线绘制与点击检测
+│   │
+│   ├── editor/                  # 编辑器业务逻辑
+│   │   ├── nodes.js             # 节点增删改
+│   │   ├── nodes.test.js
+│   │   ├── lines.js             # 折线编辑与草稿管理
+│   │   └── lines.test.js
+│   │
+│   └── ui/                      # React 界面
+│       ├── Toolbar.jsx          # 编辑工具栏
+│       ├── CameraToolbar.jsx    # 视角工具栏
+│       ├── NodePanel.jsx        # 节点属性面板
+│       └── HelpPanel.jsx        # 操作指南
+│
+├── public/
+│   └── assets/                  # 网页实际加载的资源
+│       ├── maps/
+│       │   └── default/
+│       │       ├── world-height.png
+│       │       └── world-color.webp
+│       ├── textures/
+│       │   ├── terrain/
+│       │   └── water/
+│       └── models/
+│           ├── vegetation/
+│           ├── rocks/
+│           └── markers/
+│
+├── art/                         # 美术源文件，不参与构建
+│   ├── concepts/                # 概念设计
+│   ├── maps/                    # PSD、KRA
+│   └── models/                  # Blender 工程
+│
+├── .github/                     # GitHub 协作配置
+├── .gitattributes               # Git LFS 配置
+├── .gitignore
+├── index.html
+├── package.json
+├── package-lock.json
+├── vite.config.js
+├── README.md                    # 项目介绍与目录规范
+├── V0.1.md                      # 当前版本开发计划
+├── PLAN.md                      # 长期规划（已归档）
+├── ART_ASSETS.md                # 美术资源规范
+└── CONTRIBUTING.md              # 协作与提交规范
+```
+
+### 新功能放在哪里
+
+`App.jsx` 用 React 状态连接两端：`scene/` 上报地图命中结果，`ui/` 上报用户操作，`editor/` 用普通 JavaScript 判断如何更新数据。场景和界面不互相调用，编辑规则不依赖 Three.js 或 DOM。
+
+| 开发阶段 | 文件与职责 |
+|---|---|
+| 预设地图 | `scene/terrain.js` 根据高度图生成网格。渲染与拾取共用这张网格；镜头控制需要独立维护时，再从 `World.jsx` 拆出 `CameraControls.jsx`。 |
+| 放置节点 | `scene/` 区分点击与拖动，提供三维交点；`editor/nodes.js` 管理节点名称和位置；`scene/Markers.jsx` 绘制标记；`ui/` 提供工具栏和编辑面板。 |
+| 贴地折线 | `editor/lines.js` 单独维护 UV 草稿，校验通过才提交，不引用节点 ID。`scene/lineTexture.js` 将 UV 转为纹理坐标，让绘制与点击检测共用同一条 `Path2D`。 |
+
+测试与实现同目录，命名为 `*.test.js`，例如 `editor/lines.test.js` 验证取消草稿不会删除已提交的线。浏览器验收按 [v0.1 任务清单](V0.1.md) 执行。资源子目录和命名以 [美术资源清单](ART_ASSETS.md) 为准。
+
+后续若支持多张地图，在 `public/assets/maps/<地图标识>/` 下增加资源，复用场景代码。若引入存档，再增加 `src/persistence/`，只读写地图标识和已提交的标注，不保存相机控件、网格或纹理对象。

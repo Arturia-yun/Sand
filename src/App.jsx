@@ -1,7 +1,7 @@
 import { useRef } from 'react'
 import { motion } from 'motion/react'
 import { CircleHelp, Focus, Map, Minus, MountainSnow, Plus } from 'lucide-react'
-import World from './World.jsx'
+import World from './scene/World.jsx'
 
 export default function App() {
   const controls = useRef(null)
