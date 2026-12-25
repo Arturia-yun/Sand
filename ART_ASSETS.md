@@ -2,7 +2,7 @@
 
 **第一批只交付两张图：`world-height.png` 和 `world-color.webp`。** 前者决定山有多高，后者决定地表长什么样。两张图对齐后，就可以在浏览器中验证节点落点和折线是否贴地。图标、控件和动效由前端实现，不需要美术切图。
 
-首版只有一张预设大陆，支持浏览、放置节点和画线。采用 JavaScript、React、Three.js、React Three Fiber、Motion 和 Lucide React。不制作自定义地图、国家与文明资产、AI 玩家、军队或模拟系统。
+首版只有一张预设大陆，支持浏览、放置节点和画线。地图由 React Three Fiber 和 Three.js 渲染，界面使用 React、Mantine、Lucide React 和 Motion。不制作自定义地图、国家与文明资产、AI 玩家、军队或模拟系统。
 
 ## 1. 视觉方向与交付顺序
 
@@ -91,10 +91,10 @@ P1、P2 不作为首版功能验收的前置条件。程序可以先用示例地
 |---|---|
 | 选择、平移、放节点、画线 | Lucide React：`MousePointer2`、`Hand`、`MapPin`、`PenTool` |
 | 编辑、删除、确认、取消 | `Pencil`、`Trash2`、`Check`、`X` |
-| 缩放、回到全图、全屏 | `ZoomIn`、`ZoomOut`、`Scan`、`Maximize` |
+| 缩放、俯视、回到全图、全屏 | `Minus`、`Plus`、`Map`、`Focus`、`Maximize` |
 | 撤销、重做、图层、设置 | `Undo2`、`Redo2`、`Layers`、`Settings` |
-| 工具栏、按钮、面板、输入框、弹窗、提示与节点名称 | React + HTML/CSS |
-| 悬停、按压、过渡与加载反馈 | Motion + CSS |
+| 工具栏、按钮、面板、输入框、弹窗、提示与节点名称 | Mantine Core + React，外观由 Mantine 主题与 CSS Modules 控制 |
+| 悬停、按压、过渡与加载反馈 | Mantine 组件状态与 Motion for React |
 | 默认节点、底座、选中光圈、放置预览 | Three.js / React Three Fiber 几何体与材质 |
 | 贴地折线、虚线预览、选中高亮、镜头过渡 | 前端按地图坐标绘制和控制 |
 

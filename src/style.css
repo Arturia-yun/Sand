@@ -1,87 +1,12 @@
-:root {
-  font-family: system-ui, 'Microsoft YaHei', sans-serif;
+body {
   color: #f6f6ec;
   background: #0d2a39;
-  --sand: #ffda96;
+}
+
+main {
+  height: 100dvh;
   --edge: clamp(16px, 3vw, 36px);
 }
 
-body { margin: 0; }
-main { height: 100dvh; }
 canvas { cursor: grab; }
 canvas:active { cursor: grabbing; }
-header, h1, button, .toolbar { display: flex; align-items: center; }
-header {
-  position: absolute;
-  inset: var(--edge) var(--edge) auto;
-  gap: 18px;
-  text-shadow: 0 1px 6px #00131c;
-  pointer-events: none;
-}
-
-h1 {
-  margin: 0;
-  gap: 10px;
-  font-size: 22px;
-  letter-spacing: 0.14em;
-}
-h1 svg { color: var(--sand); }
-header > span {
-  padding-left: 18px;
-  border-left: 1px solid #ffffff55;
-  font-size: 15px;
-  letter-spacing: 0.12em;
-}
-
-.toolbar, header button, aside {
-  background: #0c1f2aeb;
-  border: 1px solid #ffffff30;
-  box-shadow: 0 6px 24px #03172040;
-}
-button {
-  justify-content: center;
-  gap: 8px;
-  border: none;
-  border-radius: 9px;
-  min-width: 40px;
-  height: 40px;
-  padding: 0 12px;
-  background: transparent;
-  color: inherit;
-  font: 500 14px system-ui, 'Microsoft YaHei', sans-serif;
-  cursor: pointer;
-  transition: background 150ms;
-}
-button svg { width: 18px; height: 18px; }
-button:hover { background: #2c4653; }
-button:focus-visible { outline: 2px solid white; outline-offset: 2px; }
-header button { margin-left: auto; pointer-events: auto; }
-aside {
-  position: fixed;
-  inset: calc(var(--edge) + 50px) var(--edge) auto auto;
-  margin: 0;
-  border-radius: 12px;
-  padding: 6px 18px;
-  font-size: 14px;
-  color: inherit;
-}
-aside p { display: flex; justify-content: space-between; gap: 40px; }
-aside span { color: var(--sand); }
-.toolbar {
-  position: absolute;
-  inset: auto 0 var(--edge);
-  width: max-content;
-  margin: auto;
-  gap: 4px;
-  padding: 6px;
-  border-radius: 15px;
-}
-.reset { background: var(--sand); color: #182d36; font-weight: 600; }
-.reset:hover { background: #ffe5b7; }
-
-@media (max-width: 480px) {
-  h1 { font-size: 17px; gap: 6px; }
-  header { gap: 10px; }
-  header > span { padding-left: 10px; font-size: 13px; }
-  button { padding: 0 8px; gap: 5px; }
-}

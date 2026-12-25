@@ -1,0 +1,71 @@
+.header, .header h1 {
+  display: flex;
+  align-items: center;
+}
+
+.header {
+  position: absolute;
+  inset: var(--edge) var(--edge) auto;
+  gap: 18px;
+  text-shadow: 0 1px 6px #00131c;
+  pointer-events: none;
+}
+
+.header h1 {
+  margin: 0;
+  gap: 10px;
+  font-size: 22px;
+  letter-spacing: 0.14em;
+}
+
+.header > span {
+  padding-left: 18px;
+  border-left: 1px solid #ffffff55;
+  font-size: 15px;
+  letter-spacing: 0.12em;
+}
+
+.toolbar, .help, .guide {
+  background: #0c1f2aeb;
+  border: 1px solid #ffffff30;
+  box-shadow: 0 6px 24px #03172040;
+}
+
+.help, .toolbar button {
+  height: 40px;
+  padding-inline: 12px;
+}
+
+.help {
+  margin-left: auto;
+  pointer-events: auto;
+  color: inherit;
+}
+.help:hover { background: #2c4653; }
+
+.guide {
+  display: grid;
+  grid-template-columns: auto auto;
+  gap: 12px 40px;
+  font-size: var(--mantine-font-size-sm);
+}
+
+.header h1 svg, .guide span:nth-child(even) { color: var(--mantine-primary-color-filled); }
+
+.toolbar svg { flex-shrink: 0; }
+
+.toolbar {
+  position: absolute;
+  inset: auto 0 var(--edge);
+  width: max-content;
+  margin: auto;
+  padding: 6px;
+  border-radius: 15px;
+}
+
+@media (max-width: 480px) {
+  .header h1 { font-size: 17px; gap: 6px; }
+  .header { gap: 10px; }
+  .header > span { padding-left: 10px; font-size: 13px; }
+  .help, .toolbar button { padding-inline: 8px; }
+}

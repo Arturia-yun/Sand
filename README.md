@@ -16,7 +16,7 @@ cd Sand
 
 ## 本地开发
 
-使用 JavaScript（JSX）、React、Vite、React Three Fiber（Three.js）和 Motion for React。需要 Node.js 20.19+ 或 22.12+，以及支持 WebGL 2 的浏览器。
+项目使用 JavaScript（JSX）、React 和 Vite 构建，3D 场景使用 React Three Fiber 和 Three.js。需要 Node.js 20.19+ 或 22.12+，以及支持 WebGL 2 的浏览器。
 
 ```bash
 npm ci
@@ -28,6 +28,13 @@ npm run dev
 - `npm test`：运行源码旁的单元测试。
 - `npm run build`：构建静态文件到 `dist/`。
 - `npm run preview`：在本地预览构建产物。
+
+### 界面开发
+
+- **通用控件**使用 Mantine Core（`@mantine/core`）。例如，视角工具栏用 `Group`、`ActionIcon` 和 `Button`，操作指南用 `Popover`。图标使用 Lucide React，纯图标按钮需提供中文 `aria-label`。
+- **界面交互**使用 Mantine Hooks（`@mantine/hooks`）管理开关和快捷键。操作指南打开时按 `Esc` 可关闭。地图编辑规则仍由 React 状态和普通 JavaScript 管理。
+- **主题与样式**：`src/main.jsx` 引入 Mantine 样式并挂载 `MantineProvider`。主色、字体和圆角在 `src/ui/theme.js` 统一配置；地图浮层布局写在同目录的 `*.module.css`，页面和画布的全局样式留在 `src/style.css`。
+- **动效**：工具栏入场和按钮按压使用 Motion for React。Mantine 和 Motion 均尊重系统的「减少动态效果」设置。
 
 ## 两人协作
 
@@ -79,7 +86,9 @@ Sand/
 │   │   ├── lines.js             # 折线编辑与草稿管理
 │   │   └── lines.test.js
 │   │
-│   └── ui/                      # React 界面
+│   └── ui/                      # React + Mantine 界面
+│       ├── theme.js             # Mantine 深色主题与沙金色板
+│       ├── MapOverlay.module.css # 地图标题、操作指南与工具栏布局
 │       ├── Toolbar.jsx          # 编辑工具栏
 │       ├── CameraToolbar.jsx    # 视角工具栏
 │       ├── NodePanel.jsx        # 节点属性面板
