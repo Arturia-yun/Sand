@@ -1,3 +1,7 @@
+# Web frontend
+node_modules/
+/dist/
+
 # Godot 4 local caches and export credentials
 .godot/
 .godot.export_credentials.cfg

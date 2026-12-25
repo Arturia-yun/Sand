@@ -1,8 +1,8 @@
 # Sand · 架空世界地图沙盘
 
-在一片可编辑的 3D 大陆上绘制国界、建立城镇和国家，观察并干预世界的演变。
+当前脚手架提供一张可平移、旋转、缩放的 3D 示例地图「雾岬群岛」。节点和贴地折线是 v0.1 的后续任务。
 
-项目处于方案阶段。详见 [完整技术方案](PLAN.md)。当前仓库只有文档和协作配置，尚无可运行的 Godot 工程。
+开发以 [v0.1 任务清单与技术选型](V0.1.md) 为准。[原始方案](PLAN.md) 保留作长期玩法参考。
 
 ## 首次加入
 
@@ -13,6 +13,21 @@ git lfs install
 git clone https://github.com/Arturia-yun/Sand.git
 cd Sand
 ```
+
+## 本地开发
+
+使用 JavaScript（JSX）、React、Vite、React Three Fiber（Three.js）和 Motion for React。需要 Node.js 20.19+ 或 22.12+，以及支持 WebGL 2 的浏览器。
+
+```bash
+npm ci
+npm run dev
+```
+
+打开终端输出的本地地址。左键拖动平移，右键拖动旋转或倾斜，滚轮缩放，点击「回到全图」复位。
+
+- `npm test`：运行地形自检。
+- `npm run build`：构建静态文件到 `dist/`。
+- `npm run preview`：在本地预览构建产物。
 
 ## 两人协作
 
