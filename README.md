@@ -25,7 +25,7 @@ npm run dev
 
 打开终端输出的本地地址。左键拖动平移，右键拖动旋转或倾斜，滚轮缩放，点击「回到全图」复位。
 
-- `npm test`：运行源码旁的单元测试。
+- `npm test` 运行 `tests/` 下的单元测试。
 - `npm run build`：构建静态文件到 `dist/`。
 - `npm run preview`：在本地预览构建产物。
 
@@ -76,15 +76,13 @@ Sand/
 │   │   ├── World.jsx            # 场景入口
 │   │   ├── CameraControls.jsx   # 相机控制
 │   │   ├── terrain.js           # 地形网格生成
-│   │   ├── terrain.test.js      # 地形测试
+│   │   ├── surfacePicking.js    # 地表拾取与坐标转换
 │   │   ├── Markers.jsx          # 节点模型渲染
 │   │   └── lineTexture.js       # 贴地折线绘制与点击检测
 │   │
 │   ├── editor/                  # 编辑器业务逻辑
 │   │   ├── nodes.js             # 节点增删改
-│   │   ├── nodes.test.js
-│   │   ├── lines.js             # 折线编辑与草稿管理
-│   │   └── lines.test.js
+│   │   └── lines.js             # 折线编辑与草稿管理
 │   │
 │   └── ui/                      # React + Mantine 界面
 │       ├── theme.js             # Mantine 深色主题与沙金色板
@@ -93,6 +91,14 @@ Sand/
 │       ├── CameraToolbar.jsx    # 视角工具栏
 │       ├── NodePanel.jsx        # 节点属性面板
 │       └── HelpPanel.jsx        # 操作指南
+│
+├── tests/                       # 单元测试，目录结构与 src/ 对应
+│   ├── scene/
+│   │   ├── terrain.test.js
+│   │   └── surfacePicking.test.js
+│   └── editor/
+│       ├── nodes.test.js
+│       └── lines.test.js
 │
 ├── public/
 │   └── assets/                  # 网页实际加载的资源
@@ -137,6 +143,6 @@ Sand/
 | 放置节点 | `scene/` 区分点击与拖动，提供三维交点；`editor/nodes.js` 管理节点名称和位置；`scene/Markers.jsx` 绘制标记；`ui/` 提供工具栏和编辑面板。 |
 | 贴地折线 | `editor/lines.js` 单独维护 UV 草稿，校验通过才提交，不引用节点 ID。`scene/lineTexture.js` 将 UV 转为纹理坐标，让绘制与点击检测共用同一条 `Path2D`。 |
 
-测试与实现同目录，命名为 `*.test.js`，例如 `editor/lines.test.js` 验证取消草稿不会删除已提交的线。浏览器验收按 [v0.1 任务清单](V0.1.md) 执行。资源子目录和命名以 [美术资源清单](ART_ASSETS.md) 为准。
+单元测试统一放在项目根目录的 `tests/` 下，子目录与 `src/` 保持一致，文件命名为 `*.test.js`。例如，`src/scene/terrain.js` 的测试放在 `tests/scene/terrain.test.js`。浏览器验收按 [v0.1 任务清单](V0.1.md) 执行。资源子目录和命名以 [美术资源清单](ART_ASSETS.md) 为准。
 
 后续若支持多张地图，在 `public/assets/maps/<地图标识>/` 下增加资源，复用场景代码。若引入存档，再增加 `src/persistence/`，只读写地图标识和已提交的标注，不保存相机控件、网格或纹理对象。

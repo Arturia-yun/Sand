@@ -1,6 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { createTerrain } from './terrain.js'
+import { createTerrain } from '../../src/scene/terrain.js'
 
 test('预设地形包含海面和山峰，地图边缘均为深海', () => {
   const terrain = createTerrain()
