@@ -20,6 +20,8 @@ export default function HelpPanel() {
         <span>平移地图</span><span>左键拖动</span>
         <span>旋转与倾斜</span><span>右键拖动</span>
         <span>缩放地图</span><span>滚动滚轮</span>
+        <span>左下比例尺</span><span>水平方向地面距离</span>
+        <small className={styles.source}>日本地形采用现代高程，山体高度已夸张。<br />Mapzen · USGS · NOAA · Natural Earth</small>
       </Popover.Dropdown>
     </Popover>
   )

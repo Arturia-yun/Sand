@@ -1,10 +1,11 @@
-import { useEffectEvent, useLayoutEffect, useMemo, useRef } from 'react'
+import { useEffect, useEffectEvent, useLayoutEffect, useRef } from 'react'
 import { Canvas, useThree } from '@react-three/fiber'
 import { MapControls } from 'three/addons/controls/MapControls.js'
 import { bindSurfaceEvents } from './surfaceEvents.js'
-import { createTerrain, ocean } from './terrain.js'
+import { kmPerUnit } from './maps.js'
+import { ocean } from './terrain.js'
 
-function CameraControls({ controls, terrainMesh, onSurfaceClick, onSurfaceHover }) {
+function CameraControls({ controls, terrainMesh, preset, onZoom, onSurfaceClick, onSurfaceHover }) {
   const { camera, gl, size, invalidate } = useThree()
   const click = useEffectEvent(hit => onSurfaceClick?.(hit))
   const hover = useEffectEvent(hit => onSurfaceHover?.(hit))
@@ -12,8 +13,10 @@ function CameraControls({ controls, terrainMesh, onSurfaceClick, onSurfaceHover 
   const needsHover = Boolean(onSurfaceHover)
 
   useLayoutEffect(() => {
-    const zoom = Math.min(size.width / 15, size.height / 9.5)
-    camera.position.set(1, 12, 13)
+    const width = preset.widthKm / kmPerUnit
+    const depth = preset.depthKm / kmPerUnit
+    const zoom = Math.min(size.width / width, size.height / depth) / 1.05
+    camera.position.set(0, width, width * 0.85)
     camera.zoom = zoom
     camera.updateProjectionMatrix()
 
@@ -21,16 +24,20 @@ function CameraControls({ controls, terrainMesh, onSurfaceClick, onSurfaceHover 
     map.minZoom = zoom * 0.65
     map.maxZoom = zoom * 6
     map.maxPolarAngle = Math.PI * 0.43
-    map.maxTargetRadius = 6
-    map.addEventListener('change', invalidate)
+    map.maxTargetRadius = Math.hypot(width, depth) / 2
+    function update() {
+      onZoom(camera.zoom)
+      invalidate()
+    }
+    map.addEventListener('change', update)
     controls.current = map
-    invalidate()
+    update()
     return () => {
-      map.removeEventListener('change', invalidate)
+      map.removeEventListener('change', update)
       map.dispose()
       controls.current = null
     }
-  }, [camera, gl, size.width, size.height, invalidate, controls])
+  }, [camera, gl, size.width, size.height, invalidate, controls, preset, onZoom])
 
   useLayoutEffect(() => {
     if (!needsClick && !needsHover) return
@@ -38,26 +45,30 @@ function CameraControls({ controls, terrainMesh, onSurfaceClick, onSurfaceHover 
       onClick: needsClick && click,
       onHover: needsHover && hover,
     })
-  }, [camera, gl, size.width, size.height, invalidate, controls, terrainMesh, needsClick, needsHover])
+  }, [camera, gl, size.width, size.height, invalidate, controls, preset, onZoom, terrainMesh, needsClick, needsHover])
 
   return null
 }
 
-export default function World({ controls, onSurfaceClick, onSurfaceHover }) {
-  const terrain = useMemo(createTerrain, [])
+export default function World({ controls, surface, onZoom, onSurfaceClick, onSurfaceHover }) {
+  const { preset, geometry, texture } = surface
   const terrainMesh = useRef(null)
+  useEffect(() => () => {
+    geometry.dispose()
+    texture?.dispose()
+  }, [geometry, texture])
 
   return (
     <Canvas orthographic flat frameloop="demand" dpr={[1, 2]}>
       <color attach="background" args={[ocean]} />
       <ambientLight intensity={1.1} />
       <directionalLight position={[-6, 5, -3]} intensity={3.42} />
-      <mesh ref={terrainMesh} geometry={terrain}>
-        <meshLambertMaterial vertexColors flatShading />
+      <mesh ref={terrainMesh} geometry={geometry}>
+        <meshLambertMaterial key={preset.id} map={texture ?? null} vertexColors={!texture} flatShading={!texture} />
       </mesh>
       <gridHelper args={[100, 100, '#b6e6e5', '#b6e6e5']} position-y={0.002}
         material-transparent material-opacity={0.065} />
-      <CameraControls controls={controls} terrainMesh={terrainMesh}
+      <CameraControls controls={controls} terrainMesh={terrainMesh} preset={preset} onZoom={onZoom}
         onSurfaceClick={onSurfaceClick} onSurfaceHover={onSurfaceHover} />
     </Canvas>
   )
