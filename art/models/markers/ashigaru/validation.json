@@ -1,0 +1,57 @@
+{
+  "revision": 4,
+  "grips": {
+    "L": {
+      "components": 377,
+      "skin_vertices": 24542,
+      "self_intersections": 0,
+      "open_edges": 0,
+      "shaft_clearance_mm": 0.0784,
+      "forearm_length_m": 0.23859
+    },
+    "R": {
+      "components": 381,
+      "skin_vertices": 24542,
+      "self_intersections": 0,
+      "open_edges": 0,
+      "shaft_clearance_mm": 0.0465,
+      "forearm_length_m": 0.22778
+    }
+  },
+  "trousers": {
+    "L": {
+      "vertices": 52608,
+      "self_intersections": 0,
+      "open_edges": 0,
+      "armour_intersections": 0,
+      "fabric_thickness_m": 0.00035,
+      "static_drape": true
+    },
+    "R": {
+      "vertices": 52608,
+      "self_intersections": 0,
+      "open_edges": 0,
+      "armour_intersections": 0,
+      "fabric_thickness_m": 0.00035,
+      "static_drape": true
+    },
+    "between_legs": 0
+  },
+  "models": {
+    "ashigaru": {
+      "triangles": 894150,
+      "bytes": 19556484,
+      "reimported": true
+    },
+    "ashigaru-map": {
+      "triangles": 22819,
+      "bytes": 430128,
+      "reimported": true
+    }
+  },
+  "master": {
+    "bytes": 5618808,
+    "meshes": 1698
+  },
+  "status": "passed"
+}

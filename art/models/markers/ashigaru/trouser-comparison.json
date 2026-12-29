@@ -1,0 +1,43 @@
+{
+  "revision": 4,
+  "unchanged_meshes": 1694,
+  "trousers": {
+    "L": {
+      "self_intersections": 0,
+      "nonmanifold_edges": 0,
+      "signed_volume_m3": 0.0001467916085885053,
+      "vertices": 52608,
+      "drape": "gravity settled, static bake",
+      "section_height_m": 0.6,
+      "before": {
+        "width_m": 0.19880294799804688,
+        "depth_m": 0.23604801297187805
+      },
+      "after": {
+        "width_m": 0.25583193823695183,
+        "depth_m": 0.24238867312669754
+      },
+      "outer_self_intersections": 0,
+      "armour_intersections": []
+    },
+    "R": {
+      "self_intersections": 0,
+      "nonmanifold_edges": 0,
+      "signed_volume_m3": 0.0001430475586644074,
+      "vertices": 52608,
+      "drape": "gravity settled, static bake",
+      "section_height_m": 0.55,
+      "before": {
+        "width_m": 0.21770403534173965,
+        "depth_m": 0.25220850855112076
+      },
+      "after": {
+        "width_m": 0.2447928488254547,
+        "depth_m": 0.23031388968229294
+      },
+      "outer_self_intersections": 0,
+      "armour_intersections": []
+    }
+  },
+  "between_legs": 0
+}
