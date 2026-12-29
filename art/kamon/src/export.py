@@ -1,4 +1,7 @@
-"""Rebuild all PNGs and the two offline catalogs. Requires Pillow and resvg-py."""
+"""Rebuild PNGs, atlas, offline catalog and regional indexes.
+
+Requires Pillow and resvg-py.
+"""
 from base64 import b64encode
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
@@ -169,11 +172,12 @@ def main():
             item['flagData'] = 'data:image/png;base64,' + b64encode(png).decode('ascii')
     data = json.dumps(items, ensure_ascii=False, separators=(',', ':'))
     (ROOT/'catalog.js').write_text('window.KAMON='+data+';\n', encoding='utf8')
-    koshin = [a for a in items if a['region'] == '甲信']
-    for item in koshin:
-        item.pop('maskData', None)
-        item.pop('flagData', None)
-    (ROOT/'koshin.json').write_text(json.dumps(koshin, ensure_ascii=False, indent=2)+'\n', encoding='utf8')
+    for region, stem in [('甲信','koshin'), ('关东','kanto')]:
+        subset = [a for a in items if a['region'] == region]
+        for item in subset:
+            item.pop('maskData', None)
+            item.pop('flagData', None)
+        (ROOT/(stem+'.json')).write_text(json.dumps(subset, ensure_ascii=False, indent=2)+'\n', encoding='utf8')
     print(len(items), 'designs,', len({a['clan'] for a in items}), 'families,', Counter(a['kind'] for a in items))
 
 

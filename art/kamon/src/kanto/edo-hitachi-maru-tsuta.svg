@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-550 -550 1100 1100" fill="black">
+<title>江户（常陆） · 丸に蔦</title>
+<circle r="452" fill="none" stroke="black" stroke-width="55"/><g transform="scale(.88)"><defs><mask id="ivy-veins" maskUnits="userSpaceOnUse" x="-520" y="-520" width="1040" height="1040"><rect x="-520" y="-520" width="1040" height="1040" fill="white"/><g fill="black" stroke="black"><path d="M0 309V-346 M0 171L-300-39 M0 171L300-39 M0 71L-181-212 M0 71L181-212 M-101 98L-277 115 M101 98L277 115" fill="none" stroke-width="12" stroke-linecap="round"/></g></mask></defs><g mask="url(#ivy-veins)"><path d="M0 349 C-40 251-150 201-225 181 L-211 113-335 139-303 49 L-406 31-333-40-389-91-291-106-304-196-217-170 L-194-266-119-224-85-328-29-284 0-407 29-284 L85-328 119-224 194-266 217-170 304-196 291-106 L389-91 333-40 406 31 303 49 335 139 211 113 L225 181C150 201 40 251 0 349Z" /></g></g>
+</svg>

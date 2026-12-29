@@ -1,0 +1,706 @@
+{
+  "checked": "2026-12-29",
+  "scope": "仅检查网址可访问性、页面标题和 HTML 锚点。成功响应不能证明历史归属。",
+  "sources": [
+    {
+      "url": "http://www2.harimaya.com/sengoku/bukemon/bk_otawa.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/bukemon/bk_otawa.html",
+      "bytes": 9972,
+      "contentType": "text/html",
+      "title": "武家の家紋＿大田原氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/an_naka.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/an_naka.html",
+      "bytes": 19624,
+      "contentType": "text/html",
+      "title": "武家家伝＿安中氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/as_nagao.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/as_nagao.html",
+      "bytes": 28786,
+      "contentType": "text/html",
+      "title": "武家家伝＿足利長尾氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/asino_k.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/asino_k.html",
+      "bytes": 16037,
+      "contentType": "text/html",
+      "title": "武家家伝＿蘆野氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/c_hara_k.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/c_hara_k.html",
+      "bytes": 14570,
+      "contentType": "text/html",
+      "title": "武家家伝＿下総原氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/daido_k.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/daido_k.html",
+      "bytes": 4868,
+      "contentType": "text/html",
+      "title": "武家家伝＿大道寺氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/daizyo_k.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/daizyo_k.html",
+      "bytes": 30416,
+      "contentType": "text/html",
+      "title": "武家家伝＿大掾氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/ed_toyam.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/ed_toyam.html",
+      "bytes": 31748,
+      "contentType": "text/html",
+      "title": "武家家伝＿武蔵遠山氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/edo_k.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/edo_k.html",
+      "bytes": 25753,
+      "contentType": "text/html",
+      "title": "武家家伝＿常陸江戸氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/f_oda.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/f_oda.html",
+      "bytes": 33528,
+      "contentType": "text/html",
+      "title": "武家家伝＿小田氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/h_mita.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/h_mita.html",
+      "bytes": 28638,
+      "contentType": "text/html",
+      "title": "武家家伝＿三田氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/haga_k.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/haga_k.html",
+      "bytes": 36959,
+      "contentType": "text/html",
+      "title": "武家家伝＿芳賀氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/hujita_k.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/hujita_k.html",
+      "bytes": 32733,
+      "contentType": "text/html",
+      "title": "武家家伝＿藤田氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/iwama_k.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/iwama_k.html",
+      "bytes": 24407,
+      "contentType": "text/html",
+      "title": "武家家伝＿岩松氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/k_take_k.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/k_take_k.html",
+      "bytes": 35998,
+      "contentType": "text/html",
+      "title": "武家家伝＿上総 武田氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/kasahara.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/kasahara.html",
+      "bytes": 7563,
+      "contentType": "text/html",
+      "title": "武家家伝＿笠原氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/kasama_k.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/kasama_k.html",
+      "bytes": 18559,
+      "contentType": "text/html",
+      "title": "武家家伝＿笠間氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/kasika_k_dj.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/kasika_k_dj.html",
+      "bytes": 5098,
+      "contentType": "text/html",
+      "title": "武家家伝＿足利氏(鎌倉公方)"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/kira_k.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/kira_k.html",
+      "bytes": 30434,
+      "contentType": "text/html",
+      "title": "武家家伝＿吉良氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/kz_sakai.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/kz_sakai.html",
+      "bytes": 31273,
+      "contentType": "text/html",
+      "title": "武家家伝＿上総酒井氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/mak_toki.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/mak_toki.html",
+      "bytes": 20135,
+      "contentType": "text/html",
+      "title": "武家家伝＿万喜土岐氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/makabe_k.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/makabe_k.html",
+      "bytes": 19502,
+      "contentType": "text/html",
+      "title": "武家家伝＿真壁氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/mamiya_k.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/mamiya_k.html",
+      "bytes": 15543,
+      "contentType": "text/html",
+      "title": "武家家伝＿間宮氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/masaki_k.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/masaki_k.html",
+      "bytes": 27456,
+      "contentType": "text/html",
+      "title": "武家家伝＿正木氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/masiko_k.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/masiko_k.html",
+      "bytes": 22849,
+      "contentType": "text/html",
+      "title": "武家家伝＿益子氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/matuda.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/matuda.html",
+      "bytes": 24073,
+      "contentType": "text/html",
+      "title": "武家家伝＿松田氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/mibu_k.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/mibu_k.html",
+      "bytes": 13678,
+      "contentType": "text/html",
+      "title": "武家家伝＿壬生氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/minaga_k.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/minaga_k.html",
+      "bytes": 24731,
+      "contentType": "text/html",
+      "title": "武家家伝＿皆川氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/miura_k.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/miura_k.html",
+      "bytes": 30856,
+      "contentType": "text/html",
+      "title": "武家家伝＿三浦氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/mizuya_k.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/mizuya_k.html",
+      "bytes": 22843,
+      "contentType": "text/html",
+      "title": "武家家伝＿水谷氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/motegi.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/motegi.html",
+      "bytes": 32035,
+      "contentType": "text/html",
+      "title": "武家家伝＿茂木氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/nagano_z.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/nagano_z.html",
+      "bytes": 28612,
+      "contentType": "text/html",
+      "title": "武家家伝＿上州長野氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/narita_k.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/narita_k.html",
+      "bytes": 31503,
+      "contentType": "text/html",
+      "title": "武家家伝＿成田氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/nasu_k.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/nasu_k.html",
+      "bytes": 31793,
+      "contentType": "text/html",
+      "title": "武家家伝＿那須氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/numata_k.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/numata_k.html",
+      "bytes": 16512,
+      "contentType": "text/html",
+      "title": "武家家伝＿沼田氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/o_uesugi.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/o_uesugi.html",
+      "bytes": 25869,
+      "contentType": "text/html",
+      "title": "武家家伝＿扇谷上杉氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/obata_k.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/obata_k.html",
+      "bytes": 25498,
+      "contentType": "text/html",
+      "title": "武家家伝＿小幡氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/oisi_k.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/oisi_k.html",
+      "bytes": 29510,
+      "contentType": "text/html",
+      "title": "武家家伝＿大石氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/omori_k.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/omori_k.html",
+      "bytes": 34372,
+      "contentType": "text/html",
+      "title": "武家家伝＿大森氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/onozaki.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/onozaki.html",
+      "bytes": 11359,
+      "contentType": "text/html",
+      "title": "武家家伝＿小野崎氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/ota_k.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/ota_k.html",
+      "bytes": 28789,
+      "contentType": "text/html",
+      "title": "武家家伝＿太田氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/otawa_k.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/otawa_k.html",
+      "bytes": 25253,
+      "contentType": "text/html",
+      "title": "武家家伝＿大田原氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/oyama.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/oyama.html",
+      "bytes": 41410,
+      "contentType": "text/html",
+      "title": "武家家伝＿小山氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/ozeki_k.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/ozeki_k.html",
+      "bytes": 26197,
+      "contentType": "text/html",
+      "title": "武家家伝＿大関氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/sano_k.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/sano_k.html",
+      "bytes": 34082,
+      "contentType": "text/html",
+      "title": "武家家伝＿佐野氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/satomi.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/satomi.html",
+      "bytes": 40332,
+      "contentType": "text/html",
+      "title": "武家家伝＿里見氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/sen_bon.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/sen_bon.html",
+      "bytes": 18118,
+      "contentType": "text/html",
+      "title": "武家家伝＿千本氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/sim_huku.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/sim_huku.html",
+      "bytes": 15456,
+      "contentType": "text/html",
+      "title": "武家家伝＿下野福原氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/sisido_hit.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/sisido_hit.html",
+      "bytes": 22195,
+      "contentType": "text/html",
+      "title": "武家家伝＿宍戸氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/sr_nagao.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/sr_nagao.html",
+      "bytes": 39587,
+      "contentType": "text/html",
+      "title": "武家家伝＿白井長尾氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/tagaya_k.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/tagaya_k.html",
+      "bytes": 31678,
+      "contentType": "text/html",
+      "title": "武家家伝＿多賀谷氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/takagi_k.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/takagi_k.html",
+      "bytes": 30244,
+      "contentType": "text/html",
+      "title": "武家家伝＿高城氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/tosima_k.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/tosima_k.html",
+      "bytes": 18698,
+      "contentType": "text/html",
+      "title": "武家家伝＿豊島氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/tuk_naito.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/tuk_naito.html",
+      "bytes": 12493,
+      "contentType": "text/html",
+      "title": "武家家伝＿津久井内藤氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/ut_sioya.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/ut_sioya.html",
+      "bytes": 6294,
+      "contentType": "text/html",
+      "title": "武家家伝＿塩谷氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/wada_ue.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/wada_ue.html",
+      "bytes": 27403,
+      "contentType": "text/html",
+      "title": "武家家伝＿上州和田氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/y_uesugi.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/y_uesugi.html",
+      "bytes": 30327,
+      "contentType": "text/html",
+      "title": "武家家伝＿山内上杉氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/yanada_k.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/yanada_k.html",
+      "bytes": 19103,
+      "contentType": "text/html",
+      "title": "武家家伝＿簗田氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/yuki.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/yuki.html",
+      "bytes": 36413,
+      "contentType": "text/html",
+      "title": "武家家伝＿結城氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/yura_k.html",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/yura_k.html",
+      "bytes": 35890,
+      "contentType": "text/html",
+      "title": "武家家伝＿由良氏"
+    },
+    {
+      "url": "https://irohakamon.com/sengoku/#daidoujimasashige",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "https://irohakamon.com/sengoku/",
+      "bytes": 415165,
+      "contentType": "text/html; charset=UTF-8",
+      "title": "戦国武将家紋一覧（807名の戦国武将）：家紋いろは",
+      "fragmentFound": true
+    },
+    {
+      "url": "https://irohakamon.com/sengoku/#masakitokishige",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "https://irohakamon.com/sengoku/",
+      "bytes": 415165,
+      "contentType": "text/html; charset=UTF-8",
+      "title": "戦国武将家紋一覧（807名の戦国武将）：家紋いろは",
+      "fragmentFound": true
+    },
+    {
+      "url": "https://irohakamon.com/sengoku/#matsudanorihide",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "https://irohakamon.com/sengoku/",
+      "bytes": 415165,
+      "contentType": "text/html; charset=UTF-8",
+      "title": "戦国武将家紋一覧（807名の戦国武将）：家紋いろは",
+      "fragmentFound": true
+    },
+    {
+      "url": "https://irohakamon.com/sengoku/#mibutsunakatsu",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "https://irohakamon.com/sengoku/",
+      "bytes": 415165,
+      "contentType": "text/html; charset=UTF-8",
+      "title": "戦国武将家紋一覧（807名の戦国武将）：家紋いろは",
+      "fragmentFound": true
+    },
+    {
+      "url": "https://irohakamon.com/sengoku/#motegiharuyoshi",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "https://irohakamon.com/sengoku/",
+      "bytes": 415165,
+      "contentType": "text/html; charset=UTF-8",
+      "title": "戦国武将家紋一覧（807名の戦国武将）：家紋いろは",
+      "fragmentFound": true
+    },
+    {
+      "url": "https://irohakamon.com/sengoku/#naganoyoshimasa",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "https://irohakamon.com/sengoku/",
+      "bytes": 415165,
+      "contentType": "text/html; charset=UTF-8",
+      "title": "戦国武将家紋一覧（807名の戦国武将）：家紋いろは",
+      "fragmentFound": true
+    },
+    {
+      "url": "https://irohakamon.com/sengoku/#odaujiharu",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "https://irohakamon.com/sengoku/",
+      "bytes": 415165,
+      "contentType": "text/html; charset=UTF-8",
+      "title": "戦国武将家紋一覧（807名の戦国武将）：家紋いろは",
+      "fragmentFound": true
+    },
+    {
+      "url": "https://irohakamon.com/sengoku/#ootawaraharukiyo",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "https://irohakamon.com/sengoku/",
+      "bytes": 415165,
+      "contentType": "text/html; charset=UTF-8",
+      "title": "戦国武将家紋一覧（807名の戦国武将）：家紋いろは",
+      "fragmentFound": true
+    },
+    {
+      "url": "https://irohakamon.com/sengoku/#sanofusatsuna",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "https://irohakamon.com/sengoku/",
+      "bytes": 415165,
+      "contentType": "text/html; charset=UTF-8",
+      "title": "戦国武将家紋一覧（807名の戦国武将）：家紋いろは",
+      "fragmentFound": true
+    },
+    {
+      "url": "https://irohakamon.com/sengoku/#satomiyoshitaka",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "https://irohakamon.com/sengoku/",
+      "bytes": 415165,
+      "contentType": "text/html; charset=UTF-8",
+      "title": "戦国武将家紋一覧（807名の戦国武将）：家紋いろは",
+      "fragmentFound": true
+    },
+    {
+      "url": "https://irohakamon.com/sengoku/#tagayamasatsune",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "https://irohakamon.com/sengoku/",
+      "bytes": 415165,
+      "contentType": "text/html; charset=UTF-8",
+      "title": "戦国武将家紋一覧（807名の戦国武将）：家紋いろは",
+      "fragmentFound": true
+    },
+    {
+      "url": "https://irohakamon.com/sengoku/#takagitanetoki",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "https://irohakamon.com/sengoku/",
+      "bytes": 415165,
+      "contentType": "text/html; charset=UTF-8",
+      "title": "戦国武将家紋一覧（807名の戦国武将）：家紋いろは",
+      "fragmentFound": true
+    },
+    {
+      "url": "https://irohakamon.com/sengoku/#yurakunishige",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "https://irohakamon.com/sengoku/",
+      "bytes": 415165,
+      "contentType": "text/html; charset=UTF-8",
+      "title": "戦国武将家紋一覧（807名の戦国武将）：家紋いろは",
+      "fragmentFound": true
+    },
+    {
+      "url": "https://irohakamon.com/sengoku/#yuukiharutomo",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "https://irohakamon.com/sengoku/",
+      "bytes": 415165,
+      "contentType": "text/html; charset=UTF-8",
+      "title": "戦国武将家紋一覧（807名の戦国武将）：家紋いろは",
+      "fragmentFound": true
+    },
+    {
+      "url": "https://www.lib.pref.saitama.jp/reference/docs/4cdbbb1513ac5b9e3f8e55e168906e67.pdf#page=12",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "https://www.lib.pref.saitama.jp/reference/docs/4cdbbb1513ac5b9e3f8e55e168906e67.pdf",
+      "bytes": 1526294,
+      "contentType": "application/pdf",
+      "fragmentCheck": "PDF page reference"
+    },
+    {
+      "url": "https://www.sanadahoumotsukan.com/up_images/bok/bok_6ca53b20.pdf#page=2",
+      "checked": "2026-12-29",
+      "status": 200,
+      "finalUrl": "https://www.sanadahoumotsukan.com/up_images/bok/bok_6ca53b20.pdf",
+      "bytes": 2810472,
+      "contentType": "application/pdf",
+      "fragmentCheck": "PDF page reference"
+    }
+  ],
+  "uniquePageCount": 63,
+  "historicalReview": "逐款归属、传承、用途和局限见 notes.json 的 note、evidenceNote、sourceNotes。此记录只保留访问结果及页面标题，未复制网页正文或图片。"
+}

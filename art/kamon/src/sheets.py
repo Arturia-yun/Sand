@@ -1,4 +1,4 @@
-"""Generate both labeled preview sheets. Select Chinese TTF/TTC fonts with --regular and --bold."""
+"""Generate labeled preview sheets. Select Chinese fonts with --regular and --bold."""
 import argparse
 import json
 from pathlib import Path
@@ -6,6 +6,13 @@ from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parents[1]
 FONT = Path('C:/Windows/Fonts')
+
+
+def fitted_font(font, text, width):
+    left, _, right, _ = font.getbbox(text)
+    if right-left <= width:
+        return font
+    return font.font_variant(size=max(16, int(font.size*width/(right-left))))
 
 
 def sheet(items, flags, fonts, filename=None, title=None, subtitle=None):
@@ -29,8 +36,8 @@ def sheet(items, flags, fonts, filename=None, title=None, subtitle=None):
         label = item['clan']+'家'
         if not flags:
             label = (item['province'] if filename else item['region'])+'  /  '+label
-        draw.text((x+w//2,y+h-89),label,font=fonts['label'],fill='#903829',anchor='mm')
-        draw.text((x+w//2,y+h-46),item['zh'],font=fonts['caption'],fill='#182d2b',anchor='mm')
+        draw.text((x+w//2,y+h-89),label,font=fitted_font(fonts['label'],label,w-24),fill='#903829',anchor='mm')
+        draw.text((x+w//2,y+h-46),item['zh'],font=fitted_font(fonts['caption'],item['zh'],w-24),fill='#182d2b',anchor='mm')
         if i%cols:
             draw.line((x,y+40,x,y+h-35),fill='#d2c9b6')
     page.save(ROOT / (filename or ('flags.png' if flags else 'crests.png')))
@@ -47,6 +54,8 @@ if __name__ == '__main__':
     sheet([a for a in items if a['kind']!='banner'],False,fonts)
     sheet([a for a in items if a['region']=='甲信' and a['kind']!='banner'],False,fonts,
           'koshin.png', '甲信家纹', '甲斐与信浓  ·  国人、一门及家臣')
+    sheet([a for a in items if a['region']=='关东' and a['kind']!='banner'],False,fonts,
+          'kanto.png', '关东家纹', '关东八国  ·  大名、国人与家臣')
     flags = []
     for a in items:
         if a['kind']=='banner':

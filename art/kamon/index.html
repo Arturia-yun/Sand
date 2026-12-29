@@ -270,8 +270,14 @@
   const regions = unique(all.map(item => item.region));
   const normalize = value => value.normalize('NFKC').toLowerCase().trim()
     .replace(/[毗比]沙/g,'毘沙').replace(/門/g,'门').replace(/龍/g,'龙').replace(/紋/g,'纹')
-    .replace(/信濃|信州/g,'信浓').replace(/甲州/g,'甲斐').replace(/国人[众眾衆]/g,'国人');
-  const aliases = {'uesugi-bi':'比沙门天旗 毘旗 毗旗', 'takeda-mukade':'百足の旗 蜈蚣旗'};
+    .replace(/信濃|信州/g,'信浓').replace(/甲州/g,'甲斐').replace(/国人[众眾衆]/g,'国人')
+    .replace(/關東|関東/g,'关东').replace(/武蔵|武州/g,'武藏').replace(/相州/g,'相模')
+    .replace(/上総/g,'上总').replace(/下総/g,'下总').replace(/常陸|常州/g,'常陆')
+    .replace(/上州/g,'上野').replace(/野州/g,'下野').replace(/蘆野/g,'芦野')
+    .replace(/那須/g,'那须').replace(/大関/g,'大关').replace(/佐竹家中/g,'佐竹 家臣')
+    .replace(/北条家中|北條家中/g,'后北条 家臣').replace(/後北条|北條/g,'后北条');
+  const aliases = {'uesugi-bi':'比沙门天旗 毘旗 毗旗', 'takeda-mukade':'百足の旗 蜈蚣旗',
+    'hojo-tsunanari-hachiman':'地黄八幡 黄八幡 北条纲成 北条綱成'};
   const japanese = {伊达:'伊達',后北条:'後北条',宇都宫:'宇都宮',千叶:'千葉',织田:'織田',德川:'徳川',丰臣:'豊臣',
     长宗我部:'長宗我部',能岛村上:'能島村上',岛津:'島津',龙造寺:'龍造寺'};
   const terms = new Map(all.map(item => [item, normalize([item.region, item.clan+'家', item.province,

@@ -1,0 +1,5076 @@
+[
+  {
+    "id": "hojo-mitsuuroko",
+    "clan": "后北条",
+    "region": "关东",
+    "province": "相模",
+    "name": "三つ鱗（北条鱗）",
+    "zh": "三鳞",
+    "kind": "main",
+    "note": "小田原后北条氏的三鳞纹，采用略扁的等腰三角。小田原市所引《北条五代记》记载氏康曾用三鳞大方旗。",
+    "sources": [
+      "https://www.city.odawara.kanagawa.jp/kanko/hojo/p17445.html"
+    ],
+    "credit": "原创几何重绘",
+    "clanJa": "後北条",
+    "base": "相模·小田原城",
+    "roles": [
+      "大名"
+    ],
+    "affiliations": [
+      "后北条"
+    ],
+    "people": [
+      "北条氏纲",
+      "北条氏康",
+      "北条氏政",
+      "北条氏直",
+      "北条纲成"
+    ],
+    "ink": "#ebc983",
+    "field": "#213958",
+    "colorNote": "游戏配色。未指定固定旗色，底色与纹色均可替换。",
+    "source": "src/east/hojo-mitsuuroko.svg",
+    "black": "02-关东/后北条家/hojo-mitsuuroko.black.png",
+    "white": "02-关东/后北条家/hojo-mitsuuroko.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/后北条家/hojo-mitsuuroko.color.png",
+    "atlasRect": [
+      1792,
+      0,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "hojo-mu",
+    "clan": "后北条",
+    "region": "关东",
+    "province": "相模",
+    "zh": "氏直「无」字旗",
+    "name": "北条氏直「無」字旗",
+    "kind": "banner",
+    "note": "小田原市收录的《北条五代记》逸闻记载氏直以「無」字为标志。字形为重新书写。",
+    "sources": [
+      "https://www.city.odawara.kanagawa.jp/kanko/hojo/p17445.html"
+    ],
+    "credit": "传统纹样独立重绘",
+    "ratio": 2.6,
+    "placement": [
+      0.5,
+      0.245,
+      0.84,
+      0.42
+    ],
+    "field": "#e2b55c",
+    "ink": "#1d1814",
+    "colorNote": "金地据《北条五代记》，墨色与旗幅为示意。",
+    "clanJa": "後北条",
+    "base": "相模·小田原城",
+    "roles": [
+      "大名"
+    ],
+    "affiliations": [
+      "后北条"
+    ],
+    "people": [
+      "北条氏直"
+    ],
+    "source": "src/chubu/hojo-mu.svg",
+    "black": "02-关东/后北条家/hojo-mu.black.png",
+    "white": "02-关东/后北条家/hojo-mu.white.png",
+    "flagBlack": "02-关东/后北条家/hojo-mu.flag-black.png",
+    "flagWhite": "02-关东/后北条家/hojo-mu.flag-white.png",
+    "colorSize": [
+      768,
+      1997
+    ],
+    "color": "02-关东/后北条家/hojo-mu.color.png",
+    "atlasRect": [
+      0,
+      256,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "hojo-tsunanari-hachiman",
+    "clan": "后北条",
+    "clanJa": "後北条",
+    "region": "关东",
+    "province": "相模",
+    "base": "小田原家中·玉绳城",
+    "roles": [
+      "大名",
+      "一门"
+    ],
+    "affiliations": [
+      "后北条"
+    ],
+    "people": [
+      "北条纲成"
+    ],
+    "name": "黄八幡の旗（地黄八幡）",
+    "zh": "纲成地黄八幡旗",
+    "kind": "banner",
+    "note": "真田宝物馆刊物介绍馆藏黄八幡旗，传北条纲成所用，元龟三年（1572）骏河深泽城开城时经武田军传至真田昌幸。此稿保留黄地黑字“八幡”的配色关系，字形为独立重写，旗幅比例按馆刊图片估算。",
+    "evidence": "馆藏旗印／使用者为传承归属",
+    "evidenceNote": "馆方以传承语气说明其流转。未直接查验织物、题记或精确实测尺寸，成图为游戏复原。",
+    "sources": [
+      "https://www.sanadahoumotsukan.com/up_images/bok/bok_6ca53b20.pdf#page=2"
+    ],
+    "sourceNotes": {
+      "https://www.sanadahoumotsukan.com/up_images/bok/bok_6ca53b20.pdf#page=2": "真田宝物馆《六连钱》第 53 号内页，黄八幡旗照片与传承说明。仅据此核对配色、布局及传承，未复制照片或描摹现成字形"
+    },
+    "credit": "八幡二字独立 SVG 重写。未嵌入馆藏照片，未复制现代书法作品。",
+    "ink": "#181611",
+    "field": "#d2b85f",
+    "colorBasis": "reference",
+    "colorNote": "馆藏旗照片所见黄地黑字的近似配色。黄布老化与拍摄光照会影响色值，游戏内可自定义。",
+    "ratio": 1.65,
+    "placement": [
+      0.5,
+      0.5,
+      0.8,
+      0.84
+    ],
+    "motif": "hachiman-banner",
+    "sortOrder": 3,
+    "reviewed": "2026-12-29",
+    "source": "src/kanto/hojo-tsunanari-hachiman.svg",
+    "black": "02-关东/后北条家/hojo-tsunanari-hachiman.black.png",
+    "white": "02-关东/后北条家/hojo-tsunanari-hachiman.white.png",
+    "flagBlack": "02-关东/后北条家/hojo-tsunanari-hachiman.flag-black.png",
+    "flagWhite": "02-关东/后北条家/hojo-tsunanari-hachiman.flag-white.png",
+    "colorSize": [
+      768,
+      1267
+    ],
+    "color": "02-关东/后北条家/hojo-tsunanari-hachiman.color.png",
+    "atlasRect": [
+      256,
+      256,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "satake-ogitsukimaru",
+    "clan": "佐竹",
+    "region": "关东",
+    "province": "常陆",
+    "name": "五本骨扇に月丸",
+    "zh": "五骨扇月丸",
+    "kind": "main",
+    "note": "佐竹氏在战国时期据有常陆。日立市记载佐竹扇为黑扇上饰圆日，此处采用秋田市介绍的本阵旗配色。",
+    "sources": [
+      "https://www.city.hitachi.lg.jp/_res/projects/default_project/_page_/001/005/239/00bunkazaihozonkatsuyo.pdf#page=70",
+      "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/047/746/20251003spread.new.pdf#page=3"
+    ],
+    "credit": "原创几何重绘",
+    "ink": "#DBB564",
+    "field": "#1D2C49",
+    "colorNote": "秋田市所载佐竹本阵大旗为绀地金箔纹，色值为近似值。",
+    "clanJa": "佐竹",
+    "base": "常陆·太田城、水户城",
+    "roles": [
+      "大名",
+      "守护"
+    ],
+    "affiliations": [
+      "佐竹"
+    ],
+    "people": [
+      "佐竹义昭",
+      "佐竹义重",
+      "佐竹义宣"
+    ],
+    "source": "src/east/satake-ogitsukimaru.svg",
+    "black": "02-关东/佐竹家/satake-ogitsukimaru.black.png",
+    "white": "02-关东/佐竹家/satake-ogitsukimaru.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/佐竹家/satake-ogitsukimaru.color.png",
+    "atlasRect": [
+      512,
+      256,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "satake-seiki",
+    "clan": "佐竹",
+    "region": "关东",
+    "province": "常陆",
+    "name": "旌旗（五本骨扇に月丸）",
+    "zh": "佐竹本阵九扇旗",
+    "kind": "banner",
+    "note": "参照秋田市佐竹史料馆介绍的本阵大旗，每组三扇，上一下二，纵列三组。旗幅比例按图估算，所据介绍未标这面传世旗的制成年代。",
+    "sources": [
+      "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/047/746/20251003spread.new.pdf#page=3"
+    ],
+    "credit": "原创几何重绘",
+    "ink": "#DBB564",
+    "field": "#1D2C49",
+    "colorNote": "秋田市所载佐竹本阵大旗为绀地金箔纹，色值为近似值。",
+    "ratio": 4.1,
+    "placement": [
+      0.5,
+      0.441,
+      0.947,
+      0.714
+    ],
+    "clanJa": "佐竹",
+    "base": "常陆·太田城、水户城",
+    "roles": [
+      "大名",
+      "守护"
+    ],
+    "affiliations": [
+      "佐竹"
+    ],
+    "people": [
+      "佐竹义昭",
+      "佐竹义重",
+      "佐竹义宣"
+    ],
+    "source": "src/east/satake-seiki.svg",
+    "black": "02-关东/佐竹家/satake-seiki.black.png",
+    "white": "02-关东/佐竹家/satake-seiki.white.png",
+    "flagBlack": "02-关东/佐竹家/satake-seiki.flag-black.png",
+    "flagWhite": "02-关东/佐竹家/satake-seiki.flag-white.png",
+    "colorSize": [
+      768,
+      3149
+    ],
+    "color": "02-关东/佐竹家/satake-seiki.color.png",
+    "atlasRect": [
+      768,
+      256,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "utsunomiya-hidari-mitsudomoe",
+    "clan": "宇都宫",
+    "region": "关东",
+    "province": "下野",
+    "name": "左三つ巴",
+    "zh": "左三巴",
+    "kind": "main",
+    "note": "栃木县立博物馆藏宇都宫氏军旗带有左三巴纹，曾用于天文十八年（1549）早乙女坂之战。此处按传统三巴结构重绘。",
+    "sources": [
+      "https://www.digitalmuseum.pref.tochigi.lg.jp/museweb/detail?cls=collect3b&pkey=%E6%96%87%E8%B3%87-000105"
+    ],
+    "credit": "原创几何重绘",
+    "clanJa": "宇都宮",
+    "base": "下野·宇都宫城",
+    "roles": [
+      "大名",
+      "国人"
+    ],
+    "affiliations": [
+      "宇都宫"
+    ],
+    "people": [
+      "宇都宫成纲",
+      "宇都宫尚纲",
+      "宇都宫广纲",
+      "宇都宫国纲"
+    ],
+    "ink": "#faf3df",
+    "field": "#963e2d",
+    "colorNote": "游戏配色。未指定固定旗色，底色与纹色均可替换。",
+    "source": "src/east/utsunomiya-hidari-mitsudomoe.svg",
+    "black": "02-关东/宇都宫家/utsunomiya-hidari-mitsudomoe.black.png",
+    "white": "02-关东/宇都宫家/utsunomiya-hidari-mitsudomoe.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/宇都宫家/utsunomiya-hidari-mitsudomoe.color.png",
+    "atlasRect": [
+      1024,
+      256,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "chiba-tsukiboshi",
+    "clan": "千叶",
+    "region": "关东",
+    "province": "下总",
+    "name": "月星",
+    "zh": "月星",
+    "kind": "main",
+    "note": "新月中置一星。千叶一族信奉将北极星与北斗七星神格化的妙见菩萨，家纹由此取象。",
+    "sources": [
+      "https://www.city.chiba.jp/chiba-shi/about/qa.html"
+    ],
+    "credit": "原创几何重绘",
+    "clanJa": "千葉",
+    "base": "下总·本佐仓城",
+    "roles": [
+      "国人",
+      "大名"
+    ],
+    "affiliations": [
+      "千叶",
+      "后北条"
+    ],
+    "people": [
+      "千叶孝胤",
+      "千叶昌胤",
+      "千叶胤富",
+      "千叶邦胤"
+    ],
+    "ink": "#ebc983",
+    "field": "#2b4365",
+    "colorNote": "游戏配色。未指定固定旗色，底色与纹色均可替换。",
+    "source": "src/east/chiba-tsukiboshi.svg",
+    "black": "02-关东/千叶家/chiba-tsukiboshi.black.png",
+    "white": "02-关东/千叶家/chiba-tsukiboshi.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/千叶家/chiba-tsukiboshi.color.png",
+    "atlasRect": [
+      1280,
+      256,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "chiba-tsuki-kuyo",
+    "clan": "千叶",
+    "region": "关东",
+    "province": "下总",
+    "name": "九曜（中央に三日月）",
+    "zh": "月心九曜",
+    "kind": "variant",
+    "note": "千叶市列举的九曜变体，以一弯新月代替中心星，周围仍有八星。",
+    "sources": [
+      "https://www.city.chiba.jp/chiba-shi/about/qa.html"
+    ],
+    "credit": "原创几何重绘",
+    "clanJa": "千葉",
+    "base": "下总·本佐仓城",
+    "roles": [
+      "国人",
+      "大名"
+    ],
+    "affiliations": [
+      "千叶",
+      "后北条"
+    ],
+    "people": [
+      "千叶孝胤",
+      "千叶昌胤",
+      "千叶胤富",
+      "千叶邦胤"
+    ],
+    "ink": "#ebc983",
+    "field": "#2b4365",
+    "colorNote": "游戏配色。未指定固定旗色，底色与纹色均可替换。",
+    "source": "src/east/chiba-tsuki-kuyo.svg",
+    "black": "02-关东/千叶家/chiba-tsuki-kuyo.black.png",
+    "white": "02-关东/千叶家/chiba-tsuki-kuyo.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/千叶家/chiba-tsuki-kuyo.color.png",
+    "atlasRect": [
+      1536,
+      256,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "miura-mitsuhiki",
+    "clan": "三浦",
+    "clanJa": "三浦",
+    "region": "关东",
+    "province": "相模",
+    "base": "三浦半岛·新井城",
+    "roles": [
+      "国人"
+    ],
+    "affiliations": [
+      "独立"
+    ],
+    "people": [
+      "三浦义同（道寸）",
+      "三浦义意"
+    ],
+    "name": "三浦三つ引両",
+    "zh": "三浦三引两",
+    "kind": "main",
+    "note": "圆轮内三道横引，按相模三浦氏通行传承重绘。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/miura_k.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#30495b",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "miura-three-bars",
+    "sortOrder": 100,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/miura_k.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/miura-mitsuhiki.svg",
+    "black": "02-关东/三浦家/miura-mitsuhiki.black.png",
+    "white": "02-关东/三浦家/miura-mitsuhiki.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/三浦家/miura-mitsuhiki.color.png",
+    "atlasRect": [
+      1792,
+      256,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "miura-tate-mitsuhiki",
+    "clan": "三浦",
+    "clanJa": "三浦",
+    "region": "关东",
+    "province": "相模",
+    "base": "三浦半岛·新井城",
+    "roles": [
+      "国人"
+    ],
+    "affiliations": [
+      "独立"
+    ],
+    "people": [
+      "三浦义同（道寸）",
+      "三浦义意"
+    ],
+    "name": "竪三つ引両（輪なし）",
+    "zh": "无轮竖三引两",
+    "kind": "variant",
+    "note": "参考资料引《见闻诸家纹》的三浦介幕纹，保留无轮竖引式。该旧籍的记载与后世三引两式分项保存。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/miura_k.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#30495b",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "three-vertical-bars",
+    "sortOrder": 100,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/miura_k.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/miura-tate-mitsuhiki.svg",
+    "black": "02-关东/三浦家/miura-tate-mitsuhiki.black.png",
+    "white": "02-关东/三浦家/miura-tate-mitsuhiki.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/三浦家/miura-tate-mitsuhiki.color.png",
+    "atlasRect": [
+      0,
+      512,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "omori-futatsudomoe",
+    "clan": "大森",
+    "clanJa": "大森",
+    "region": "关东",
+    "province": "相模",
+    "base": "小田原城·冈崎城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "扇谷上杉",
+      "独立"
+    ],
+    "people": [
+      "大森氏赖",
+      "大森藤赖"
+    ],
+    "name": "二つ巴",
+    "zh": "二巴",
+    "kind": "main",
+    "note": "相模小田原大森氏的传承纹，巴头与间隙按传统二巴结构绘制。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/omori_k.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#69433c",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "two-tomoe",
+    "sortOrder": 101,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/omori_k.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/omori-futatsudomoe.svg",
+    "black": "02-关东/大森家/omori-futatsudomoe.black.png",
+    "white": "02-关东/大森家/omori-futatsudomoe.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/大森家/omori-futatsudomoe.color.png",
+    "atlasRect": [
+      256,
+      512,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "matsuda-sagami-sujikai",
+    "clan": "松田（相模）",
+    "clanJa": "松田（相模）",
+    "region": "关东",
+    "province": "相模",
+    "base": "松田乡·小田原家中",
+    "roles": [
+      "家臣"
+    ],
+    "affiliations": [
+      "后北条"
+    ],
+    "people": [
+      "松田宪秀",
+      "松田康长"
+    ],
+    "name": "二重直違い",
+    "zh": "双线直违",
+    "kind": "main",
+    "note": "仅归相模后北条家臣松田氏。现代资料将双线交叉式列为代表纹，并提及后来的德川旗本同纹，具体战国使用形制尚待实物核对。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/matuda.html",
+      "https://irohakamon.com/sengoku/#matsudanorihide"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#3e5948",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "double-sujikai",
+    "sortOrder": 102,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/matuda.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件",
+      "https://irohakamon.com/sengoku/#matsudanorihide": "现代武将配纹索引，用于通行人物形象，尚未确证战国实物"
+    },
+    "source": "src/kanto/matsuda-sagami-sujikai.svg",
+    "black": "02-关东/松田（相模）家/matsuda-sagami-sujikai.black.png",
+    "white": "02-关东/松田（相模）家/matsuda-sagami-sujikai.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/松田（相模）家/matsuda-sagami-sujikai.color.png",
+    "atlasRect": [
+      512,
+      512,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "daidoji-maru-agehacho",
+    "clan": "大道寺",
+    "clanJa": "大道寺",
+    "region": "关东",
+    "province": "相模",
+    "base": "小田原家中·武藏松山城",
+    "roles": [
+      "家臣"
+    ],
+    "affiliations": [
+      "后北条"
+    ],
+    "people": [
+      "大道寺盛昌",
+      "大道寺政繁"
+    ],
+    "name": "丸に揚羽蝶",
+    "zh": "圆轮扬羽蝶",
+    "kind": "main",
+    "note": "大道寺政繁的现代通行配纹。蝶翅保留扬羽蝶结构，细羽纹按棋子尺寸简化。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/daido_k.html",
+      "https://irohakamon.com/sengoku/#daidoujimasashige"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#66543e",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "maru-butterfly",
+    "sortOrder": 103,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/daido_k.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件",
+      "https://irohakamon.com/sengoku/#daidoujimasashige": "现代武将配纹索引，用于通行人物形象，尚未确证战国实物"
+    },
+    "source": "src/kanto/daidoji-maru-agehacho.svg",
+    "black": "02-关东/大道寺家/daidoji-maru-agehacho.black.png",
+    "white": "02-关东/大道寺家/daidoji-maru-agehacho.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/大道寺家/daidoji-maru-agehacho.color.png",
+    "atlasRect": [
+      768,
+      512,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "daidoji-agehacho",
+    "clan": "大道寺",
+    "clanJa": "大道寺",
+    "region": "关东",
+    "province": "相模",
+    "base": "小田原家中·武藏松山城",
+    "roles": [
+      "家臣"
+    ],
+    "affiliations": [
+      "后北条"
+    ],
+    "people": [
+      "大道寺盛昌",
+      "大道寺政繁"
+    ],
+    "name": "揚羽蝶（輪なし）",
+    "zh": "扬羽蝶·无轮",
+    "kind": "variant",
+    "note": "家族史资料另列无轮扬羽蝶，作为形制传承分项。未据此推定两款的使用先后。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/daido_k.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#66543e",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "butterfly",
+    "sortOrder": 103,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/daido_k.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/daidoji-agehacho.svg",
+    "black": "02-关东/大道寺家/daidoji-agehacho.black.png",
+    "white": "02-关东/大道寺家/daidoji-agehacho.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/大道寺家/daidoji-agehacho.color.png",
+    "atlasRect": [
+      1024,
+      512,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "naito-tsukui-sagarifuji",
+    "clan": "内藤（津久井）",
+    "clanJa": "内藤（津久井）",
+    "region": "关东",
+    "province": "相模",
+    "base": "津久井城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "后北条"
+    ],
+    "people": [
+      "内藤康行",
+      "内藤纲秀"
+    ],
+    "name": "下り藤",
+    "zh": "下藤",
+    "kind": "main",
+    "note": "津久井城内藤氏的下藤传承。与甲斐内藤昌丰一系分别归档，藤房为独立绘制的简化式。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/tuk_naito.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#4e4462",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "down-wisteria",
+    "sortOrder": 104,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/tuk_naito.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/naito-tsukui-sagarifuji.svg",
+    "black": "02-关东/内藤（津久井）家/naito-tsukui-sagarifuji.black.png",
+    "white": "02-关东/内藤（津久井）家/naito-tsukui-sagarifuji.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/内藤（津久井）家/naito-tsukui-sagarifuji.color.png",
+    "atlasRect": [
+      1280,
+      512,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "mamiya-sumitate-yotsume",
+    "clan": "间宫",
+    "clanJa": "間宮",
+    "region": "关东",
+    "province": "相模",
+    "base": "玉绳领·相模湾沿岸",
+    "roles": [
+      "家臣",
+      "水军"
+    ],
+    "affiliations": [
+      "后北条",
+      "德川"
+    ],
+    "people": [
+      "间宫康俊"
+    ],
+    "name": "隅立て四つ目結",
+    "zh": "隅立四目结",
+    "kind": "main",
+    "note": "相模后北条家臣间宫氏。通行资料列隅立四目结，也保存平列式异传。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/mamiya_k.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#37575d",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "four-eyes",
+    "sortOrder": 105,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/mamiya_k.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/mamiya-sumitate-yotsume.svg",
+    "black": "02-关东/间宫家/mamiya-sumitate-yotsume.black.png",
+    "white": "02-关东/间宫家/mamiya-sumitate-yotsume.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/间宫家/mamiya-sumitate-yotsume.color.png",
+    "atlasRect": [
+      1536,
+      512,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "mamiya-hira-yotsume",
+    "clan": "间宫",
+    "clanJa": "間宮",
+    "region": "关东",
+    "province": "相模",
+    "base": "玉绳领·相模湾沿岸",
+    "roles": [
+      "家臣",
+      "水军"
+    ],
+    "affiliations": [
+      "后北条",
+      "德川"
+    ],
+    "people": [
+      "间宫康俊"
+    ],
+    "name": "平四つ目結",
+    "zh": "平四目结",
+    "kind": "variant",
+    "note": "资料另记平四目结，四个目结正向排列。两种形制尚无明确年代先后。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/mamiya_k.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#37575d",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "flat-four-eyes",
+    "sortOrder": 105,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/mamiya_k.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/mamiya-hira-yotsume.svg",
+    "black": "02-关东/间宫家/mamiya-hira-yotsume.black.png",
+    "white": "02-关东/间宫家/mamiya-hira-yotsume.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/间宫家/mamiya-hira-yotsume.color.png",
+    "atlasRect": [
+      1792,
+      512,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "uesugi-ogigayatsu-sasa",
+    "clan": "上杉（扇谷）",
+    "clanJa": "上杉（扇谷）",
+    "region": "关东",
+    "province": "武藏",
+    "base": "河越城",
+    "roles": [
+      "大名",
+      "守护"
+    ],
+    "affiliations": [
+      "扇谷上杉"
+    ],
+    "people": [
+      "上杉朝良",
+      "上杉朝兴",
+      "上杉朝定"
+    ],
+    "name": "竹に二羽飛び雀（上杉笹）",
+    "zh": "扇谷上杉竹雀",
+    "kind": "main",
+    "note": "关东扇谷上杉氏。竹雀采用上杉纹类的共同传统构图，家族编号独立保留。未凭支系名称另造细节差异。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/o_uesugi.html",
+      "https://www.lib.pref.saitama.jp/reference/docs/4cdbbb1513ac5b9e3f8e55e168906e67.pdf#page=12"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#713f49",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "uesugi-sasa",
+    "sortOrder": 106,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/o_uesugi.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件",
+      "https://www.lib.pref.saitama.jp/reference/docs/4cdbbb1513ac5b9e3f8e55e168906e67.pdf#page=12": "埼玉县立图书馆展示资料第 12 页，核对家族归属、纹名与构图"
+    },
+    "source": "src/kanto/uesugi-ogigayatsu-sasa.svg",
+    "black": "02-关东/上杉（扇谷）家/uesugi-ogigayatsu-sasa.black.png",
+    "white": "02-关东/上杉（扇谷）家/uesugi-ogigayatsu-sasa.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/上杉（扇谷）家/uesugi-ogigayatsu-sasa.color.png",
+    "atlasRect": [
+      0,
+      768,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "narita-tate-mitsuhiki",
+    "clan": "成田",
+    "clanJa": "成田",
+    "region": "关东",
+    "province": "武藏",
+    "base": "忍城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "山内上杉",
+      "后北条"
+    ],
+    "people": [
+      "成田长泰",
+      "成田氏长"
+    ],
+    "name": "丸に竪三つ引両",
+    "zh": "圆轮竖三引两",
+    "kind": "main",
+    "note": "忍城成田氏的通行代表纹，圆内三道竖引。另收《关东幕注文》所传月下横引式。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/narita_k.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#475a39",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "maru-three-vertical-bars",
+    "sortOrder": 107,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/narita_k.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/narita-tate-mitsuhiki.svg",
+    "black": "02-关东/成田家/narita-tate-mitsuhiki.black.png",
+    "white": "02-关东/成田家/narita-tate-mitsuhiki.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/成田家/narita-tate-mitsuhiki.color.png",
+    "atlasRect": [
+      256,
+      768,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "narita-tsuki-mitsuhiki",
+    "clan": "成田",
+    "clanJa": "成田",
+    "region": "关东",
+    "province": "武藏",
+    "base": "忍城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "山内上杉",
+      "后北条"
+    ],
+    "people": [
+      "成田长泰",
+      "成田氏长"
+    ],
+    "name": "月に三つ引両",
+    "zh": "月下三引两",
+    "kind": "variant",
+    "note": "家族史资料引《关东幕注文》所载月与三引两。此处依其展示的上月、下三道横引结构独立重绘，尚未直接查阅原件。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/narita_k.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#475a39",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "moon-three-bars",
+    "sortOrder": 107,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/narita_k.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/narita-tsuki-mitsuhiki.svg",
+    "black": "02-关东/成田家/narita-tsuki-mitsuhiki.black.png",
+    "white": "02-关东/成田家/narita-tsuki-mitsuhiki.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/成田家/narita-tsuki-mitsuhiki.color.png",
+    "atlasRect": [
+      512,
+      768,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "ota-musashi-ota-kikyo",
+    "clan": "太田（武藏）",
+    "clanJa": "太田（武蔵）",
+    "region": "关东",
+    "province": "武藏",
+    "base": "江户城·岩付城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "扇谷上杉",
+      "后北条",
+      "佐竹"
+    ],
+    "people": [
+      "太田道灌",
+      "太田资正",
+      "太田氏资"
+    ],
+    "name": "太田桔梗",
+    "zh": "太田桔梗",
+    "kind": "main",
+    "note": "武藏太田氏的圆轮五瓣细叶桔梗。依地方图书馆展览资料与家族史说明核对构图。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/ota_k.html",
+      "https://www.lib.pref.saitama.jp/reference/docs/4cdbbb1513ac5b9e3f8e55e168906e67.pdf#page=12"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#30495b",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "ota-kikyo",
+    "sortOrder": 108,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/ota_k.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件",
+      "https://www.lib.pref.saitama.jp/reference/docs/4cdbbb1513ac5b9e3f8e55e168906e67.pdf#page=12": "埼玉县立图书馆展示资料第 12 页，核对家族归属、纹名与构图"
+    },
+    "source": "src/kanto/ota-musashi-ota-kikyo.svg",
+    "black": "02-关东/太田（武藏）家/ota-musashi-ota-kikyo.black.png",
+    "white": "02-关东/太田（武藏）家/ota-musashi-ota-kikyo.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/太田（武藏）家/ota-musashi-ota-kikyo.color.png",
+    "atlasRect": [
+      768,
+      768,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "ota-musashi-chigaiya",
+    "clan": "太田（武藏）",
+    "clanJa": "太田（武蔵）",
+    "region": "关东",
+    "province": "武藏",
+    "base": "江户城·岩付城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "扇谷上杉",
+      "后北条",
+      "佐竹"
+    ],
+    "people": [
+      "太田道灌",
+      "太田资正",
+      "太田氏资"
+    ],
+    "name": "違い矢",
+    "zh": "交矢",
+    "kind": "variant",
+    "note": "太田氏家族资料所列别纹之一，两支箭交叉，箭羽采用简化式。现有资料未确证道灌或资正使用这一具体式样的时间。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/ota_k.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#30495b",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "crossed-arrows",
+    "sortOrder": 108,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/ota_k.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/ota-musashi-chigaiya.svg",
+    "black": "02-关东/太田（武藏）家/ota-musashi-chigaiya.black.png",
+    "white": "02-关东/太田（武藏）家/ota-musashi-chigaiya.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/太田（武藏）家/ota-musashi-chigaiya.color.png",
+    "atlasRect": [
+      1024,
+      768,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "oishi-icho-futaba",
+    "clan": "大石",
+    "clanJa": "大石",
+    "region": "关东",
+    "province": "武藏",
+    "base": "由井领·泷山城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "山内上杉",
+      "后北条"
+    ],
+    "people": [
+      "大石定重",
+      "大石定久"
+    ],
+    "name": "銀杏の二葉",
+    "zh": "银杏二叶",
+    "kind": "main",
+    "note": "武藏大石氏，圆形的两枚银杏叶相对。独立重画叶缘与叶脉，保留中央分隔。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/oisi_k.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#69433c",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "paired-ginkgo",
+    "sortOrder": 109,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/oisi_k.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/oishi-icho-futaba.svg",
+    "black": "02-关东/大石家/oishi-icho-futaba.black.png",
+    "white": "02-关东/大石家/oishi-icho-futaba.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/大石家/oishi-icho-futaba.color.png",
+    "atlasRect": [
+      1280,
+      768,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "fujita-musashi-agarifuji",
+    "clan": "藤田（武藏）",
+    "clanJa": "藤田（武蔵）",
+    "region": "关东",
+    "province": "武藏",
+    "base": "天神山城·花园城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "山内上杉",
+      "后北条"
+    ],
+    "people": [
+      "藤田重利（康邦）",
+      "藤田氏邦（北条氏邦）"
+    ],
+    "name": "上り藤の丸",
+    "zh": "上藤之丸",
+    "kind": "main",
+    "note": "资料引《管窥武鉴》所列上藤之丸。其《关东幕注文》幕纹的文字解释和实形仍有疑问，本项保留后世传承的上藤式。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/hujita_k.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#3e5948",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "up-wisteria",
+    "sortOrder": 110,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/hujita_k.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/fujita-musashi-agarifuji.svg",
+    "black": "02-关东/藤田（武藏）家/fujita-musashi-agarifuji.black.png",
+    "white": "02-关东/藤田（武藏）家/fujita-musashi-agarifuji.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/藤田（武藏）家/fujita-musashi-agarifuji.color.png",
+    "atlasRect": [
+      1536,
+      768,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "fujita-musashi-mitsuzene",
+    "clan": "藤田（武藏）",
+    "clanJa": "藤田（武蔵）",
+    "region": "关东",
+    "province": "武藏",
+    "base": "天神山城·花园城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "山内上杉",
+      "后北条"
+    ],
+    "people": [
+      "藤田重利（康邦）",
+      "藤田氏邦（北条氏邦）"
+    ],
+    "name": "三つ銭",
+    "zh": "三连钱",
+    "kind": "variant",
+    "note": "藤田家谱传承的三连钱，三枚有方孔的钱横列。家谱另有改纹故事，具体战国使用实形尚未核实。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/hujita_k.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#3e5948",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "three-coins",
+    "sortOrder": 110,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/hujita_k.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/fujita-musashi-mitsuzene.svg",
+    "black": "02-关东/藤田（武藏）家/fujita-musashi-mitsuzene.black.png",
+    "white": "02-关东/藤田（武藏）家/fujita-musashi-mitsuzene.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/藤田（武藏）家/fujita-musashi-mitsuzene.color.png",
+    "atlasRect": [
+      1792,
+      768,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "fujita-musashi-itsutsumeyui",
+    "clan": "藤田（武藏）",
+    "clanJa": "藤田（武蔵）",
+    "region": "关东",
+    "province": "武藏",
+    "base": "天神山城·花园城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "山内上杉",
+      "后北条"
+    ],
+    "people": [
+      "藤田重利（康邦）",
+      "藤田氏邦（北条氏邦）"
+    ],
+    "name": "五つ目結",
+    "zh": "五目结",
+    "kind": "variant",
+    "note": "家族史资料引《管窥武鉴》的五目说，与上藤、三钱分项保存。目结排列采用该纹类的通式。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/hujita_k.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#3e5948",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "five-eyes",
+    "sortOrder": 110,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/hujita_k.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/fujita-musashi-itsutsumeyui.svg",
+    "black": "02-关东/藤田（武藏）家/fujita-musashi-itsutsumeyui.black.png",
+    "white": "02-关东/藤田（武藏）家/fujita-musashi-itsutsumeyui.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/藤田（武藏）家/fujita-musashi-itsutsumeyui.color.png",
+    "atlasRect": [
+      0,
+      1024,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "toyama-musashi-futatsuhiki",
+    "clan": "远山（武藏）",
+    "clanJa": "遠山（武蔵）",
+    "region": "关东",
+    "province": "武藏",
+    "base": "江户城代",
+    "roles": [
+      "家臣"
+    ],
+    "affiliations": [
+      "后北条"
+    ],
+    "people": [
+      "远山直景",
+      "远山纲景",
+      "远山政景"
+    ],
+    "name": "丸に二つ引両",
+    "zh": "圆轮二引两",
+    "kind": "main",
+    "note": "江户城代远山氏，按武藏支系独立归档。现代资料所展示的圆轮二引两与其他远山支流的纹样可能有别。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/ed_toyam.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#66543e",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "maru-two-bars",
+    "sortOrder": 111,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/ed_toyam.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/toyama-musashi-futatsuhiki.svg",
+    "black": "02-关东/远山（武藏）家/toyama-musashi-futatsuhiki.black.png",
+    "white": "02-关东/远山（武藏）家/toyama-musashi-futatsuhiki.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/远山（武藏）家/toyama-musashi-futatsuhiki.color.png",
+    "atlasRect": [
+      256,
+      1024,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "mita-mitsudomoe",
+    "clan": "三田",
+    "clanJa": "三田",
+    "region": "关东",
+    "province": "武藏",
+    "base": "青梅·胜沼城、辛垣城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "山内上杉",
+      "后北条"
+    ],
+    "people": [
+      "三田政定",
+      "三田纲秀"
+    ],
+    "name": "三つ巴",
+    "zh": "三巴",
+    "kind": "main",
+    "note": "青梅三田氏的三巴传承。资料未给出一套可确证所有时期的左右旋规定，本图采用库内三巴通式，方向以成图为准。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/h_mita.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#4e4462",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "three-left-tomoe",
+    "sortOrder": 112,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/h_mita.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/mita-mitsudomoe.svg",
+    "black": "02-关东/三田家/mita-mitsudomoe.black.png",
+    "white": "02-关东/三田家/mita-mitsudomoe.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/三田家/mita-mitsudomoe.color.png",
+    "atlasRect": [
+      512,
+      1024,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "toshima-kuyo",
+    "clan": "丰岛",
+    "clanJa": "豊島",
+    "region": "关东",
+    "province": "武藏",
+    "base": "石神井城·练马城",
+    "roles": [
+      "国人"
+    ],
+    "affiliations": [
+      "扇谷上杉",
+      "独立"
+    ],
+    "people": [
+      "丰岛泰经",
+      "丰岛泰明"
+    ],
+    "name": "九曜",
+    "zh": "九曜",
+    "kind": "main",
+    "note": "武藏丰岛氏的家谱传承九曜，中心一曜、外环八曜。现代家族史据系谱讨论其中世用纹，尚无本人当代实物对应。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/tosima_k.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#37575d",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "kuyo",
+    "sortOrder": 113,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/tosima_k.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/toshima-kuyo.svg",
+    "black": "02-关东/丰岛家/toshima-kuyo.black.png",
+    "white": "02-关东/丰岛家/toshima-kuyo.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/丰岛家/toshima-kuyo.color.png",
+    "atlasRect": [
+      768,
+      1024,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "toshima-kenkatabami",
+    "clan": "丰岛",
+    "clanJa": "豊島",
+    "region": "关东",
+    "province": "武藏",
+    "base": "石神井城·练马城",
+    "roles": [
+      "国人"
+    ],
+    "affiliations": [
+      "扇谷上杉",
+      "独立"
+    ],
+    "people": [
+      "丰岛泰经",
+      "丰岛泰明"
+    ],
+    "name": "丸に剣片喰（旗本伝承）",
+    "zh": "圆轮剑酢浆草·旗本传承",
+    "kind": "variant",
+    "note": "现代资料将剑酢浆草列为德川旗本丰岛氏家纹。与中世纪九曜分项，使用年代明确保留为近世支系。",
+    "evidence": "近世支系／家纹传承",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/tosima_k.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#37575d",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "maru-sword-katabami",
+    "sortOrder": 113,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/tosima_k.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "periodNote": "近世支系",
+    "source": "src/kanto/toshima-kenkatabami.svg",
+    "black": "02-关东/丰岛家/toshima-kenkatabami.black.png",
+    "white": "02-关东/丰岛家/toshima-kenkatabami.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/丰岛家/toshima-kenkatabami.color.png",
+    "atlasRect": [
+      1024,
+      1024,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "kira-musashi-futatsuhiki",
+    "clan": "吉良（武藏）",
+    "clanJa": "吉良（武蔵・世田谷）",
+    "region": "关东",
+    "province": "武藏",
+    "base": "世田谷城·蒔田",
+    "roles": [
+      "国人",
+      "一门"
+    ],
+    "affiliations": [
+      "足利",
+      "后北条"
+    ],
+    "people": [
+      "吉良赖康",
+      "吉良氏朝"
+    ],
+    "name": "二つ引両",
+    "zh": "二引两",
+    "kind": "main",
+    "note": "武藏世田谷吉良氏，采用足利系二引两传统构图。与三河吉良分别归档。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/kira_k.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#713f49",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "ashikaga-two-bars",
+    "sortOrder": 114,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/kira_k.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/kira-musashi-futatsuhiki.svg",
+    "black": "02-关东/吉良（武藏）家/kira-musashi-futatsuhiki.black.png",
+    "white": "02-关东/吉良（武藏）家/kira-musashi-futatsuhiki.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/吉良（武藏）家/kira-musashi-futatsuhiki.color.png",
+    "atlasRect": [
+      1280,
+      1024,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "kasahara-hojo-mitsukashiwa",
+    "clan": "笠原",
+    "clanJa": "笠原",
+    "region": "关东",
+    "province": "武藏",
+    "base": "小机城·小田原家中",
+    "roles": [
+      "家臣"
+    ],
+    "affiliations": [
+      "后北条"
+    ],
+    "people": [
+      "笠原信为",
+      "笠原康胜"
+    ],
+    "name": "丸に三つ柏",
+    "zh": "圆轮三柏",
+    "kind": "main",
+    "note": "后北条家臣笠原氏，以小机城关系归武藏。三叶柏及叶脉独立简化绘制。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/kasahara.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#475a39",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "maru-three-oak",
+    "sortOrder": 115,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/kasahara.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/kasahara-hojo-mitsukashiwa.svg",
+    "black": "02-关东/笠原家/kasahara-hojo-mitsukashiwa.black.png",
+    "white": "02-关东/笠原家/kasahara-hojo-mitsukashiwa.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/笠原家/kasahara-hojo-mitsukashiwa.color.png",
+    "atlasRect": [
+      1536,
+      1024,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "uesugi-yamanouchi-sasa",
+    "clan": "上杉（山内）",
+    "clanJa": "上杉（山内）",
+    "region": "关东",
+    "province": "上野",
+    "base": "平井城",
+    "roles": [
+      "大名",
+      "守护",
+      "关东管领"
+    ],
+    "affiliations": [
+      "山内上杉"
+    ],
+    "people": [
+      "上杉显定",
+      "上杉宪房",
+      "上杉宪政"
+    ],
+    "name": "竹に二羽飛び雀（上杉笹）",
+    "zh": "山内上杉竹雀",
+    "kind": "main",
+    "note": "平井城山内上杉氏，与越后上杉及扇谷支系分别归档。共同纹类保留相同构图，不凭家名捏造不同细节。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/y_uesugi.html",
+      "https://www.lib.pref.saitama.jp/reference/docs/4cdbbb1513ac5b9e3f8e55e168906e67.pdf#page=12"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#30495b",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "uesugi-sasa",
+    "sortOrder": 116,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/y_uesugi.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件",
+      "https://www.lib.pref.saitama.jp/reference/docs/4cdbbb1513ac5b9e3f8e55e168906e67.pdf#page=12": "埼玉县立图书馆展示资料第 12 页，核对家族归属、纹名与构图"
+    },
+    "source": "src/kanto/uesugi-yamanouchi-sasa.svg",
+    "black": "02-关东/上杉（山内）家/uesugi-yamanouchi-sasa.black.png",
+    "white": "02-关东/上杉（山内）家/uesugi-yamanouchi-sasa.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/上杉（山内）家/uesugi-yamanouchi-sasa.color.png",
+    "atlasRect": [
+      1792,
+      1024,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "nagano-kozuke-hiogi",
+    "clan": "长野（上野）",
+    "clanJa": "長野（上野・箕輪）",
+    "region": "关东",
+    "province": "上野",
+    "base": "箕轮城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "山内上杉"
+    ],
+    "people": [
+      "长野业政（业正）",
+      "长野业盛"
+    ],
+    "name": "檜扇",
+    "zh": "桧扇",
+    "kind": "main",
+    "note": "箕轮长野氏的传承桧扇。扇片、铆钉和下垂扇绳依传统构图独立绘制，简化小尺寸细节。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/nagano_z.html",
+      "https://irohakamon.com/sengoku/#naganoyoshimasa"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#69433c",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "cypress-fan",
+    "sortOrder": 117,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/nagano_z.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件",
+      "https://irohakamon.com/sengoku/#naganoyoshimasa": "现代武将配纹索引，文字及图片说明题为桧扇，但图档链接指向三阶菱，存在内部不一致。本稿依家族史页的明确桧扇插图绘制。"
+    },
+    "source": "src/kanto/nagano-kozuke-hiogi.svg",
+    "black": "02-关东/长野（上野）家/nagano-kozuke-hiogi.black.png",
+    "white": "02-关东/长野（上野）家/nagano-kozuke-hiogi.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/长野（上野）家/nagano-kozuke-hiogi.color.png",
+    "atlasRect": [
+      0,
+      1280,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "yura-futatsuhiki",
+    "clan": "由良（横濑）",
+    "clanJa": "由良・横瀬",
+    "region": "关东",
+    "province": "上野",
+    "base": "新田金山城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "岩松",
+      "上杉",
+      "后北条"
+    ],
+    "people": [
+      "横濑成繁（由良成繁）",
+      "由良国繁"
+    ],
+    "name": "丸に二つ引両",
+    "zh": "圆轮二引两",
+    "kind": "main",
+    "note": "横濑氏后改称由良。收录其通行二引两传承，史料文字所涉轮违说法保存在待考说明，未按不确定解释造出新纹。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/yura_k.html",
+      "https://irohakamon.com/sengoku/#yurakunishige"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#3e5948",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "maru-two-bars",
+    "sortOrder": 118,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/yura_k.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件",
+      "https://irohakamon.com/sengoku/#yurakunishige": "现代武将配纹索引，用于通行人物形象，尚未确证战国实物"
+    },
+    "source": "src/kanto/yura-futatsuhiki.svg",
+    "black": "02-关东/由良（横濑）家/yura-futatsuhiki.black.png",
+    "white": "02-关东/由良（横濑）家/yura-futatsuhiki.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/由良（横濑）家/yura-futatsuhiki.color.png",
+    "atlasRect": [
+      256,
+      1280,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "obata-kozuke-gunbai-sasa",
+    "clan": "小幡（上野）",
+    "clanJa": "小幡（上野）",
+    "region": "关东",
+    "province": "上野",
+    "base": "国峰城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "山内上杉",
+      "武田",
+      "后北条"
+    ],
+    "people": [
+      "小幡宪重",
+      "小幡信贞"
+    ],
+    "name": "軍配団扇に笹",
+    "zh": "军配团扇竹叶",
+    "kind": "main",
+    "note": "上野国峰城小幡氏。资料将其《小幡氏旧领辨录》军配竹叶纹与《关东幕注文》联系，旗面轮廓、中央柄及两侧竹叶独立简化重绘。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/obata_k.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#66543e",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "gunbai-bamboo",
+    "sortOrder": 119,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/obata_k.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/obata-kozuke-gunbai-sasa.svg",
+    "black": "02-关东/小幡（上野）家/obata-kozuke-gunbai-sasa.black.png",
+    "white": "02-关东/小幡（上野）家/obata-kozuke-gunbai-sasa.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/小幡（上野）家/obata-kozuke-gunbai-sasa.color.png",
+    "atlasRect": [
+      512,
+      1280,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "numata-mitsugashira",
+    "clan": "沼田",
+    "clanJa": "沼田",
+    "region": "关东",
+    "province": "上野",
+    "base": "沼田城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "山内上杉",
+      "上杉",
+      "后北条"
+    ],
+    "people": [
+      "沼田显泰"
+    ],
+    "name": "三つ頭巴",
+    "zh": "三头巴",
+    "kind": "main",
+    "note": "上野沼田氏的家传三头巴。相同传统纹样可为多家共用，不由纹样相同推定人物亲缘。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/numata_k.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#4e4462",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "three-head-right-tomoe",
+    "sortOrder": 120,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/numata_k.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/numata-mitsugashira.svg",
+    "black": "02-关东/沼田家/numata-mitsugashira.black.png",
+    "white": "02-关东/沼田家/numata-mitsugashira.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/沼田家/numata-mitsugashira.color.png",
+    "atlasRect": [
+      768,
+      1280,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "annaka-mitsudomoe",
+    "clan": "安中",
+    "clanJa": "安中",
+    "region": "关东",
+    "province": "上野",
+    "base": "安中城·松井田城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "山内上杉",
+      "武田"
+    ],
+    "people": [
+      "安中景繁"
+    ],
+    "name": "三つ巴（伝承）",
+    "zh": "三巴·传承",
+    "kind": "main",
+    "note": "资料据《安中志》的“巴桐”解释出巴与桐两类，具体组合尚待核实。这里仅收其中三巴通式，原文解释的限制随项保留。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/an_naka.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#37575d",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "three-left-tomoe",
+    "sortOrder": 121,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/an_naka.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/annaka-mitsudomoe.svg",
+    "black": "02-关东/安中家/annaka-mitsudomoe.black.png",
+    "white": "02-关东/安中家/annaka-mitsudomoe.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/安中家/annaka-mitsudomoe.color.png",
+    "atlasRect": [
+      1024,
+      1280,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "nagao-shirai-kuyo-tomoe",
+    "clan": "长尾（白井）",
+    "clanJa": "長尾（白井）",
+    "region": "关东",
+    "province": "上野",
+    "base": "白井城",
+    "roles": [
+      "家臣",
+      "守护代"
+    ],
+    "affiliations": [
+      "山内上杉",
+      "上杉",
+      "后北条"
+    ],
+    "people": [
+      "长尾景仲",
+      "长尾景春",
+      "长尾宪景"
+    ],
+    "name": "九曜巴",
+    "zh": "九曜巴",
+    "kind": "main",
+    "note": "上野白井长尾氏。中央较大三巴，外围八个小三巴，逐一留出透明间隙。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/sr_nagao.html",
+      "https://www.lib.pref.saitama.jp/reference/docs/4cdbbb1513ac5b9e3f8e55e168906e67.pdf#page=12"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#713f49",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "nine-tomoe",
+    "sortOrder": 122,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/sr_nagao.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件",
+      "https://www.lib.pref.saitama.jp/reference/docs/4cdbbb1513ac5b9e3f8e55e168906e67.pdf#page=12": "埼玉县立图书馆展示资料第 12 页，核对家族归属、纹名与构图"
+    },
+    "source": "src/kanto/nagao-shirai-kuyo-tomoe.svg",
+    "black": "02-关东/长尾（白井）家/nagao-shirai-kuyo-tomoe.black.png",
+    "white": "02-关东/长尾（白井）家/nagao-shirai-kuyo-tomoe.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/长尾（白井）家/nagao-shirai-kuyo-tomoe.color.png",
+    "atlasRect": [
+      1280,
+      1280,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "iwamatsu-gosankiri",
+    "clan": "岩松",
+    "clanJa": "岩松",
+    "region": "关东",
+    "province": "上野",
+    "base": "新田庄·金山城",
+    "roles": [
+      "国人",
+      "一门"
+    ],
+    "affiliations": [
+      "古河足利",
+      "山内上杉"
+    ],
+    "people": [
+      "岩松尚纯",
+      "岩松昌纯",
+      "岩松守纯"
+    ],
+    "name": "五三の桐",
+    "zh": "五三桐",
+    "kind": "main",
+    "note": "岩松氏家传所列五三桐。与旗指物所传大中黑分别收录，未推定二者为同一用途。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/iwama_k.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#475a39",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "gosan-kiri",
+    "sortOrder": 123,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/iwama_k.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/iwamatsu-gosankiri.svg",
+    "black": "02-关东/岩松家/iwamatsu-gosankiri.black.png",
+    "white": "02-关东/岩松家/iwamatsu-gosankiri.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/岩松家/iwamatsu-gosankiri.color.png",
+    "atlasRect": [
+      1536,
+      1280,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "iwamatsu-onakaguro",
+    "clan": "岩松",
+    "clanJa": "岩松",
+    "region": "关东",
+    "province": "上野",
+    "base": "新田庄·金山城",
+    "roles": [
+      "国人",
+      "一门"
+    ],
+    "affiliations": [
+      "古河足利",
+      "山内上杉"
+    ],
+    "people": [
+      "岩松尚纯",
+      "岩松昌纯",
+      "岩松守纯"
+    ],
+    "name": "大中黒（旗指物の紋）",
+    "zh": "大中黑·旗指物纹",
+    "kind": "variant",
+    "note": "地方图书馆资料列岩松氏大中黑，家族史亦记其为旗指物用纹。本项提取纹样供棋子换色，圆轮和粗横带依传统构图绘制。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/iwama_k.html",
+      "https://www.lib.pref.saitama.jp/reference/docs/4cdbbb1513ac5b9e3f8e55e168906e67.pdf#page=12"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#475a39",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "onakaguro",
+    "sortOrder": 123,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/iwama_k.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件",
+      "https://www.lib.pref.saitama.jp/reference/docs/4cdbbb1513ac5b9e3f8e55e168906e67.pdf#page=12": "埼玉县立图书馆展示资料第 12 页，核对家族归属、纹名与构图"
+    },
+    "source": "src/kanto/iwamatsu-onakaguro.svg",
+    "black": "02-关东/岩松家/iwamatsu-onakaguro.black.png",
+    "white": "02-关东/岩松家/iwamatsu-onakaguro.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/岩松家/iwamatsu-onakaguro.color.png",
+    "atlasRect": [
+      1792,
+      1280,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "wada-kozuke-hiogi-mitsuhiki",
+    "clan": "和田（上野）",
+    "clanJa": "和田（上野）",
+    "region": "关东",
+    "province": "上野",
+    "base": "和田城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "山内上杉",
+      "武田",
+      "后北条"
+    ],
+    "people": [
+      "和田业繁",
+      "和田信业"
+    ],
+    "name": "三つ引両に檜扇",
+    "zh": "三引两桧扇",
+    "kind": "main",
+    "note": "上野和田氏，传承为桧扇上三引两。资料引《关东幕注文》只称桧扇，具体横引及扇绳布局按后世形制简化。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/wada_ue.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#30495b",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "fan-three-bars",
+    "sortOrder": 124,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/wada_ue.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/wada-kozuke-hiogi-mitsuhiki.svg",
+    "black": "02-关东/和田（上野）家/wada-kozuke-hiogi-mitsuhiki.black.png",
+    "white": "02-关东/和田（上野）家/wada-kozuke-hiogi-mitsuhiki.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/和田（上野）家/wada-kozuke-hiogi-mitsuhiki.color.png",
+    "atlasRect": [
+      0,
+      1536,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "nasu-ichimonji",
+    "clan": "那须",
+    "clanJa": "那須",
+    "region": "关东",
+    "province": "下野",
+    "base": "乌山城",
+    "roles": [
+      "大名",
+      "国人"
+    ],
+    "affiliations": [
+      "独立"
+    ],
+    "people": [
+      "那须政资",
+      "那须高资",
+      "那须资胤",
+      "那须资晴"
+    ],
+    "name": "一文字（丸輪）",
+    "zh": "圆轮一文字",
+    "kind": "main",
+    "note": "那须氏传统一文字，采用圆轮内一道略有起伏的横引。其近世菊一文字另项保存。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/nasu_k.html",
+      "https://www.lib.pref.saitama.jp/reference/docs/4cdbbb1513ac5b9e3f8e55e168906e67.pdf#page=12"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#69433c",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "nasu-one-bar",
+    "sortOrder": 125,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/nasu_k.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件",
+      "https://www.lib.pref.saitama.jp/reference/docs/4cdbbb1513ac5b9e3f8e55e168906e67.pdf#page=12": "埼玉县立图书馆展示资料第 12 页，核对家族归属、纹名与构图"
+    },
+    "source": "src/kanto/nasu-ichimonji.svg",
+    "black": "02-关东/那须家/nasu-ichimonji.black.png",
+    "white": "02-关东/那须家/nasu-ichimonji.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/那须家/nasu-ichimonji.color.png",
+    "atlasRect": [
+      256,
+      1536,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "nasu-kiku-ichimonji",
+    "clan": "那须",
+    "clanJa": "那須",
+    "region": "关东",
+    "province": "下野",
+    "base": "乌山城",
+    "roles": [
+      "大名",
+      "国人"
+    ],
+    "affiliations": [
+      "独立"
+    ],
+    "people": [
+      "那须政资",
+      "那须高资",
+      "那须资胤",
+      "那须资晴"
+    ],
+    "name": "十六葉菊に一文字（近世）",
+    "zh": "十六瓣菊一文字·近世",
+    "kind": "variant",
+    "note": "来源明确将十六瓣菊一文字称作近世那须氏用纹。本项作为后世变体保存，人物检索关联覆盖整个那须家，具体时代以此说明为准。",
+    "evidence": "近世纹样／家纹传承",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/nasu_k.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#69433c",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "kiku-one-bar",
+    "sortOrder": 125,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/nasu_k.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "periodNote": "近世纹样",
+    "source": "src/kanto/nasu-kiku-ichimonji.svg",
+    "black": "02-关东/那须家/nasu-kiku-ichimonji.black.png",
+    "white": "02-关东/那须家/nasu-kiku-ichimonji.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/那须家/nasu-kiku-ichimonji.color.png",
+    "atlasRect": [
+      512,
+      1536,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "ozeki-daki-hiiragi",
+    "clan": "大关",
+    "clanJa": "大関",
+    "region": "关东",
+    "province": "下野",
+    "base": "白旗城·黑羽城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "那须",
+      "丰臣",
+      "德川"
+    ],
+    "people": [
+      "大关高增",
+      "大关资增"
+    ],
+    "name": "十六角の抱き柊",
+    "zh": "十六角抱柊",
+    "kind": "main",
+    "note": "那须七骑之一、黑羽大关氏的抱柊传承。保留相抱的两枚锯齿叶及分明叶脉，细节按棋子尺寸重画。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/ozeki_k.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#3e5948",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "paired-holly",
+    "sortOrder": 126,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/ozeki_k.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/ozeki-daki-hiiragi.svg",
+    "black": "02-关东/大关家/ozeki-daki-hiiragi.black.png",
+    "white": "02-关东/大关家/ozeki-daki-hiiragi.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/大关家/ozeki-daki-hiiragi.color.png",
+    "atlasRect": [
+      768,
+      1536,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "otawara-kuginuki",
+    "clan": "大田原",
+    "clanJa": "大田原",
+    "region": "关东",
+    "province": "下野",
+    "base": "大田原城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "那须",
+      "丰臣",
+      "德川"
+    ],
+    "people": [
+      "大田原资清",
+      "大田原纲清",
+      "大田原晴清"
+    ],
+    "name": "丸に釘抜",
+    "zh": "圆轮钉拔",
+    "kind": "main",
+    "note": "那须七骑之一的大田原氏。圆内菱形方孔钉拔，采用家传纹类的通式。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/otawa_k.html",
+      "https://irohakamon.com/sengoku/#ootawaraharukiyo"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#66543e",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "maru-nail-puller",
+    "sortOrder": 127,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/otawa_k.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件",
+      "https://irohakamon.com/sengoku/#ootawaraharukiyo": "现代武将配纹索引，用于通行人物形象，尚未确证战国实物"
+    },
+    "source": "src/kanto/otawara-kuginuki.svg",
+    "black": "02-关东/大田原家/otawara-kuginuki.black.png",
+    "white": "02-关东/大田原家/otawara-kuginuki.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/大田原家/otawara-kuginuki.color.png",
+    "atlasRect": [
+      1024,
+      1536,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "otawara-oborozuki",
+    "clan": "大田原",
+    "clanJa": "大田原",
+    "region": "关东",
+    "province": "下野",
+    "base": "大田原城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "那须",
+      "丰臣",
+      "德川"
+    ],
+    "people": [
+      "大田原资清",
+      "大田原纲清",
+      "大田原晴清"
+    ],
+    "name": "朧月（家伝別紋）",
+    "zh": "胧月·家传别纹",
+    "kind": "variant",
+    "note": "家族纹章考察页称大田原氏与大关氏共用胧月，并将其解释为轮鼓纹的变形。本稿依中央留白满月、两侧内凹的传统几何结构重绘。作为家传别纹保存，未确认战国使用年代，未补出旗面布局。",
+    "evidence": "现代家纹资料／家传别纹",
+    "evidenceNote": "纹名与家族联系由现代资料支持，具体使用者和年代尚待实物或直接史料确认。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/otawa_k.html",
+      "http://www2.harimaya.com/sengoku/bukemon/bk_otawa.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#66543e",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "oboro-moon",
+    "sortOrder": 127,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/otawa_k.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件",
+      "http://www2.harimaya.com/sengoku/bukemon/bk_otawa.html": "家族纹章考察页明确并列大田原与大关的胧月传承，并展示轮鼓变形构图。具体战国使用形制仍属考察。"
+    },
+    "source": "src/kanto/otawara-oborozuki.svg",
+    "black": "02-关东/大田原家/otawara-oborozuki.black.png",
+    "white": "02-关东/大田原家/otawara-oborozuki.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/大田原家/otawara-oborozuki.color.png",
+    "atlasRect": [
+      1280,
+      1536,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "ashino-ichimonji-tomoe",
+    "clan": "芦野",
+    "clanJa": "蘆野・芦野",
+    "region": "关东",
+    "province": "下野",
+    "base": "芦野城",
+    "roles": [
+      "国人",
+      "家臣",
+      "一门"
+    ],
+    "affiliations": [
+      "那须",
+      "德川"
+    ],
+    "people": [
+      "芦野盛泰"
+    ],
+    "name": "一文字に右巴",
+    "zh": "一文字右巴",
+    "kind": "main",
+    "note": "芦野（蘆野）氏，那须七骑之一。上置一文字、下置单巴的传承式。巴的称谓随来源保留，方向以成图为准。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/asino_k.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#4e4462",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "one-bar-single-tomoe",
+    "sortOrder": 128,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/asino_k.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/ashino-ichimonji-tomoe.svg",
+    "black": "02-关东/芦野家/ashino-ichimonji-tomoe.black.png",
+    "white": "02-关东/芦野家/ashino-ichimonji-tomoe.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/芦野家/ashino-ichimonji-tomoe.color.png",
+    "atlasRect": [
+      1536,
+      1536,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "senbon-ichimonji",
+    "clan": "千本",
+    "clanJa": "千本",
+    "region": "关东",
+    "province": "下野",
+    "base": "千本城",
+    "roles": [
+      "国人",
+      "家臣",
+      "一门"
+    ],
+    "affiliations": [
+      "那须"
+    ],
+    "people": [
+      "千本资俊",
+      "千本资政"
+    ],
+    "name": "一文字",
+    "zh": "一文字",
+    "kind": "main",
+    "note": "那须一族千本氏的一文字传承。与其他那须支族共用纹类，独立编号保留家族归属。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/sen_bon.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#37575d",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "plain-one-bar",
+    "sortOrder": 129,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/sen_bon.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/senbon-ichimonji.svg",
+    "black": "02-关东/千本家/senbon-ichimonji.black.png",
+    "white": "02-关东/千本家/senbon-ichimonji.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/千本家/senbon-ichimonji.color.png",
+    "atlasRect": [
+      1792,
+      1536,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "fukuhara-shimotsuke-ichimonji",
+    "clan": "福原（下野）",
+    "clanJa": "福原（下野）",
+    "region": "关东",
+    "province": "下野",
+    "base": "福原城",
+    "roles": [
+      "国人",
+      "家臣",
+      "一门"
+    ],
+    "affiliations": [
+      "那须",
+      "德川"
+    ],
+    "people": [
+      "福原资孝",
+      "福原资俊"
+    ],
+    "name": "一文字",
+    "zh": "一文字",
+    "kind": "main",
+    "note": "那须一族福原氏的一文字传承。按下野支系归档，与其他地区的同姓家族分别处理。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/sim_huku.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#713f49",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "plain-one-bar",
+    "sortOrder": 130,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/sim_huku.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/fukuhara-shimotsuke-ichimonji.svg",
+    "black": "02-关东/福原（下野）家/fukuhara-shimotsuke-ichimonji.black.png",
+    "white": "02-关东/福原（下野）家/fukuhara-shimotsuke-ichimonji.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/福原（下野）家/fukuhara-shimotsuke-ichimonji.color.png",
+    "atlasRect": [
+      0,
+      1792,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "oyama-shimotsuke-futatsudomoe",
+    "clan": "小山",
+    "clanJa": "小山（下野）",
+    "region": "关东",
+    "province": "下野",
+    "base": "祇园城",
+    "roles": [
+      "国人",
+      "大名"
+    ],
+    "affiliations": [
+      "古河足利",
+      "后北条"
+    ],
+    "people": [
+      "小山高朝",
+      "小山秀纲"
+    ],
+    "name": "二つ巴（左右表記に異説）",
+    "zh": "二巴·左右异说",
+    "kind": "main",
+    "note": "埼玉县立图书馆表作左二巴，家族史资料表作二头右巴。两处所示图形方向一致，保留称谓差异，未单凭左右文字再造镜像变体。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/oyama.html",
+      "https://www.lib.pref.saitama.jp/reference/docs/4cdbbb1513ac5b9e3f8e55e168906e67.pdf#page=12"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#475a39",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "two-tomoe",
+    "sortOrder": 131,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/oyama.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件",
+      "https://www.lib.pref.saitama.jp/reference/docs/4cdbbb1513ac5b9e3f8e55e168906e67.pdf#page=12": "埼玉县立图书馆展示资料第 12 页，核对家族归属、纹名与构图"
+    },
+    "source": "src/kanto/oyama-shimotsuke-futatsudomoe.svg",
+    "black": "02-关东/小山家/oyama-shimotsuke-futatsudomoe.black.png",
+    "white": "02-关东/小山家/oyama-shimotsuke-futatsudomoe.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/小山家/oyama-shimotsuke-futatsudomoe.color.png",
+    "atlasRect": [
+      256,
+      1792,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "sano-hidari-mitsudomoe",
+    "clan": "佐野",
+    "clanJa": "佐野",
+    "region": "关东",
+    "province": "下野",
+    "base": "唐泽山城",
+    "roles": [
+      "国人",
+      "大名"
+    ],
+    "affiliations": [
+      "上杉",
+      "后北条"
+    ],
+    "people": [
+      "佐野昌纲",
+      "佐野宗纲",
+      "佐野房纲"
+    ],
+    "name": "左三つ巴",
+    "zh": "左三巴",
+    "kind": "main",
+    "note": "唐泽山佐野氏的三巴传承。来源提示左右巴的命名存在不同约定，图形按本库左三巴通式，引用名称随资料保留。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/sano_k.html",
+      "https://irohakamon.com/sengoku/#sanofusatsuna"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#30495b",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "three-left-tomoe",
+    "sortOrder": 132,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/sano_k.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件",
+      "https://irohakamon.com/sengoku/#sanofusatsuna": "现代武将配纹索引，用于通行人物形象，尚未确证战国实物"
+    },
+    "source": "src/kanto/sano-hidari-mitsudomoe.svg",
+    "black": "02-关东/佐野家/sano-hidari-mitsudomoe.black.png",
+    "white": "02-关东/佐野家/sano-hidari-mitsudomoe.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/佐野家/sano-hidari-mitsudomoe.color.png",
+    "atlasRect": [
+      512,
+      1792,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "mibu-hidari-mitsudomoe",
+    "clan": "壬生",
+    "clanJa": "壬生",
+    "region": "关东",
+    "province": "下野",
+    "base": "壬生城·鹿沼城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "宇都宫",
+      "后北条"
+    ],
+    "people": [
+      "壬生纲房",
+      "壬生纲雄",
+      "壬生义雄"
+    ],
+    "name": "左三つ巴",
+    "zh": "左三巴",
+    "kind": "main",
+    "note": "壬生城、鹿沼城壬生氏的通行三巴传承。与同属宇都宫家中的其他家族各存独立条目。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/mibu_k.html",
+      "https://irohakamon.com/sengoku/#mibutsunakatsu"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#69433c",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "three-left-tomoe",
+    "sortOrder": 133,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/mibu_k.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件",
+      "https://irohakamon.com/sengoku/#mibutsunakatsu": "现代武将配纹索引，用于通行人物形象，尚未确证战国实物"
+    },
+    "source": "src/kanto/mibu-hidari-mitsudomoe.svg",
+    "black": "02-关东/壬生家/mibu-hidari-mitsudomoe.black.png",
+    "white": "02-关东/壬生家/mibu-hidari-mitsudomoe.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/壬生家/mibu-hidari-mitsudomoe.color.png",
+    "atlasRect": [
+      768,
+      1792,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "haga-hidari-mitsudomoe",
+    "clan": "芳贺",
+    "clanJa": "芳賀",
+    "region": "关东",
+    "province": "下野",
+    "base": "飞山城·真冈城",
+    "roles": [
+      "家臣",
+      "国人"
+    ],
+    "affiliations": [
+      "宇都宫"
+    ],
+    "people": [
+      "芳贺高定",
+      "芳贺高继",
+      "芳贺高武"
+    ],
+    "name": "左三つ巴",
+    "zh": "左三巴",
+    "kind": "main",
+    "note": "宇都宫重臣芳贺氏。通行实纹与阴纹分别保存，尚未核明两者使用先后。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/haga_k.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#3e5948",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "three-left-tomoe",
+    "sortOrder": 134,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/haga_k.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/haga-hidari-mitsudomoe.svg",
+    "black": "02-关东/芳贺家/haga-hidari-mitsudomoe.black.png",
+    "white": "02-关东/芳贺家/haga-hidari-mitsudomoe.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/芳贺家/haga-hidari-mitsudomoe.color.png",
+    "atlasRect": [
+      1024,
+      1792,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "haga-kage-mitsudomoe",
+    "clan": "芳贺",
+    "clanJa": "芳賀",
+    "region": "关东",
+    "province": "下野",
+    "base": "飞山城·真冈城",
+    "roles": [
+      "家臣",
+      "国人"
+    ],
+    "affiliations": [
+      "宇都宫"
+    ],
+    "people": [
+      "芳贺高定",
+      "芳贺高继",
+      "芳贺高武"
+    ],
+    "name": "陰左三つ巴",
+    "zh": "阴左三巴",
+    "kind": "variant",
+    "note": "芳贺氏资料所列阴左三巴，保留三巴轮廓、内部透明。线宽按小尺寸可读性调整。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/haga_k.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#3e5948",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "outline-three-tomoe",
+    "sortOrder": 134,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/haga_k.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/haga-kage-mitsudomoe.svg",
+    "black": "02-关东/芳贺家/haga-kage-mitsudomoe.black.png",
+    "white": "02-关东/芳贺家/haga-kage-mitsudomoe.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/芳贺家/haga-kage-mitsudomoe.color.png",
+    "atlasRect": [
+      1280,
+      1792,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "mashiko-mitsudomoe",
+    "clan": "益子",
+    "clanJa": "益子",
+    "region": "关东",
+    "province": "下野",
+    "base": "益子城·西明寺城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "宇都宫"
+    ],
+    "people": [
+      "益子胜宗",
+      "益子家宗"
+    ],
+    "name": "三つ巴",
+    "zh": "三巴",
+    "kind": "main",
+    "note": "益子氏的三巴传承。未核到该支系特定时期的左右旋规制，采用库内通式，方向以成图为准。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/masiko_k.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#66543e",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "three-left-tomoe",
+    "sortOrder": 135,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/masiko_k.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/mashiko-mitsudomoe.svg",
+    "black": "02-关东/益子家/mashiko-mitsudomoe.black.png",
+    "white": "02-关东/益子家/mashiko-mitsudomoe.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/益子家/mashiko-mitsudomoe.color.png",
+    "atlasRect": [
+      1536,
+      1792,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "motegi-hana-suhama",
+    "clan": "茂木",
+    "clanJa": "茂木",
+    "region": "关东",
+    "province": "下野",
+    "base": "茂木城（桔梗城）",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "宇都宫",
+      "佐竹"
+    ],
+    "people": [
+      "茂木治良"
+    ],
+    "name": "花洲浜",
+    "zh": "花洲滨",
+    "kind": "main",
+    "note": "茂木氏通行花洲滨，五个角状花瓣呈放射状连接。依家族资料所示轮廓独立简化，与普通三圆洲滨分项保存。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/motegi.html",
+      "https://irohakamon.com/sengoku/#motegiharuyoshi"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#4e4462",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "flower-suhama",
+    "sortOrder": 136,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/motegi.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件",
+      "https://irohakamon.com/sengoku/#motegiharuyoshi": "现代武将配纹索引，用于通行人物形象，尚未确证战国实物"
+    },
+    "source": "src/kanto/motegi-hana-suhama.svg",
+    "black": "02-关东/茂木家/motegi-hana-suhama.black.png",
+    "white": "02-关东/茂木家/motegi-hana-suhama.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/茂木家/motegi-hana-suhama.color.png",
+    "atlasRect": [
+      1792,
+      1792,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "motegi-suhama",
+    "clan": "茂木",
+    "clanJa": "茂木",
+    "region": "关东",
+    "province": "下野",
+    "base": "茂木城（桔梗城）",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "宇都宫",
+      "佐竹"
+    ],
+    "people": [
+      "茂木治良"
+    ],
+    "name": "洲浜",
+    "zh": "洲滨",
+    "kind": "variant",
+    "note": "茂木氏家族资料并列的普通洲滨传承，采用三洲滨通式，未据此判定其年代早晚。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/motegi.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#4e4462",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "suhama",
+    "sortOrder": 136,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/motegi.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/motegi-suhama.svg",
+    "black": "02-关东/茂木家/motegi-suhama.black.png",
+    "white": "02-关东/茂木家/motegi-suhama.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/茂木家/motegi-suhama.color.png",
+    "atlasRect": [
+      0,
+      2048,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "minagawa-futatsudomoe",
+    "clan": "皆川",
+    "clanJa": "皆川",
+    "region": "关东",
+    "province": "下野",
+    "base": "皆川城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "后北条",
+      "德川"
+    ],
+    "people": [
+      "皆川俊宗",
+      "皆川广照"
+    ],
+    "name": "二つ巴",
+    "zh": "二巴",
+    "kind": "main",
+    "note": "皆川氏的传承二巴，与其长沼、小山系谱关系分开记录，不以同宗关系直接推断其他纹样。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/minaga_k.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#37575d",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "two-tomoe",
+    "sortOrder": 137,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/minaga_k.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/minagawa-futatsudomoe.svg",
+    "black": "02-关东/皆川家/minagawa-futatsudomoe.black.png",
+    "white": "02-关东/皆川家/minagawa-futatsudomoe.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/皆川家/minagawa-futatsudomoe.color.png",
+    "atlasRect": [
+      256,
+      2048,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "shioya-mitsudomoe",
+    "clan": "盐谷",
+    "clanJa": "塩谷",
+    "region": "关东",
+    "province": "下野",
+    "base": "川崎城",
+    "roles": [
+      "国人",
+      "家臣",
+      "一门"
+    ],
+    "affiliations": [
+      "宇都宫"
+    ],
+    "people": [
+      "盐谷孝信"
+    ],
+    "name": "三つ巴",
+    "zh": "三巴",
+    "kind": "main",
+    "note": "川崎城盐谷氏的三巴传承。现代家族资料未给出可确证全部时期的左右旋规定，成图采用库内通式。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/ut_sioya.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#475a39",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "three-left-tomoe",
+    "sortOrder": 139,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/ut_sioya.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/shioya-mitsudomoe.svg",
+    "black": "02-关东/盐谷家/shioya-mitsudomoe.black.png",
+    "white": "02-关东/盐谷家/shioya-mitsudomoe.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/盐谷家/shioya-mitsudomoe.color.png",
+    "atlasRect": [
+      512,
+      2048,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "nagao-ashikaga-kuyo-tomoe",
+    "clan": "长尾（足利）",
+    "clanJa": "長尾（足利）",
+    "region": "关东",
+    "province": "下野",
+    "base": "足利城·馆林城",
+    "roles": [
+      "家臣",
+      "国人"
+    ],
+    "affiliations": [
+      "山内上杉",
+      "上杉",
+      "后北条"
+    ],
+    "people": [
+      "长尾景人",
+      "长尾显长"
+    ],
+    "name": "九曜巴",
+    "zh": "九曜巴",
+    "kind": "main",
+    "note": "足利长尾氏，与白井长尾和越后长尾分别归档。资料列九曜巴，共同纹类保留相同结构。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/as_nagao.html",
+      "https://www.lib.pref.saitama.jp/reference/docs/4cdbbb1513ac5b9e3f8e55e168906e67.pdf#page=12"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#30495b",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "nine-tomoe",
+    "sortOrder": 140,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/as_nagao.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件",
+      "https://www.lib.pref.saitama.jp/reference/docs/4cdbbb1513ac5b9e3f8e55e168906e67.pdf#page=12": "埼玉县立图书馆展示资料第 12 页，核对家族归属、纹名与构图"
+    },
+    "source": "src/kanto/nagao-ashikaga-kuyo-tomoe.svg",
+    "black": "02-关东/长尾（足利）家/nagao-ashikaga-kuyo-tomoe.black.png",
+    "white": "02-关东/长尾（足利）家/nagao-ashikaga-kuyo-tomoe.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/长尾（足利）家/nagao-ashikaga-kuyo-tomoe.color.png",
+    "atlasRect": [
+      768,
+      2048,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "oda-hitachi-suhama",
+    "clan": "小田",
+    "clanJa": "小田（常陸）",
+    "region": "关东",
+    "province": "常陆",
+    "base": "小田城",
+    "roles": [
+      "大名",
+      "国人"
+    ],
+    "affiliations": [
+      "独立",
+      "后北条"
+    ],
+    "people": [
+      "小田政治",
+      "小田氏治"
+    ],
+    "name": "洲浜",
+    "zh": "洲滨",
+    "kind": "main",
+    "note": "常陆小田氏的洲滨传承。参考资料特别提醒旧字辨读造成的三鳞误认，保留洲滨传统形制。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/f_oda.html",
+      "https://irohakamon.com/sengoku/#odaujiharu"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#69433c",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "suhama",
+    "sortOrder": 141,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/f_oda.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件",
+      "https://irohakamon.com/sengoku/#odaujiharu": "现代武将配纹索引，用于通行人物形象，尚未确证战国实物"
+    },
+    "source": "src/kanto/oda-hitachi-suhama.svg",
+    "black": "02-关东/小田家/oda-hitachi-suhama.black.png",
+    "white": "02-关东/小田家/oda-hitachi-suhama.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/小田家/oda-hitachi-suhama.color.png",
+    "atlasRect": [
+      1024,
+      2048,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "makabe-tachibana",
+    "clan": "真壁",
+    "clanJa": "真壁",
+    "region": "关东",
+    "province": "常陆",
+    "base": "真壁城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "佐竹"
+    ],
+    "people": [
+      "真壁久干",
+      "真壁氏干"
+    ],
+    "name": "橘",
+    "zh": "橘",
+    "kind": "main",
+    "note": "常陆真壁氏。采用传统橘的叶、果及中央花萼结构，细叶脉适度简化。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/makabe_k.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#3e5948",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "tachibana",
+    "sortOrder": 142,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/makabe_k.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/makabe-tachibana.svg",
+    "black": "02-关东/真壁家/makabe-tachibana.black.png",
+    "white": "02-关东/真壁家/makabe-tachibana.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/真壁家/makabe-tachibana.color.png",
+    "atlasRect": [
+      1280,
+      2048,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "tagaya-mokko-ichimonji",
+    "clan": "多贺谷",
+    "clanJa": "多賀谷",
+    "region": "关东",
+    "province": "常陆",
+    "base": "下妻城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "结城",
+      "佐竹"
+    ],
+    "people": [
+      "多贺谷政经",
+      "多贺谷重经"
+    ],
+    "name": "木瓜に一文字",
+    "zh": "木瓜一文字",
+    "kind": "main",
+    "note": "下妻多贺谷氏，四向木瓜外轮内置一文字。以常陆据点归档，祖地与同姓支系关系不由纹样推定。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/tagaya_k.html",
+      "https://irohakamon.com/sengoku/#tagayamasatsune"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#66543e",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "mokko-one-bar",
+    "sortOrder": 143,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/tagaya_k.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件",
+      "https://irohakamon.com/sengoku/#tagayamasatsune": "现代武将配纹索引，用于通行人物形象，尚未确证战国实物"
+    },
+    "source": "src/kanto/tagaya-mokko-ichimonji.svg",
+    "black": "02-关东/多贺谷家/tagaya-mokko-ichimonji.black.png",
+    "white": "02-关东/多贺谷家/tagaya-mokko-ichimonji.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/多贺谷家/tagaya-mokko-ichimonji.color.png",
+    "atlasRect": [
+      1536,
+      2048,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "edo-hitachi-hidari-mitsudomoe",
+    "clan": "江户（常陆）",
+    "clanJa": "江戸（常陸）",
+    "region": "关东",
+    "province": "常陆",
+    "base": "水户城",
+    "roles": [
+      "国人",
+      "大名"
+    ],
+    "affiliations": [
+      "独立",
+      "佐竹"
+    ],
+    "people": [
+      "江户忠通",
+      "江户重通"
+    ],
+    "name": "左三つ巴",
+    "zh": "左三巴",
+    "kind": "main",
+    "note": "水户城常陆江户氏，与武藏江户氏分别处理。资料并列左三巴及圆轮蔦传承。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/edo_k.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#4e4462",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "three-left-tomoe",
+    "sortOrder": 144,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/edo_k.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/edo-hitachi-hidari-mitsudomoe.svg",
+    "black": "02-关东/江户（常陆）家/edo-hitachi-hidari-mitsudomoe.black.png",
+    "white": "02-关东/江户（常陆）家/edo-hitachi-hidari-mitsudomoe.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/江户（常陆）家/edo-hitachi-hidari-mitsudomoe.color.png",
+    "atlasRect": [
+      1792,
+      2048,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "edo-hitachi-maru-tsuta",
+    "clan": "江户（常陆）",
+    "clanJa": "江戸（常陸）",
+    "region": "关东",
+    "province": "常陆",
+    "base": "水户城",
+    "roles": [
+      "国人",
+      "大名"
+    ],
+    "affiliations": [
+      "独立",
+      "佐竹"
+    ],
+    "people": [
+      "江户忠通",
+      "江户重通"
+    ],
+    "name": "丸に蔦",
+    "zh": "圆轮蔦",
+    "kind": "variant",
+    "note": "常陆江户氏资料另列圆轮蔦，三裂叶轮廓与叶脉独立重绘。具体用纹年代待考。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/edo_k.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#4e4462",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "maru-ivy",
+    "sortOrder": 144,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/edo_k.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/edo-hitachi-maru-tsuta.svg",
+    "black": "02-关东/江户（常陆）家/edo-hitachi-maru-tsuta.black.png",
+    "white": "02-关东/江户（常陆）家/edo-hitachi-maru-tsuta.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/江户（常陆）家/edo-hitachi-maru-tsuta.color.png",
+    "atlasRect": [
+      0,
+      2304,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "daijo-mukai-cho",
+    "clan": "大掾",
+    "clanJa": "大掾",
+    "region": "关东",
+    "province": "常陆",
+    "base": "府中城",
+    "roles": [
+      "国人",
+      "大名"
+    ],
+    "affiliations": [
+      "独立"
+    ],
+    "people": [
+      "大掾贞国",
+      "大掾清干"
+    ],
+    "name": "対い蝶",
+    "zh": "对蝶",
+    "kind": "main",
+    "note": "参考资料引《室町武鉴》对蝶记载。本图保留两只蝶相向的构图，翅缘及细羽为棋子尺寸简化式。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/daizyo_k.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#37575d",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "facing-butterflies",
+    "sortOrder": 145,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/daizyo_k.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/daijo-mukai-cho.svg",
+    "black": "02-关东/大掾家/daijo-mukai-cho.black.png",
+    "white": "02-关东/大掾家/daijo-mukai-cho.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/大掾家/daijo-mukai-cho.color.png",
+    "atlasRect": [
+      256,
+      2304,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "daijo-mitsudomoe",
+    "clan": "大掾",
+    "clanJa": "大掾",
+    "region": "关东",
+    "province": "常陆",
+    "base": "府中城",
+    "roles": [
+      "国人",
+      "大名"
+    ],
+    "affiliations": [
+      "独立"
+    ],
+    "people": [
+      "大掾贞国",
+      "大掾清干"
+    ],
+    "name": "三つ巴",
+    "zh": "三巴",
+    "kind": "variant",
+    "note": "大掾氏另有三巴说，资料将其与鹿岛神宫关系联系，具体传承仍待实物核对。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/daizyo_k.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#37575d",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "three-left-tomoe",
+    "sortOrder": 145,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/daizyo_k.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/daijo-mitsudomoe.svg",
+    "black": "02-关东/大掾家/daijo-mitsudomoe.black.png",
+    "white": "02-关东/大掾家/daijo-mitsudomoe.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/大掾家/daijo-mitsudomoe.color.png",
+    "atlasRect": [
+      512,
+      2304,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "mizunoya-mitsudomoe",
+    "clan": "水谷",
+    "clanJa": "水谷",
+    "region": "关东",
+    "province": "常陆",
+    "base": "下馆城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "结城",
+      "德川"
+    ],
+    "people": [
+      "水谷正村（蟠龙斋）",
+      "水谷胜俊"
+    ],
+    "name": "三つ巴",
+    "zh": "三巴",
+    "kind": "main",
+    "note": "下馆水谷氏的三巴传承。以常陆据点归档，三巴方向采用库内通式。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/mizuya_k.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#713f49",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "three-left-tomoe",
+    "sortOrder": 146,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/mizuya_k.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/mizunoya-mitsudomoe.svg",
+    "black": "02-关东/水谷家/mizunoya-mitsudomoe.black.png",
+    "white": "02-关东/水谷家/mizunoya-mitsudomoe.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/水谷家/mizunoya-mitsudomoe.color.png",
+    "atlasRect": [
+      768,
+      2304,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "shishido-hitachi-suhama",
+    "clan": "宍户（常陆）",
+    "clanJa": "宍戸（常陸）",
+    "region": "关东",
+    "province": "常陆",
+    "base": "宍户城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "小田",
+      "佐竹"
+    ],
+    "people": [
+      "宍户义纲",
+      "宍户义长",
+      "宍户义利"
+    ],
+    "name": "洲浜",
+    "zh": "洲滨",
+    "kind": "main",
+    "note": "常陆宍户氏。地方图书馆资料将常陆宍户与洲滨对应，与安艺宍户氏分开归档。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/sisido_hit.html",
+      "https://www.lib.pref.saitama.jp/reference/docs/4cdbbb1513ac5b9e3f8e55e168906e67.pdf#page=12"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#475a39",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "suhama",
+    "sortOrder": 147,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/sisido_hit.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件",
+      "https://www.lib.pref.saitama.jp/reference/docs/4cdbbb1513ac5b9e3f8e55e168906e67.pdf#page=12": "埼玉县立图书馆展示资料第 12 页，核对家族归属、纹名与构图"
+    },
+    "source": "src/kanto/shishido-hitachi-suhama.svg",
+    "black": "02-关东/宍户（常陆）家/shishido-hitachi-suhama.black.png",
+    "white": "02-关东/宍户（常陆）家/shishido-hitachi-suhama.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/宍户（常陆）家/shishido-hitachi-suhama.color.png",
+    "atlasRect": [
+      1024,
+      2304,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "kasama-fuji-tomoe",
+    "clan": "笠间",
+    "clanJa": "笠間",
+    "region": "关东",
+    "province": "常陆",
+    "base": "笠间城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "宇都宫",
+      "后北条"
+    ],
+    "people": [
+      "笠间纲家"
+    ],
+    "name": "藤巴",
+    "zh": "藤巴",
+    "kind": "main",
+    "note": "笠间氏的藤巴传承，三组藤房沿螺旋方向围绕三叶中心排列。花房、茎线与枝叶为独立重画的几何简化式，未作为原图摹本。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/kasama_k.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#30495b",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "wisteria-tomoe",
+    "sortOrder": 148,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/kasama_k.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/kasama-fuji-tomoe.svg",
+    "black": "02-关东/笠间家/kasama-fuji-tomoe.black.png",
+    "white": "02-关东/笠间家/kasama-fuji-tomoe.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/笠间家/kasama-fuji-tomoe.color.png",
+    "atlasRect": [
+      1280,
+      2304,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "kasama-mitsudomoe",
+    "clan": "笠间",
+    "clanJa": "笠間",
+    "region": "关东",
+    "province": "常陆",
+    "base": "笠间城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "宇都宫",
+      "后北条"
+    ],
+    "people": [
+      "笠间纲家"
+    ],
+    "name": "三つ巴",
+    "zh": "三巴",
+    "kind": "variant",
+    "note": "笠间氏家族资料另列三巴。与藤巴分项，未据此判断先后或宣称特定家主亲用。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/kasama_k.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#30495b",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "three-left-tomoe",
+    "sortOrder": 148,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/kasama_k.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/kasama-mitsudomoe.svg",
+    "black": "02-关东/笠间家/kasama-mitsudomoe.black.png",
+    "white": "02-关东/笠间家/kasama-mitsudomoe.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/笠间家/kasama-mitsudomoe.color.png",
+    "atlasRect": [
+      1536,
+      2304,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "onozaki-hidari-futatsudomoe",
+    "clan": "小野崎",
+    "clanJa": "小野崎",
+    "region": "关东",
+    "province": "常陆",
+    "base": "额田城·石神城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "佐竹"
+    ],
+    "people": [
+      "小野崎通老"
+    ],
+    "name": "左二つ巴",
+    "zh": "左二巴",
+    "kind": "main",
+    "note": "常陆小野崎氏的左二巴传承。方向与本批二巴图形保持一致，名称依本项资料保留。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/onozaki.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#69433c",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "two-tomoe",
+    "sortOrder": 149,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/onozaki.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/onozaki-hidari-futatsudomoe.svg",
+    "black": "02-关东/小野崎家/onozaki-hidari-futatsudomoe.black.png",
+    "white": "02-关东/小野崎家/onozaki-hidari-futatsudomoe.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/小野崎家/onozaki-hidari-futatsudomoe.color.png",
+    "atlasRect": [
+      1792,
+      2304,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "ashikaga-koga-futatsuhiki",
+    "clan": "足利（古河）",
+    "clanJa": "足利（古河公方）",
+    "region": "关东",
+    "province": "下总",
+    "base": "古河御所",
+    "roles": [
+      "公方",
+      "一门"
+    ],
+    "affiliations": [
+      "古河足利"
+    ],
+    "people": [
+      "足利成氏",
+      "足利高基",
+      "足利晴氏",
+      "足利义氏"
+    ],
+    "name": "足利二つ引",
+    "zh": "足利二引两",
+    "kind": "main",
+    "note": "古河公方足利氏，按下总古河御所单列。共同二引两传统形制与京都足利分别保留家族编号。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/kasika_k_dj.html",
+      "https://www.lib.pref.saitama.jp/reference/docs/4cdbbb1513ac5b9e3f8e55e168906e67.pdf#page=12"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#3e5948",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "ashikaga-two-bars",
+    "sortOrder": 150,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/kasika_k_dj.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件",
+      "https://www.lib.pref.saitama.jp/reference/docs/4cdbbb1513ac5b9e3f8e55e168906e67.pdf#page=12": "埼玉县立图书馆展示资料第 12 页，核对家族归属、纹名与构图"
+    },
+    "source": "src/kanto/ashikaga-koga-futatsuhiki.svg",
+    "black": "02-关东/足利（古河）家/ashikaga-koga-futatsuhiki.black.png",
+    "white": "02-关东/足利（古河）家/ashikaga-koga-futatsuhiki.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/足利（古河）家/ashikaga-koga-futatsuhiki.color.png",
+    "atlasRect": [
+      0,
+      2560,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "ashikaga-koga-gosankiri",
+    "clan": "足利（古河）",
+    "clanJa": "足利（古河公方）",
+    "region": "关东",
+    "province": "下总",
+    "base": "古河御所",
+    "roles": [
+      "公方",
+      "一门"
+    ],
+    "affiliations": [
+      "古河足利"
+    ],
+    "people": [
+      "足利成氏",
+      "足利高基",
+      "足利晴氏",
+      "足利义氏"
+    ],
+    "name": "五三の桐",
+    "zh": "五三桐",
+    "kind": "variant",
+    "note": "公方系足利家族资料列五三桐别纹，具体家主、时期及用途尚待逐件核实。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/kasika_k_dj.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#3e5948",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "gosan-kiri",
+    "sortOrder": 150,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/kasika_k_dj.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/ashikaga-koga-gosankiri.svg",
+    "black": "02-关东/足利（古河）家/ashikaga-koga-gosankiri.black.png",
+    "white": "02-关东/足利（古河）家/ashikaga-koga-gosankiri.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/足利（古河）家/ashikaga-koga-gosankiri.color.png",
+    "atlasRect": [
+      256,
+      2560,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "ashikaga-oyumi-futatsuhiki",
+    "clan": "足利（小弓）",
+    "clanJa": "足利（小弓公方）",
+    "region": "关东",
+    "province": "下总",
+    "base": "小弓御所",
+    "roles": [
+      "公方",
+      "一门"
+    ],
+    "affiliations": [
+      "小弓足利",
+      "里见",
+      "真里谷武田"
+    ],
+    "people": [
+      "足利义明"
+    ],
+    "name": "足利二つ引",
+    "zh": "足利二引两",
+    "kind": "main",
+    "note": "小弓公方义明一系独立条目。采用该公方系资料所列足利二引两，未凭支系另造图案。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/kasika_k_dj.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#66543e",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "ashikaga-two-bars",
+    "sortOrder": 151,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/kasika_k_dj.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/ashikaga-oyumi-futatsuhiki.svg",
+    "black": "02-关东/足利（小弓）家/ashikaga-oyumi-futatsuhiki.black.png",
+    "white": "02-关东/足利（小弓）家/ashikaga-oyumi-futatsuhiki.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/足利（小弓）家/ashikaga-oyumi-futatsuhiki.color.png",
+    "atlasRect": [
+      512,
+      2560,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "yuki-shimosa-hidari-mitsudomoe",
+    "clan": "结城",
+    "clanJa": "結城（下総）",
+    "region": "关东",
+    "province": "下总",
+    "base": "结城城",
+    "roles": [
+      "国人",
+      "大名"
+    ],
+    "affiliations": [
+      "古河足利",
+      "德川"
+    ],
+    "people": [
+      "结城政胜",
+      "结城晴朝",
+      "结城秀康"
+    ],
+    "name": "左三つ巴",
+    "zh": "左三巴",
+    "kind": "main",
+    "note": "下总结城氏，与白河结城分别处理。地方图书馆资料列左三巴。结城秀康仅作家族检索关联，不代表本项可覆盖其全部时期。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/yuki.html",
+      "https://www.lib.pref.saitama.jp/reference/docs/4cdbbb1513ac5b9e3f8e55e168906e67.pdf#page=12",
+      "https://irohakamon.com/sengoku/#yuukiharutomo"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#4e4462",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "three-left-tomoe",
+    "sortOrder": 152,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/yuki.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件",
+      "https://www.lib.pref.saitama.jp/reference/docs/4cdbbb1513ac5b9e3f8e55e168906e67.pdf#page=12": "埼玉县立图书馆展示资料第 12 页，核对家族归属、纹名与构图",
+      "https://irohakamon.com/sengoku/#yuukiharutomo": "现代武将配纹索引，用于通行人物形象，尚未确证战国实物"
+    },
+    "source": "src/kanto/yuki-shimosa-hidari-mitsudomoe.svg",
+    "black": "02-关东/结城家/yuki-shimosa-hidari-mitsudomoe.black.png",
+    "white": "02-关东/结城家/yuki-shimosa-hidari-mitsudomoe.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/结城家/yuki-shimosa-hidari-mitsudomoe.color.png",
+    "atlasRect": [
+      768,
+      2560,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "takagi-shimosa-igeta-tachibana",
+    "clan": "高城",
+    "clanJa": "高城（下総）",
+    "region": "关东",
+    "province": "下总",
+    "base": "根木内城·小金城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "千叶",
+      "原（下总）",
+      "后北条"
+    ],
+    "people": [
+      "高城胤吉",
+      "高城胤辰",
+      "高城胤则"
+    ],
+    "name": "細井桁に橘",
+    "zh": "细井桁橘",
+    "kind": "main",
+    "note": "下总小金高城氏的家传形制，细井桁框内置橘。与月星、现代人物配纹九曜分别保存。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/takagi_k.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#37575d",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "igeta-tachibana",
+    "sortOrder": 153,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/takagi_k.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/takagi-shimosa-igeta-tachibana.svg",
+    "black": "02-关东/高城家/takagi-shimosa-igeta-tachibana.black.png",
+    "white": "02-关东/高城家/takagi-shimosa-igeta-tachibana.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/高城家/takagi-shimosa-igeta-tachibana.color.png",
+    "atlasRect": [
+      1024,
+      2560,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "takagi-shimosa-tsukiboshi",
+    "clan": "高城",
+    "clanJa": "高城（下総）",
+    "region": "关东",
+    "province": "下总",
+    "base": "根木内城·小金城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "千叶",
+      "原（下总）",
+      "后北条"
+    ],
+    "people": [
+      "高城胤吉",
+      "高城胤辰",
+      "高城胤则"
+    ],
+    "name": "月星",
+    "zh": "月星",
+    "kind": "variant",
+    "note": "高城氏家族资料并列的月星传承。与千叶系常见月星采用同一纹类构图，尚未核到此款的确切使用年代。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/takagi_k.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#37575d",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "moon-star",
+    "sortOrder": 153,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/takagi_k.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/takagi-shimosa-tsukiboshi.svg",
+    "black": "02-关东/高城家/takagi-shimosa-tsukiboshi.black.png",
+    "white": "02-关东/高城家/takagi-shimosa-tsukiboshi.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/高城家/takagi-shimosa-tsukiboshi.color.png",
+    "atlasRect": [
+      1280,
+      2560,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "takagi-shimosa-kuyo",
+    "clan": "高城",
+    "clanJa": "高城（下総）",
+    "region": "关东",
+    "province": "下总",
+    "base": "根木内城·小金城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "千叶",
+      "原（下总）",
+      "后北条"
+    ],
+    "people": [
+      "高城胤吉",
+      "高城胤辰",
+      "高城胤则"
+    ],
+    "name": "九曜（人物図録）",
+    "zh": "九曜·人物图录",
+    "kind": "variant",
+    "note": "现代武将家纹索引将高城胤辰配为九曜。与家族史所列细井桁橘、月星并列保存，归属差异保留于说明。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/takagi_k.html",
+      "https://irohakamon.com/sengoku/#takagitanetoki"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#37575d",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "kuyo",
+    "sortOrder": 153,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/takagi_k.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件",
+      "https://irohakamon.com/sengoku/#takagitanetoki": "现代武将配纹索引，用于通行人物形象，尚未确证战国实物"
+    },
+    "source": "src/kanto/takagi-shimosa-kuyo.svg",
+    "black": "02-关东/高城家/takagi-shimosa-kuyo.black.png",
+    "white": "02-关东/高城家/takagi-shimosa-kuyo.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/高城家/takagi-shimosa-kuyo.color.png",
+    "atlasRect": [
+      1536,
+      2560,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "hara-shimosa-tsuki-kuyo",
+    "clan": "原（下总）",
+    "clanJa": "原（下総）",
+    "region": "关东",
+    "province": "下总",
+    "base": "小弓城·臼井城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "千叶",
+      "后北条"
+    ],
+    "people": [
+      "原胤房",
+      "原胤贞",
+      "原胤荣"
+    ],
+    "name": "月星（九曜に半月）",
+    "zh": "月心九曜",
+    "kind": "main",
+    "note": "千叶重臣、下总原氏，原胤贞等的家族条目。中心新月、外环八曜，沿用该纹类的独立绘稿。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/c_hara_k.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#713f49",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "eight-stars-moon",
+    "sortOrder": 154,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/c_hara_k.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/hara-shimosa-tsuki-kuyo.svg",
+    "black": "02-关东/原（下总）家/hara-shimosa-tsuki-kuyo.black.png",
+    "white": "02-关东/原（下总）家/hara-shimosa-tsuki-kuyo.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/原（下总）家/hara-shimosa-tsuki-kuyo.color.png",
+    "atlasRect": [
+      1792,
+      2560,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "yanada-mizu-aoi",
+    "clan": "簗田",
+    "clanJa": "簗田・梁田",
+    "region": "关东",
+    "province": "下总",
+    "base": "关宿城·水海城",
+    "roles": [
+      "家臣",
+      "国人"
+    ],
+    "affiliations": [
+      "古河足利"
+    ],
+    "people": [
+      "簗田高助",
+      "簗田晴助",
+      "簗田持助"
+    ],
+    "name": "水葵三本立ち",
+    "zh": "三立水葵",
+    "kind": "main",
+    "note": "关宿簗田氏（亦写梁田）。资料题名为三立水葵，另有图示差异。本项按三枚心形葵叶、水纹及圆轮重绘，具体战国实物尚待核实。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/yanada_k.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#475a39",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "three-water-aoi",
+    "sortOrder": 155,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/yanada_k.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/yanada-mizu-aoi.svg",
+    "black": "02-关东/簗田家/yanada-mizu-aoi.black.png",
+    "white": "02-关东/簗田家/yanada-mizu-aoi.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/簗田家/yanada-mizu-aoi.color.png",
+    "atlasRect": [
+      0,
+      2816,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "toki-mangi-kikyo",
+    "clan": "土岐（万喜）",
+    "clanJa": "土岐（万喜）",
+    "region": "关东",
+    "province": "上总",
+    "base": "万喜城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "里见",
+      "后北条"
+    ],
+    "people": [
+      "土岐为赖",
+      "土岐赖春"
+    ],
+    "name": "桔梗",
+    "zh": "桔梗",
+    "kind": "main",
+    "note": "上总万喜土岐氏，按该支系独立归档。采用五瓣桔梗传统构图，具体色值属于游戏展示。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/mak_toki.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#30495b",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "kikyo",
+    "sortOrder": 156,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/mak_toki.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/toki-mangi-kikyo.svg",
+    "black": "02-关东/土岐（万喜）家/toki-mangi-kikyo.black.png",
+    "white": "02-关东/土岐（万喜）家/toki-mangi-kikyo.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/土岐（万喜）家/toki-mangi-kikyo.color.png",
+    "atlasRect": [
+      256,
+      2816,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "takeda-mariyatsu-hishi",
+    "clan": "武田（真里谷）",
+    "clanJa": "武田（真里谷）",
+    "region": "关东",
+    "province": "上总",
+    "base": "真里谷城",
+    "roles": [
+      "国人",
+      "大名",
+      "一门"
+    ],
+    "affiliations": [
+      "小弓足利",
+      "后北条"
+    ],
+    "people": [
+      "真里谷信保",
+      "真里谷信隆",
+      "真里谷信应"
+    ],
+    "name": "割菱",
+    "zh": "割菱",
+    "kind": "main",
+    "note": "上总真里谷武田氏，单列地方支系，人物与据点同甲斐武田分别记录。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/k_take_k.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#69433c",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "takeda-hishi",
+    "sortOrder": 157,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/k_take_k.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/takeda-mariyatsu-hishi.svg",
+    "black": "02-关东/武田（真里谷）家/takeda-mariyatsu-hishi.black.png",
+    "white": "02-关东/武田（真里谷）家/takeda-mariyatsu-hishi.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/武田（真里谷）家/takeda-mariyatsu-hishi.color.png",
+    "atlasRect": [
+      512,
+      2816,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "sakai-kazusa-mitsudomoe",
+    "clan": "酒井（上总）",
+    "clanJa": "酒井（上総）",
+    "region": "关东",
+    "province": "上总",
+    "base": "土气城·东金城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "千叶",
+      "里见",
+      "后北条"
+    ],
+    "people": [
+      "酒井胤治",
+      "酒井康治",
+      "酒井政辰"
+    ],
+    "name": "三つ巴（上総酒井）",
+    "zh": "三巴·上总酒井",
+    "kind": "main",
+    "note": "土气、东金酒井氏。家族史资料引《长仓追罚记》“上总の境はともえ”，本图按三巴通式重绘，未据此补出未记载的旗色。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/kz_sakai.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#3e5948",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "three-left-tomoe",
+    "sortOrder": 158,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/kz_sakai.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件"
+    },
+    "source": "src/kanto/sakai-kazusa-mitsudomoe.svg",
+    "black": "02-关东/酒井（上总）家/sakai-kazusa-mitsudomoe.black.png",
+    "white": "02-关东/酒井（上总）家/sakai-kazusa-mitsudomoe.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/酒井（上总）家/sakai-kazusa-mitsudomoe.color.png",
+    "atlasRect": [
+      768,
+      2816,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "satomi-awa-futatsuhiki",
+    "clan": "里见",
+    "clanJa": "里見（安房）",
+    "region": "关东",
+    "province": "安房",
+    "base": "稻村城·冈本城、馆山城",
+    "roles": [
+      "大名"
+    ],
+    "affiliations": [
+      "里见"
+    ],
+    "people": [
+      "里见义尧",
+      "里见义弘",
+      "里见义赖",
+      "里见义康"
+    ],
+    "name": "丸に二つ引両",
+    "zh": "圆轮二引两",
+    "kind": "main",
+    "note": "安房里见氏的传承二引两。按现代家族史资料及人物配纹索引归档，未据此确定各代家督唯一使用的式样。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/satomi.html",
+      "https://irohakamon.com/sengoku/#satomiyoshitaka"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#66543e",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "maru-two-bars",
+    "sortOrder": 159,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/satomi.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件",
+      "https://irohakamon.com/sengoku/#satomiyoshitaka": "现代武将配纹索引，用于通行人物形象，尚未确证战国实物"
+    },
+    "source": "src/kanto/satomi-awa-futatsuhiki.svg",
+    "black": "02-关东/里见家/satomi-awa-futatsuhiki.black.png",
+    "white": "02-关东/里见家/satomi-awa-futatsuhiki.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/里见家/satomi-awa-futatsuhiki.color.png",
+    "atlasRect": [
+      1024,
+      2816,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "id": "masaki-mitsuhiki",
+    "clan": "正木",
+    "clanJa": "正木",
+    "region": "关东",
+    "province": "安房",
+    "base": "宫本城·上总大多喜城、胜浦城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "里见",
+      "后北条"
+    ],
+    "people": [
+      "正木时茂",
+      "正木时忠",
+      "正木宪时"
+    ],
+    "name": "三浦三つ引両",
+    "zh": "三浦三引两",
+    "kind": "main",
+    "note": "安房里见家臣正木氏的三浦系三引两传承。大多喜、胜浦等据点保留于检索字段，所列人物的具体家支与纹样使用时间仍需区分。",
+    "evidence": "现代家纹资料／家传形制",
+    "evidenceNote": "主纹表示图鉴默认款。具体人物、支系与使用年代以本项说明为限，细部依棋子尺寸独立简化。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/masaki_k.html",
+      "https://irohakamon.com/sengoku/#masakitokishige"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。未嵌入外站图档，叶脉、蝶翅、扇绳和文字适度简化。",
+    "ink": "#f7f0dd",
+    "field": "#4e4462",
+    "colorBasis": "game",
+    "colorNote": "游戏展示配色。尚未核到这一家此纹的可靠战国带底颜色，纹色与底色均可自定义。",
+    "motif": "miura-three-bars",
+    "sortOrder": 160,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/masaki_k.html": "现代家族史与家纹资料，内文所引旧籍通过此页间接核对，未声称直接查阅原件",
+      "https://irohakamon.com/sengoku/#masakitokishige": "现代武将配纹索引，用于通行人物形象，尚未确证战国实物"
+    },
+    "source": "src/kanto/masaki-mitsuhiki.svg",
+    "black": "02-关东/正木家/masaki-mitsuhiki.black.png",
+    "white": "02-关东/正木家/masaki-mitsuhiki.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/正木家/masaki-mitsuhiki.color.png",
+    "atlasRect": [
+      1280,
+      2816,
+      256,
+      256
+    ],
+    "atlasSize": [
+      2048,
+      8192
+    ]
+  }
+]

@@ -6,6 +6,7 @@ from base64 import b64decode
 from collections import Counter
 import json
 from pathlib import Path
+from urllib.parse import urldefrag
 from PIL import Image, ImageChops
 from export import ROOT, SRC, records, validate
 
@@ -14,6 +15,7 @@ def main():
     manifest=json.loads((ROOT/'manifest.json').read_text('utf-8'))
     notes=list(records())
     assert {a['id'] for a in notes} == {a['id'] for a in manifest}
+    expected_records={a['id']:a for a in notes}
     assert len({a['id'] for a in manifest}) == len(manifest)
     catalog=(ROOT/'catalog.js').read_text('utf-8')
     assert catalog.startswith('window.KAMON=') and catalog.endswith(';\n')
@@ -23,6 +25,7 @@ def main():
     assert atlas.getextrema()[:3] == ((255,255),)*3
     expected=set()
     for item, local in zip(manifest,embedded):
+        assert all(item.get(k)==v for k,v in expected_records[item['id']].items()), ('stale metadata',item['id'])
         validate(item)
         assert item['sources'] and all(u.startswith(('https://','http://')) for u in item['sources'])
         for key in ('source','color','black','white','flagBlack','flagWhite','silver'):
@@ -40,22 +43,29 @@ def main():
             assert local[field].startswith(prefix)
             assert b64decode(local.pop(field)[len(prefix):]) == (ROOT/item[asset]).read_bytes()
         assert local==item, item['id']
-        if item['region']=='甲信':
+        if item['region'] in ('甲信','关东'):
             for key in ('province','base','roles','affiliations','people'):assert item.get(key), (item['id'],key)
     actual={p.resolve() for p in ROOT.glob('[0-9][0-9]-*/*/*.png')}
     assert expected==actual, ('unlisted PNGs',actual-expected,'missing PNGs',expected-actual)
-    subset=json.loads((ROOT/'koshin.json').read_text('utf-8'))
-    assert subset==[a for a in manifest if a['region']=='甲信']
-    additions=json.loads((SRC/'koshin/notes.json').read_text('utf-8'))
-    assert {p.stem for p in (SRC/'koshin').glob('*.svg')}==set(additions)
-    for key,item in additions.items():
-        assert item['colorBasis']=='game' and item['evidence'] and item['evidenceNote']
-        assert set(item['sourceNotes'])==set(item['sources'])
-        assert item['reviewed'] and item['motif']
-    pending=json.loads((SRC/'koshin/pending.json').read_text('utf-8'))
-    assert all(a.get('clan') and a.get('reason') for a in pending)
+    for region,stem in [('甲信','koshin'),('关东','kanto')]:
+        subset=json.loads((ROOT/(stem+'.json')).read_text('utf-8'))
+        assert subset==[a for a in manifest if a['region']==region]
+        additions=json.loads((SRC/stem/'notes.json').read_text('utf-8'))
+        assert {p.stem for p in (SRC/stem).glob('*.svg')}==set(additions)
+        for key,item in additions.items():
+            assert item['colorBasis'] in ('game','reference') and item['evidence'] and item['evidenceNote']
+            assert set(item['sourceNotes'])==set(item['sources'])
+            assert item['reviewed'] and item['motif']
+        pending=json.loads((SRC/stem/'pending.json').read_text('utf-8'))
+        assert all(a.get('clan') and a.get('reason') for a in pending)
+        if stem=='kanto':
+            audit=json.loads((SRC/stem/'sources-checked.json').read_text('utf-8'))
+            urls={u for a in additions.values() for u in a['sources']}
+            assert {a['url'] for a in audit['sources']}==urls
+            assert audit['uniquePageCount']==len({urldefrag(u)[0] for u in urls})
+            assert all(a.get('status')==200 and a.get('fragmentFound') is not False and 'error' not in a for a in audit['sources'])
+        print(f'PASS {region} {len(subset)} designs, {len({a["clan"] for a in subset})} families, {len(additions)} new designs')
     print(f'PASS {len(manifest)} designs, {len({a["clan"] for a in manifest})} families, {len(actual)} PNGs')
-    print(f'PASS Koshin {len(subset)} designs, {len({a["clan"] for a in subset})} families, {len(additions)} new designs')
     print('PASS alpha, colors, dimensions, atlas, paths, embedded masks, classifications, source records')
     print('Kinds',dict(Counter(a['kind'] for a in manifest)))
 

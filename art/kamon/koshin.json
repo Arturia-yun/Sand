@@ -38,13 +38,13 @@
     "color": "03-甲信/武田家/takeda-hishi.color.png",
     "atlasRect": [
       1536,
-      256,
+      2816,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -86,13 +86,13 @@
     "color": "03-甲信/武田家/takeda-hana.color.png",
     "atlasRect": [
       1792,
-      256,
+      2816,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -134,13 +134,13 @@
     "color": "03-甲信/武田家/takeda-matsukawa.color.png",
     "atlasRect": [
       0,
-      512,
+      3072,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -193,13 +193,13 @@
     "color": "03-甲信/武田家/takeda-mukade.color.png",
     "atlasRect": [
       256,
-      512,
+      3072,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -244,13 +244,13 @@
     "color": "03-甲信/武田家/takeda-furinkazan.color.png",
     "atlasRect": [
       512,
-      512,
+      3072,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -300,13 +300,13 @@
     "color": "03-甲信/武田家/takeda-uma.color.png",
     "atlasRect": [
       768,
-      512,
+      3072,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -356,13 +356,13 @@
     "color": "03-甲信/真田家/sanada-rokumonsen.color.png",
     "atlasRect": [
       1024,
-      512,
+      3072,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -411,13 +411,13 @@
     "color": "03-甲信/真田家/sanada-suhama.color.png",
     "atlasRect": [
       1280,
-      512,
+      3072,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -466,13 +466,13 @@
     "color": "03-甲信/真田家/sanada-karigane.color.png",
     "atlasRect": [
       1536,
-      512,
+      3072,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -529,13 +529,13 @@
     "color": "03-甲信/穴山家/anayama-hanabishi.color.png",
     "atlasRect": [
       1792,
-      512,
+      3072,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -592,13 +592,13 @@
     "color": "03-甲信/小山田家/oyamada-omodaka.color.png",
     "atlasRect": [
       0,
-      768,
+      3328,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -650,13 +650,13 @@
     "color": "03-甲信/板垣家/itagaki-jiguro-hanabishi.color.png",
     "atlasRect": [
       256,
-      768,
+      3328,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -711,13 +711,13 @@
     "color": "03-甲信/甘利家/amari-hishi.color.png",
     "atlasRect": [
       512,
-      768,
+      3328,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -770,13 +770,13 @@
     "color": "03-甲信/饭富家/obu-tsukihoshi.color.png",
     "atlasRect": [
       768,
-      768,
+      3328,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -830,13 +830,13 @@
     "color": "03-甲信/山县家/yamagata-kikyo.color.png",
     "atlasRect": [
       1024,
-      768,
+      3328,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -890,13 +890,13 @@
     "color": "03-甲信/山县家/yamagata-tsukihoshi.color.png",
     "atlasRect": [
       1280,
-      768,
+      3328,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -949,13 +949,13 @@
     "color": "03-甲信/马场家/baba-hanabishi.color.png",
     "atlasRect": [
       1536,
-      768,
+      3328,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -1008,13 +1008,13 @@
     "color": "03-甲信/马场家/baba-rindo.color.png",
     "atlasRect": [
       1792,
-      768,
+      3328,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -1067,13 +1067,13 @@
     "color": "03-甲信/内藤（甲斐）家/naito-kai-hanabishi.color.png",
     "atlasRect": [
       0,
-      1024,
+      3584,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -1126,13 +1126,13 @@
     "color": "03-甲信/春日家/kasuga-kuyo.color.png",
     "atlasRect": [
       256,
-      1024,
+      3584,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -1185,13 +1185,13 @@
     "color": "03-甲信/原（虎胤系）家/hara-toratane-hachiyo-tsuki.color.png",
     "atlasRect": [
       512,
-      1024,
+      3584,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -1246,13 +1246,13 @@
     "color": "03-甲信/土屋家/tsuchiya-kuyo.color.png",
     "atlasRect": [
       768,
-      1024,
+      3584,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -1307,13 +1307,13 @@
     "color": "03-甲信/土屋家/tsuchiya-mitsuishi.color.png",
     "atlasRect": [
       1024,
-      1024,
+      3584,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -1368,13 +1368,13 @@
     "color": "03-甲信/三枝家/saegusa-matsu.color.png",
     "atlasRect": [
       1280,
-      1024,
+      3584,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -1429,13 +1429,13 @@
     "color": "03-甲信/三枝家/saegusa-futatsubiki.color.png",
     "atlasRect": [
       1536,
-      1024,
+      3584,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -1489,13 +1489,13 @@
     "color": "03-甲信/秋山（甲斐）家/akiyama-kai-sankaibishi.color.png",
     "atlasRect": [
       1792,
-      1024,
+      3584,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -1549,13 +1549,13 @@
     "color": "03-甲信/秋山（甲斐）家/akiyama-kai-hanabishi.color.png",
     "atlasRect": [
       0,
-      1280,
+      3840,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -1609,13 +1609,13 @@
     "color": "03-甲信/横田家/yokota-meyui.color.png",
     "atlasRect": [
       256,
-      1280,
+      3840,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -1669,13 +1669,13 @@
     "color": "03-甲信/横田家/yokota-kuginuki.color.png",
     "atlasRect": [
       512,
-      1280,
+      3840,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -1729,13 +1729,13 @@
     "color": "03-甲信/迹部家/atobe-matsukawa.color.png",
     "atlasRect": [
       768,
-      1280,
+      3840,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -1790,13 +1790,13 @@
     "color": "03-甲信/小畠家/obata-kai-take.color.png",
     "atlasRect": [
       1024,
-      1280,
+      3840,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -1851,13 +1851,13 @@
     "color": "03-甲信/小畠家/obata-kai-juuboshi.color.png",
     "atlasRect": [
       1280,
-      1280,
+      3840,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -1910,13 +1910,13 @@
     "color": "03-甲信/山本（勘助系）家/yamamoto-kansuke-tomoe.color.png",
     "atlasRect": [
       1536,
-      1280,
+      3840,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -1969,13 +1969,13 @@
     "color": "03-甲信/山本（勘助系）家/yamamoto-kansuke-suhama.color.png",
     "atlasRect": [
       1792,
-      1280,
+      3840,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -2029,13 +2029,13 @@
     "color": "03-甲信/荻原家/ogiwara-manji.color.png",
     "atlasRect": [
       0,
-      1536,
+      4096,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -2089,13 +2089,13 @@
     "color": "03-甲信/小笠原家/ogasawara-sankaibishi.color.png",
     "atlasRect": [
       256,
-      1536,
+      4096,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -2150,13 +2150,13 @@
     "color": "03-甲信/信浓村上家/murakami-shinano-maru-kami.color.png",
     "atlasRect": [
       512,
-      1536,
+      4096,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -2211,13 +2211,13 @@
     "color": "03-甲信/信浓村上家/murakami-shinano-kami.color.png",
     "atlasRect": [
       768,
-      1536,
+      4096,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -2271,13 +2271,13 @@
     "color": "03-甲信/高梨家/takanashi-yotsuishi.color.png",
     "atlasRect": [
       1024,
-      1536,
+      4096,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -2335,13 +2335,13 @@
     "color": "03-甲信/诹访家/suwa-kaji.color.png",
     "atlasRect": [
       1280,
-      1536,
+      4096,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -2395,13 +2395,13 @@
     "color": "03-甲信/仁科家/nishina-agehacho.color.png",
     "atlasRect": [
       1536,
-      1536,
+      4096,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -2456,13 +2456,13 @@
     "color": "03-甲信/仁科家/nishina-hishi-morinobu.color.png",
     "atlasRect": [
       1792,
-      1536,
+      4096,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -2517,13 +2517,13 @@
     "color": "03-甲信/木曾家/kiso-rindo.color.png",
     "atlasRect": [
       0,
-      1792,
+      4352,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -2577,13 +2577,13 @@
     "color": "03-甲信/海野家/unno-rokumonsen.color.png",
     "atlasRect": [
       256,
-      1792,
+      4352,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -2637,13 +2637,13 @@
     "color": "03-甲信/海野家/unno-karigane.color.png",
     "atlasRect": [
       512,
-      1792,
+      4352,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -2699,13 +2699,13 @@
     "color": "03-甲信/望月家/mochizuki-kuyo.color.png",
     "atlasRect": [
       768,
-      1792,
+      4352,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -2761,13 +2761,13 @@
     "color": "03-甲信/望月家/mochizuki-shichiyo.color.png",
     "atlasRect": [
       1024,
-      1792,
+      4352,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -2822,13 +2822,13 @@
     "color": "03-甲信/祢津家/nezu-tsuki.color.png",
     "atlasRect": [
       1280,
-      1792,
+      4352,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -2884,13 +2884,13 @@
     "color": "03-甲信/依田家/yoda-mitsucho.color.png",
     "atlasRect": [
       1536,
-      1792,
+      4352,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -2943,13 +2943,13 @@
     "color": "03-甲信/依田家/yoda-agehacho.color.png",
     "atlasRect": [
       1792,
-      1792,
+      4352,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -3003,13 +3003,13 @@
     "color": "03-甲信/保科家/hoshina-narabi-kuyo.color.png",
     "atlasRect": [
       0,
-      2048,
+      4608,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -3063,13 +3063,13 @@
     "color": "03-甲信/保科家/hoshina-kaji.color.png",
     "atlasRect": [
       256,
-      2048,
+      4608,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -3125,13 +3125,13 @@
     "color": "03-甲信/知久家/chiku-kuruma.color.png",
     "atlasRect": [
       512,
-      2048,
+      4608,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -3188,13 +3188,13 @@
     "color": "03-甲信/知久家/chiku-kikyo.color.png",
     "atlasRect": [
       768,
-      2048,
+      4608,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -3248,13 +3248,13 @@
     "color": "03-甲信/下条家/shimojo-sankaibishi.color.png",
     "atlasRect": [
       1024,
-      2048,
+      4608,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -3308,13 +3308,13 @@
     "color": "03-甲信/下条家/shimojo-kaji.color.png",
     "atlasRect": [
       1280,
-      2048,
+      4608,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -3367,13 +3367,13 @@
     "color": "03-甲信/须田家/suda-agehacho.color.png",
     "atlasRect": [
       1536,
-      2048,
+      4608,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -3426,13 +3426,13 @@
     "color": "03-甲信/须田家/suda-matsukawa.color.png",
     "atlasRect": [
       1792,
-      2048,
+      4608,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -3487,13 +3487,13 @@
     "color": "03-甲信/清野家/kiyono-kami.color.png",
     "atlasRect": [
       0,
-      2304,
+      4864,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -3549,13 +3549,13 @@
     "color": "03-甲信/屋代家/yashiro-kami.color.png",
     "atlasRect": [
       256,
-      2304,
+      4864,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -3611,13 +3611,13 @@
     "color": "03-甲信/屋代家/yashiro-maru-kami.color.png",
     "atlasRect": [
       512,
-      2304,
+      4864,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -3671,13 +3671,13 @@
     "color": "03-甲信/室贺家/muroga-kami.color.png",
     "atlasRect": [
       768,
-      2304,
+      4864,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -3731,13 +3731,13 @@
     "color": "03-甲信/大井（信浓）家/oi-shinano-matsukawa.color.png",
     "atlasRect": [
       1024,
-      2304,
+      4864,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -3794,13 +3794,13 @@
     "color": "03-甲信/伴野家/tomono-sankaibishi.color.png",
     "atlasRect": [
       1280,
-      2304,
+      4864,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -3854,13 +3854,13 @@
     "color": "03-甲信/伴野家/tomono-matsukawa.color.png",
     "atlasRect": [
       1536,
-      2304,
+      4864,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   },
   {
@@ -3914,13 +3914,13 @@
     "color": "03-甲信/井上（信浓）家/inoue-shinano-karigane.color.png",
     "atlasRect": [
       1792,
-      2304,
+      4864,
       256,
       256
     ],
     "atlasSize": [
       2048,
-      4096
+      8192
     ]
   }
 ]

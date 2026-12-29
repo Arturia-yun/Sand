@@ -1,0 +1,49 @@
+[
+  {
+    "clan": "臼井（下总）",
+    "reason": "所查家族史明确标家纹不详，网页所放月星是千叶一族代表纹，未赋给臼井氏。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/cib_usui.html"
+    ]
+  },
+  {
+    "clan": "多目（后北条家臣）",
+    "reason": "尚未找到可稳妥对应多目元忠一系的家纹依据，未按小说、游戏或同姓现代配纹补制。",
+    "sources": []
+  },
+  {
+    "clan": "簗田的三立泽泻式",
+    "reason": "同一来源的水葵题名与顶部泽泻形插图存在差异。本批收三立水葵传承，另一种图示待核。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/yanada_k.html"
+    ]
+  },
+  {
+    "clan": "由良／横濑的轮违式",
+    "reason": "来源对《关东幕注文》十方文字与轮违的对应使用疑问语气，尚不能确定具体轮数与形制。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/yura_k.html"
+    ]
+  },
+  {
+    "clan": "藤田的《关东幕注文》幕纹",
+    "reason": "文字记录的实形未定。本批只收明确列出的上藤、三连钱、五目传承，保留直接史料核对工作。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/hujita_k.html"
+    ]
+  },
+  {
+    "clan": "里见",
+    "reason": "尚未找到可核对的里见氏太轮出处。草稿中的寺院网址不能访问，未将其作为已确认的家传纹收录。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/satomi.html"
+    ]
+  },
+  {
+    "clan": "长沼",
+    "reason": "资料说明关东长沼支系仍侍奉古河公方及后北条，但页面通用三巴图尚不能明确对应这一支系。未将奥州长沼秀宗或其他支系家纹转配到下野。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/naganuma.html"
+    ]
+  }
+]

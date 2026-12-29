@@ -50,7 +50,22 @@
     "sources": [
       "https://www.city.odawara.kanagawa.jp/kanko/hojo/p17445.html"
     ],
-    "credit": "原创几何重绘"
+    "credit": "原创几何重绘",
+    "clanJa": "後北条",
+    "base": "相模·小田原城",
+    "roles": [
+      "大名"
+    ],
+    "affiliations": [
+      "后北条"
+    ],
+    "people": [
+      "北条氏纲",
+      "北条氏康",
+      "北条氏政",
+      "北条氏直",
+      "北条纲成"
+    ]
   },
   "chiba-tsukiboshi": {
     "clan": "千叶",
@@ -63,7 +78,23 @@
     "sources": [
       "https://www.city.chiba.jp/chiba-shi/about/qa.html"
     ],
-    "credit": "原创几何重绘"
+    "credit": "原创几何重绘",
+    "clanJa": "千葉",
+    "base": "下总·本佐仓城",
+    "roles": [
+      "国人",
+      "大名"
+    ],
+    "affiliations": [
+      "千叶",
+      "后北条"
+    ],
+    "people": [
+      "千叶孝胤",
+      "千叶昌胤",
+      "千叶胤富",
+      "千叶邦胤"
+    ]
   },
   "chiba-tsuki-kuyo": {
     "clan": "千叶",
@@ -76,7 +107,23 @@
     "sources": [
       "https://www.city.chiba.jp/chiba-shi/about/qa.html"
     ],
-    "credit": "原创几何重绘"
+    "credit": "原创几何重绘",
+    "clanJa": "千葉",
+    "base": "下总·本佐仓城",
+    "roles": [
+      "国人",
+      "大名"
+    ],
+    "affiliations": [
+      "千叶",
+      "后北条"
+    ],
+    "people": [
+      "千叶孝胤",
+      "千叶昌胤",
+      "千叶胤富",
+      "千叶邦胤"
+    ]
   },
   "satake-ogitsukimaru": {
     "clan": "佐竹",
@@ -93,7 +140,21 @@
     "credit": "原创几何重绘",
     "ink": "#DBB564",
     "field": "#1D2C49",
-    "colorNote": "秋田市所载佐竹本阵大旗为绀地金箔纹，色值为近似值。"
+    "colorNote": "秋田市所载佐竹本阵大旗为绀地金箔纹，色值为近似值。",
+    "clanJa": "佐竹",
+    "base": "常陆·太田城、水户城",
+    "roles": [
+      "大名",
+      "守护"
+    ],
+    "affiliations": [
+      "佐竹"
+    ],
+    "people": [
+      "佐竹义昭",
+      "佐竹义重",
+      "佐竹义宣"
+    ]
   },
   "utsunomiya-hidari-mitsudomoe": {
     "clan": "宇都宫",
@@ -106,7 +167,22 @@
     "sources": [
       "https://www.digitalmuseum.pref.tochigi.lg.jp/museweb/detail?cls=collect3b&pkey=%E6%96%87%E8%B3%87-000105"
     ],
-    "credit": "原创几何重绘"
+    "credit": "原创几何重绘",
+    "clanJa": "宇都宮",
+    "base": "下野·宇都宫城",
+    "roles": [
+      "大名",
+      "国人"
+    ],
+    "affiliations": [
+      "宇都宫"
+    ],
+    "people": [
+      "宇都宫成纲",
+      "宇都宫尚纲",
+      "宇都宫广纲",
+      "宇都宫国纲"
+    ]
   },
   "nanbu-hanabishi": {
     "clan": "南部",
@@ -181,6 +257,20 @@
       0.441,
       0.947,
       0.714
+    ],
+    "clanJa": "佐竹",
+    "base": "常陆·太田城、水户城",
+    "roles": [
+      "大名",
+      "守护"
+    ],
+    "affiliations": [
+      "佐竹"
+    ],
+    "people": [
+      "佐竹义昭",
+      "佐竹义重",
+      "佐竹义宣"
     ]
   }
 }
