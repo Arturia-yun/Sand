@@ -81,6 +81,10 @@
   .kind { color: #64675d; font-size: 11px; letter-spacing: .08em; border: 1px solid #cec9bc; padding: 0 4px; border-radius: 2px }
   [data-kind=banner] .kind { color: var(--red); border-color: #d5a593 }
   .tile strong { padding: 1px 5px 5px; font: bold 17px/1.32 var(--serif); overflow-wrap: anywhere }
+  .tile-context { padding: 0 5px 6px; color: var(--muted); font-size: 11px; overflow-wrap: anywhere }
+  .context-line { display: flex; gap: 5px 7px; flex-wrap: wrap; margin-top: 12px; font-size: 12px; color: #4e6156 }
+  .context-line span { border: 1px solid #d3d8cb; background: #f0f3e9; padding: 2px 7px; border-radius: 3px }
+  #evidence { color: #72543c; background: #f5efdf; border-left: 2px solid #c1a56a; padding: 8px 10px; margin-top: 10px }
   .empty { margin: 50px auto; text-align: center; color: var(--muted) }
   .empty button { display: block; color: var(--red); margin: 12px auto; text-decoration: underline }
   aside { position: sticky; top: 14px; overflow: auto; overscroll-behavior: contain; max-height: calc(100dvh - 28px);
@@ -207,6 +211,8 @@
     <div class="filters">
       <div class="tabs" id="types" role="group" aria-label="类别"></div>
       <select id="clan" aria-label="按家族筛选"></select>
+      <select id="province" aria-label="按旧国筛选"></select>
+      <select id="role" aria-label="按身份筛选"></select>
       <span id="matches" aria-live="polite"></span>
       <div class="tabs" id="style-tabs" role="group" aria-label="缩略图样式"></div>
     </div>
@@ -239,7 +245,10 @@
     </div>
     <div class="section">
       <h3>纹样与用途</h3>
+      <div id="context" class="context-line"></div>
+      <p id="people"></p><p id="base"></p>
       <p id="note"></p><p id="color-note"></p>
+      <p id="evidence" hidden></p>
       <details id="reference"><summary>图稿与资料来源</summary><p id="credit"></p><ol id="sources"></ol></details>
     </div>
   </aside>
@@ -260,12 +269,15 @@
   const unique = values => [...new Set(values)];
   const regions = unique(all.map(item => item.region));
   const normalize = value => value.normalize('NFKC').toLowerCase().trim()
-    .replace(/[毗比]沙/g,'毘沙').replace(/門/g,'门').replace(/龍/g,'龙').replace(/紋/g,'纹');
+    .replace(/[毗比]沙/g,'毘沙').replace(/門/g,'门').replace(/龍/g,'龙').replace(/紋/g,'纹')
+    .replace(/信濃|信州/g,'信浓').replace(/甲州/g,'甲斐').replace(/国人[众眾衆]/g,'国人');
   const aliases = {'uesugi-bi':'比沙门天旗 毘旗 毗旗', 'takeda-mukade':'百足の旗 蜈蚣旗'};
   const japanese = {伊达:'伊達',后北条:'後北条',宇都宫:'宇都宮',千叶:'千葉',织田:'織田',德川:'徳川',丰臣:'豊臣',
     长宗我部:'長宗我部',能岛村上:'能島村上',岛津:'島津',龙造寺:'龍造寺'};
   const terms = new Map(all.map(item => [item, normalize([item.region, item.clan+'家', item.province,
-    (japanese[item.clan] || item.clan)+'家',item.zh, item.name, item.id, item.note, kind[item.kind], aliases[item.id]].join(' '))]));
+    (item.clanJa || japanese[item.clan] || item.clan)+'家',item.zh, item.name, item.id, item.note,
+    item.base, ...(item.people || []), ...(item.roles || []), ...(item.affiliations || []),
+    item.evidence, kind[item.kind], aliases[item.id]].join(' '))]));
   let current = all.find(item => item.id === 'takeda-mukade') || all[0];
   let activeTile, mask, flagMask;
   $('totals').textContent = regions.length + ' 地区　' + unique(all.map(item => item.clan)).length + ' 家族　' + all.length + ' 款';
@@ -294,14 +306,17 @@
   const region = choices('regions', [['','全部地区'], ...regions.map(r => [r,r])], changeRegion);
   const type = choices('types', [['','全部'], ...Object.entries(kind)], render);
   const style = choices('style-tabs', [['color','配色'], ['black','墨纹']], render);
-  $('clan').onchange = $('query').oninput = render;
+  $('clan').onchange = $('province').onchange = $('role').onchange = $('query').oninput = render;
   $('clear').onclick = () => {
     region.select(''); type.select(''); $('query').value = '';
     changeRegion(); $('query').focus();
   };
   function changeRegion() {
-    const clans = unique(all.filter(a => !region.value || a.region === region.value).map(a => a.clan));
+    const available = all.filter(a => !region.value || a.region === region.value);
+    const clans = unique(available.map(a => a.clan));
     $('clan').replaceChildren(new Option('全部家族',''), ...clans.map(c => new Option(c+'家',c)));
+    $('province').replaceChildren(new Option('全部旧国',''), ...unique(available.map(a => a.province)).map(p => new Option(p,p)));
+    $('role').replaceChildren(new Option('全部身份',''), ...unique(available.flatMap(a => a.roles || [])).map(r => new Option(r,r)));
     render();
   }
 
@@ -309,6 +324,8 @@
     const words = normalize($('query').value).split(/\s+/);
     const list = all.filter(a => (!region.value || a.region === region.value) &&
       (!type.value || type.value === a.kind) && (!$('clan').value || $('clan').value === a.clan) &&
+      (!$('province').value || $('province').value === a.province) &&
+      (!$('role').value || (a.roles || []).includes($('role').value)) &&
       words.every(word => terms.get(a).includes(word)));
     $('matches').textContent = list.length + ' 款';
     $('empty').hidden = !!list.length;
@@ -339,6 +356,7 @@
         const info = make('span',item.clan+'家','info');
         info.append(make('span',kind[item.kind],'kind'));
         tile.append(image,info,make('strong',item.zh));
+        if (item.roles?.length) tile.append(make('span', item.province+' · '+item.roles.join(' / '),'tile-context'));
         grid.append(tile);
       }
       fragment.append(title,grid);
@@ -374,6 +392,11 @@
     $('original').href = $('sample').src = item.color;
     $('note').textContent = item.note;
     $('color-note').textContent = item.colorNote;
+    $('context').replaceChildren(...[...(item.roles || []), ...(item.affiliations || []).map(a => '势力 · '+a)].map(t => make('span',t)));
+    $('people').textContent = item.people?.length ? '相关人物　'+item.people.join('、') : '';
+    $('base').textContent = item.base ? '代表据点　'+item.base : '';
+    $('evidence').hidden = !item.evidence;
+    $('evidence').textContent = [item.evidence, item.evidenceNote].filter(Boolean).join('。');
     $('credit').textContent = item.credit;
     $('reference').open = false;
     $('sources').replaceChildren();
@@ -383,7 +406,9 @@
       const link = make('a');
       link.href = url; link.title = url; link.target = '_blank'; link.rel = 'noopener noreferrer';
       link.textContent = link.hostname.replace(/^www\./,'') + ' ↗';
-      li.append(link); $('sources').append(li);
+      li.append(link);
+      if (item.sourceNotes?.[url]) li.append('　'+item.sourceNotes[url]);
+      $('sources').append(li);
     }
     $('files').replaceChildren();
     for (const [key,label] of [['color','带底图'], ['black','透明黑纹'], ['white','透明白纹'],
@@ -496,7 +521,12 @@
     });
   };
   show(current);
+  const params = new URLSearchParams(location.search);
+  if (regions.includes(params.get('region'))) region.select(params.get('region'));
   changeRegion();
+  if ([...$('province').options].some(o => o.value === params.get('province'))) $('province').value = params.get('province');
+  if (params.get('q')) $('query').value = params.get('q');
+  render();
 })();
 </script>
 </body>

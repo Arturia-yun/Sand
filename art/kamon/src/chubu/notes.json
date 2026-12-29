@@ -11,7 +11,19 @@
       "https://irohakamon.com/sengoku/kamon_takedashingen.html",
       "https://ja.wikipedia.org/wiki/武田氏#家紋"
     ],
-    "credit": "传统纹样独立重绘"
+    "credit": "传统纹样独立重绘",
+    "clanJa": "武田",
+    "base": "甲斐·踯躅崎馆",
+    "roles": [
+      "大名"
+    ],
+    "affiliations": [
+      "独立"
+    ],
+    "people": [
+      "武田晴信（信玄）",
+      "武田胜赖"
+    ]
   },
   "takeda-hana": {
     "clan": "武田",
@@ -28,7 +40,19 @@
     "credit": "传统纹样独立重绘",
     "ink": "#221e1c",
     "field": "#f7f3e7",
-    "colorNote": "据《武田家旗指物图》中白地黑花菱的记录配色。"
+    "colorNote": "据《武田家旗指物图》中白地黑花菱的记录配色。",
+    "clanJa": "武田",
+    "base": "甲斐·踯躅崎馆",
+    "roles": [
+      "大名"
+    ],
+    "affiliations": [
+      "独立"
+    ],
+    "people": [
+      "武田晴信（信玄）",
+      "武田胜赖"
+    ]
   },
   "takeda-matsukawa": {
     "clan": "武田",
@@ -42,7 +66,19 @@
       "https://irohakamon.com/sengoku/kamon_takedashingen.html",
       "https://ja.wikipedia.org/wiki/武田氏#家紋"
     ],
-    "credit": "传统纹样独立重绘"
+    "credit": "传统纹样独立重绘",
+    "clanJa": "武田",
+    "base": "甲斐·踯躅崎馆",
+    "roles": [
+      "大名"
+    ],
+    "affiliations": [
+      "独立"
+    ],
+    "people": [
+      "武田晴信（信玄）",
+      "武田胜赖"
+    ]
   },
   "takeda-uma": {
     "clan": "武田",
@@ -65,7 +101,19 @@
     ],
     "field": "#a32121",
     "ink": "#ecc269",
-    "colorNote": "据沼津市历史民俗资料馆记载用赤地金花菱，间距与色值为复原。"
+    "colorNote": "据沼津市历史民俗资料馆记载用赤地金花菱，间距与色值为复原。",
+    "clanJa": "武田",
+    "base": "甲斐·踯躅崎馆",
+    "roles": [
+      "大名"
+    ],
+    "affiliations": [
+      "独立"
+    ],
+    "people": [
+      "武田晴信（信玄）",
+      "武田胜赖"
+    ]
   },
   "sanada-rokumonsen": {
     "clan": "真田",
@@ -83,7 +131,26 @@
     "credit": "传统纹样独立重绘",
     "field": "#191b1d",
     "ink": "#f6f1e5",
-    "colorNote": "采用《历史群像》复原的黑地白六连钱配色。"
+    "colorNote": "采用《历史群像》复原的黑地白六连钱配色。",
+    "clanJa": "真田",
+    "base": "信浓·真田乡、上田城",
+    "roles": [
+      "国人",
+      "家臣",
+      "大名"
+    ],
+    "affiliations": [
+      "武田",
+      "上杉",
+      "丰臣",
+      "德川"
+    ],
+    "people": [
+      "真田幸隆",
+      "真田昌幸",
+      "真田信之",
+      "真田信繁"
+    ]
   },
   "sanada-suhama": {
     "clan": "真田",
@@ -97,7 +164,26 @@
       "https://www.sanadahoumotsukan.com/en/event-info.php?n=173",
       "https://www.city.ueda.nagano.jp/uploaded/attachment/12750.pdf"
     ],
-    "credit": "传统纹样独立重绘"
+    "credit": "传统纹样独立重绘",
+    "clanJa": "真田",
+    "base": "信浓·真田乡、上田城",
+    "roles": [
+      "国人",
+      "家臣",
+      "大名"
+    ],
+    "affiliations": [
+      "武田",
+      "上杉",
+      "丰臣",
+      "德川"
+    ],
+    "people": [
+      "真田幸隆",
+      "真田昌幸",
+      "真田信之",
+      "真田信繁"
+    ]
   },
   "sanada-karigane": {
     "clan": "真田",
@@ -111,7 +197,26 @@
       "https://www.sanadahoumotsukan.com/en/event-info.php?n=173",
       "https://www.city.ueda.nagano.jp/uploaded/attachment/12750.pdf"
     ],
-    "credit": "传统纹样独立重绘"
+    "credit": "传统纹样独立重绘",
+    "clanJa": "真田",
+    "base": "信浓·真田乡、上田城",
+    "roles": [
+      "国人",
+      "家臣",
+      "大名"
+    ],
+    "affiliations": [
+      "武田",
+      "上杉",
+      "丰臣",
+      "德川"
+    ],
+    "people": [
+      "真田幸隆",
+      "真田昌幸",
+      "真田信之",
+      "真田信繁"
+    ]
   },
   "maeda-hoshi": {
     "clan": "前田",

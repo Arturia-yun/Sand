@@ -1,0 +1,2367 @@
+{
+  "anayama-hanabishi": {
+    "clan": "穴山",
+    "clanJa": "穴山",
+    "region": "甲信",
+    "province": "甲斐",
+    "base": "河内·下山馆",
+    "roles": [
+      "一门",
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "武田",
+      "德川"
+    ],
+    "people": [
+      "穴山信友",
+      "穴山信君（梅雪）"
+    ],
+    "zh": "三盛花菱",
+    "name": "三つ盛り花菱",
+    "kind": "main",
+    "note": "武田一门，河内领主。此处按甲斐据点归档。 三枚花菱排成品字形。该人物的通行代表纹，比例为独立重绘。",
+    "evidence": "后世传承／通行图录",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://irohakamon.com/sengoku/#anayamabaisetsu",
+      "https://irohakamon.com/kamon/hanabishi/mitsumorihanabishi.html",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#774037",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "three-hanabishi",
+    "sortOrder": 100,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://irohakamon.com/sengoku/#anayamabaisetsu": "现代图录中的人物配纹，使用年代仍需核对",
+      "https://irohakamon.com/kamon/hanabishi/mitsumorihanabishi.html": "纹名与传统构图参考，未复制该站图档",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html": "用于人物背景，家纹实物关联尚未核实"
+    }
+  },
+  "oyamada-omodaka": {
+    "clan": "小山田",
+    "clanJa": "小山田",
+    "region": "甲信",
+    "province": "甲斐",
+    "base": "郡内·谷村馆",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "武田"
+    ],
+    "people": [
+      "小山田信有",
+      "小山田信茂"
+    ],
+    "zh": "圆轮抱泽泻",
+    "name": "丸に抱き沢瀉",
+    "kind": "main",
+    "note": "郡内地方领主。只对应甲斐郡内小山田氏，未将同姓各流合并。 圆轮中两支泽泻环抱中央花茎，叶片和细节按小尺寸简化。",
+    "evidence": "后世传承／通行图录",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://irohakamon.com/sengoku/#oyamadanobushige",
+      "https://irohakamon.com/kamon/omodaka/marunidakiomodaka.html",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html",
+      "https://ja.wikipedia.org/wiki/小山田氏"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#3b5565",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "maru-water-plant",
+    "sortOrder": 101,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://irohakamon.com/sengoku/#oyamadanobushige": "现代图录中的人物配纹，使用年代仍需核对",
+      "https://irohakamon.com/kamon/omodaka/marunidakiomodaka.html": "纹名与传统构图参考，未复制该站图档",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html": "用于人物背景，家纹实物关联尚未核实",
+      "https://ja.wikipedia.org/wiki/小山田氏": "家族与家纹传承参考"
+    }
+  },
+  "itagaki-jiguro-hanabishi": {
+    "clan": "板垣",
+    "clanJa": "板垣",
+    "region": "甲信",
+    "province": "甲斐",
+    "base": "甲斐·武田家中",
+    "roles": [
+      "家臣"
+    ],
+    "affiliations": [
+      "武田"
+    ],
+    "people": [
+      "板垣信方",
+      "板垣信宪"
+    ],
+    "zh": "地黑花菱",
+    "name": "地黒花菱",
+    "kind": "main",
+    "note": "板垣信方系武田家臣。家纹按家传形制整理，未据此认定所有板垣同姓者同纹。 按地黑花菱的通行传承绘成黑圆地内镂空花菱。未确认信方当代实物，负形细节为简化复原。",
+    "evidence": "后世传承／通行图录",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://ja.wikipedia.org/wiki/板垣氏",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#47513c",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "jiguro-hanabishi",
+    "sortOrder": 102,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://ja.wikipedia.org/wiki/板垣氏": "家族与家纹传承参考",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html": "用于人物背景，家纹实物关联尚未核实"
+    }
+  },
+  "amari-hishi": {
+    "clan": "甘利",
+    "clanJa": "甘利",
+    "region": "甲信",
+    "province": "甲斐",
+    "base": "巨摩郡·甘利乡",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "武田"
+    ],
+    "people": [
+      "甘利虎泰",
+      "甘利昌忠"
+    ],
+    "zh": "割菱",
+    "name": "割菱",
+    "kind": "main",
+    "note": "甲斐甘利乡的武田家臣。以通行图录配纹为范围，不把江户期甘利家传纹样自动追溯给虎泰。 保留分开的四菱。甘利氏配纹有异说，未将此默认款称为战国定式。",
+    "evidence": "后世传承／通行图录",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://irohakamon.com/kamon/hishi/takedahishi.html",
+      "https://ja.wikipedia.org/wiki/甘利氏",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#745b32",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "takeda-hishi",
+    "sortOrder": 103,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://irohakamon.com/kamon/hishi/takedahishi.html": "纹名与传统构图参考，未复制该站图档",
+      "https://ja.wikipedia.org/wiki/甘利氏": "家族与家纹传承参考",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html": "用于人物背景，家纹实物关联尚未核实"
+    }
+  },
+  "obu-tsukihoshi": {
+    "clan": "饭富",
+    "clanJa": "飯富",
+    "region": "甲信",
+    "province": "甲斐",
+    "base": "甲斐·武田家中",
+    "roles": [
+      "家臣"
+    ],
+    "affiliations": [
+      "武田"
+    ],
+    "people": [
+      "饭富虎昌"
+    ],
+    "zh": "月星",
+    "name": "月星",
+    "kind": "main",
+    "note": "收录武田家臣饭富虎昌的通行纹样，不把后世同姓纹样一并归入。 新月与一星构成，通行图录配于饭富虎昌。月相和星位的比例为重绘估算。",
+    "evidence": "后世传承／通行图录",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://irohakamon.com/sengoku/#obutoramasa",
+      "https://irohakamon.com/kamon/tusuki/tsukinihoshi.html",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#46415c",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "moon-star",
+    "sortOrder": 104,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://irohakamon.com/sengoku/#obutoramasa": "现代图录中的人物配纹，使用年代仍需核对",
+      "https://irohakamon.com/kamon/tusuki/tsukinihoshi.html": "纹名与传统构图参考，未复制该站图档",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html": "用于人物背景，家纹实物关联尚未核实"
+    }
+  },
+  "yamagata-kikyo": {
+    "clan": "山县",
+    "clanJa": "山県",
+    "region": "甲信",
+    "province": "甲斐",
+    "base": "甲斐·武田家中",
+    "roles": [
+      "家臣"
+    ],
+    "affiliations": [
+      "武田"
+    ],
+    "people": [
+      "山县昌景",
+      "山县昌满"
+    ],
+    "zh": "桔梗",
+    "name": "桔梗",
+    "kind": "main",
+    "note": "以饭富源四郎改称山县昌景一系为范围。桔梗与月星分别保留为通行式样与异传。 五瓣桔梗，通行图录所列代表纹。",
+    "evidence": "后世传承／通行图录",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://irohakamon.com/sengoku/#yamagatamasakage",
+      "https://irohakamon.com/kamon/kikyou/kikyou.html",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#40586b",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "kikyo",
+    "sortOrder": 105,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://irohakamon.com/sengoku/#yamagatamasakage": "现代图录中的人物配纹，使用年代仍需核对",
+      "https://irohakamon.com/kamon/kikyou/kikyou.html": "纹名与传统构图参考，未复制该站图档",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html": "用于人物背景，家纹实物关联尚未核实"
+    }
+  },
+  "yamagata-tsukihoshi": {
+    "clan": "山县",
+    "clanJa": "山県",
+    "region": "甲信",
+    "province": "甲斐",
+    "base": "甲斐·武田家中",
+    "roles": [
+      "家臣"
+    ],
+    "affiliations": [
+      "武田"
+    ],
+    "people": [
+      "山县昌景",
+      "山县昌满"
+    ],
+    "zh": "月星·别纹",
+    "name": "月星（替紋）",
+    "kind": "variant",
+    "note": "以饭富源四郎改称山县昌景一系为范围。桔梗与月星分别保留为通行式样与异传。 通行纹样资料另列月星，使用年代未确认。",
+    "evidence": "后世传承／通行图录",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://irohakamon.com/sengoku/#yamagatamasakage",
+      "https://irohakamon.com/kamon/tusuki/tsukinihoshi.html",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#40586b",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "moon-star",
+    "sortOrder": 105,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://irohakamon.com/sengoku/#yamagatamasakage": "现代图录中的人物配纹，使用年代仍需核对",
+      "https://irohakamon.com/kamon/tusuki/tsukinihoshi.html": "纹名与传统构图参考，未复制该站图档",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html": "用于人物背景，家纹实物关联尚未核实"
+    }
+  },
+  "baba-hanabishi": {
+    "clan": "马场",
+    "clanJa": "馬場",
+    "region": "甲信",
+    "province": "甲斐",
+    "base": "甲斐·武田家中",
+    "roles": [
+      "家臣"
+    ],
+    "affiliations": [
+      "武田"
+    ],
+    "people": [
+      "马场信春（信房）"
+    ],
+    "zh": "花菱",
+    "name": "花菱",
+    "kind": "main",
+    "note": "以教来石氏出身的马场信春一系为范围，花菱与笹龙胆并列。 通行图录所列花菱，四瓣与花芯保持清晰间隔。",
+    "evidence": "后世传承／通行图录",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://irohakamon.com/sengoku/#babanobuharu",
+      "https://irohakamon.com/kamon/hanabishi/hanabishi.html",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#6c4540",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "hanabishi",
+    "sortOrder": 106,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://irohakamon.com/sengoku/#babanobuharu": "现代图录中的人物配纹，使用年代仍需核对",
+      "https://irohakamon.com/kamon/hanabishi/hanabishi.html": "纹名与传统构图参考，未复制该站图档",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html": "用于人物背景，家纹实物关联尚未核实"
+    }
+  },
+  "baba-rindo": {
+    "clan": "马场",
+    "clanJa": "馬場",
+    "region": "甲信",
+    "province": "甲斐",
+    "base": "甲斐·武田家中",
+    "roles": [
+      "家臣"
+    ],
+    "affiliations": [
+      "武田"
+    ],
+    "people": [
+      "马场信春（信房）"
+    ],
+    "zh": "笹龙胆·别纹",
+    "name": "笹竜胆（替紋）",
+    "kind": "variant",
+    "note": "以教来石氏出身的马场信春一系为范围，花菱与笹龙胆并列。 另传笹龙胆。竹叶、三朵龙胆及中轴按棋子尺寸简化，细部不作实物摹本。",
+    "evidence": "后世传承／通行图录",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://irohakamon.com/sengoku/#babanobuharu",
+      "https://irohakamon.com/kamon/rindou/sasarindou.html",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#6c4540",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "sasa-rindo",
+    "sortOrder": 106,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://irohakamon.com/sengoku/#babanobuharu": "现代图录中的人物配纹，使用年代仍需核对",
+      "https://irohakamon.com/kamon/rindou/sasarindou.html": "纹名与传统构图参考，未复制该站图档",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html": "用于人物背景，家纹实物关联尚未核实"
+    }
+  },
+  "naito-kai-hanabishi": {
+    "clan": "内藤（甲斐）",
+    "clanJa": "内藤（甲斐武田家臣）",
+    "region": "甲信",
+    "province": "甲斐",
+    "base": "甲斐·武田家中",
+    "roles": [
+      "家臣"
+    ],
+    "affiliations": [
+      "武田"
+    ],
+    "people": [
+      "内藤昌丰（昌秀）"
+    ],
+    "zh": "圆轮花菱",
+    "name": "丸に花菱",
+    "kind": "main",
+    "note": "只对应武田家臣内藤昌丰一系，与三河、德川等地的内藤各流区分。 圆轮内的花菱，与无外轮的武田、马场式分别建档。",
+    "evidence": "后世传承／通行图录",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://irohakamon.com/sengoku/#naitoumasatoyo",
+      "https://irohakamon.com/kamon/hanabishi/marunihanabishi.html",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#3b594f",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "maru-hanabishi",
+    "sortOrder": 107,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://irohakamon.com/sengoku/#naitoumasatoyo": "现代图录中的人物配纹，使用年代仍需核对",
+      "https://irohakamon.com/kamon/hanabishi/marunihanabishi.html": "纹名与传统构图参考，未复制该站图档",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html": "用于人物背景，家纹实物关联尚未核实"
+    }
+  },
+  "kasuga-kuyo": {
+    "clan": "春日",
+    "clanJa": "春日（香坂・高坂）",
+    "region": "甲信",
+    "province": "甲斐",
+    "base": "甲斐出身·信浓海津城",
+    "roles": [
+      "家臣"
+    ],
+    "affiliations": [
+      "武田"
+    ],
+    "people": [
+      "春日虎纲（香坂昌信）"
+    ],
+    "zh": "九曜",
+    "name": "九曜",
+    "kind": "main",
+    "note": "虎纲在通俗文献中多称高坂昌信或香坂昌信。本库依人物归入甲斐武田家臣，可检索其信浓海津城据点。 中央一星，外围八星。按高坂昌信名下的通行配纹归档，未断言春日同姓各家均用此纹。",
+    "evidence": "后世传承／通行图录",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://irohakamon.com/sengoku/#kousakamasanobu",
+      "https://irohakamon.com/kamon/hoshi/kuyou.html",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#665349",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "kuyo",
+    "sortOrder": 108,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://irohakamon.com/sengoku/#kousakamasanobu": "现代图录中的人物配纹，使用年代仍需核对",
+      "https://irohakamon.com/kamon/hoshi/kuyou.html": "纹名与传统构图参考，未复制该站图档",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html": "用于人物背景，家纹实物关联尚未核实"
+    }
+  },
+  "hara-toratane-hachiyo-tsuki": {
+    "clan": "原（虎胤系）",
+    "clanJa": "原（虎胤系）",
+    "region": "甲信",
+    "province": "甲斐",
+    "base": "甲斐·武田家中",
+    "roles": [
+      "家臣"
+    ],
+    "affiliations": [
+      "武田"
+    ],
+    "people": [
+      "原虎胤"
+    ],
+    "zh": "八曜与月",
+    "name": "八曜に月",
+    "kind": "main",
+    "note": "仅收原虎胤系。与武田家中原昌胤一系分开处理，不因同姓而合并纹样。 中央为月轮，周围八星。月轮缺口与星距为重绘估算。",
+    "evidence": "后世传承／通行图录",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://irohakamon.com/sengoku/#haratoratane",
+      "https://irohakamon.com/kamon/hoshi/hachiyounitsuki.html",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#774037",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "eight-stars-moon",
+    "sortOrder": 109,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://irohakamon.com/sengoku/#haratoratane": "现代图录中的人物配纹，使用年代仍需核对",
+      "https://irohakamon.com/kamon/hoshi/hachiyounitsuki.html": "纹名与传统构图参考，未复制该站图档",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html": "用于人物背景，家纹实物关联尚未核实"
+    }
+  },
+  "tsuchiya-kuyo": {
+    "clan": "土屋",
+    "clanJa": "土屋",
+    "region": "甲信",
+    "province": "甲斐",
+    "base": "甲斐·武田家中",
+    "roles": [
+      "家臣"
+    ],
+    "affiliations": [
+      "武田",
+      "德川"
+    ],
+    "people": [
+      "土屋昌次",
+      "土屋昌恒"
+    ],
+    "zh": "九曜",
+    "name": "九曜",
+    "kind": "main",
+    "note": "以武田家臣土屋兄弟及其后裔为范围。九曜与三石见于通行图录。 通行纹样资料列九曜。",
+    "evidence": "后世传承／通行图录",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://irohakamon.com/sengoku/#tsuchiyamasatsugu",
+      "https://irohakamon.com/kamon/hoshi/kuyou.html",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#3b5565",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "kuyo",
+    "sortOrder": 110,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://irohakamon.com/sengoku/#tsuchiyamasatsugu": "现代图录中的人物配纹，使用年代仍需核对",
+      "https://irohakamon.com/kamon/hoshi/kuyou.html": "纹名与传统构图参考，未复制该站图档",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html": "用于人物背景，家纹实物关联尚未核实"
+    }
+  },
+  "tsuchiya-mitsuishi": {
+    "clan": "土屋",
+    "clanJa": "土屋",
+    "region": "甲信",
+    "province": "甲斐",
+    "base": "甲斐·武田家中",
+    "roles": [
+      "家臣"
+    ],
+    "affiliations": [
+      "武田",
+      "德川"
+    ],
+    "people": [
+      "土屋昌次",
+      "土屋昌恒"
+    ],
+    "zh": "三石",
+    "name": "三つ石",
+    "kind": "variant",
+    "note": "以武田家臣土屋兄弟及其后裔为范围。九曜与三石见于通行图录。 上方一石、下方左右两石。与九曜分列，未确定两者的使用先后。",
+    "evidence": "后世传承／通行图录",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://irohakamon.com/sengoku/#tsuchiyamasatsugu",
+      "https://irohakamon.com/kamon/ishidatami/mitsuishi.html",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#3b5565",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "three-stones",
+    "sortOrder": 110,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://irohakamon.com/sengoku/#tsuchiyamasatsugu": "现代图录中的人物配纹，使用年代仍需核对",
+      "https://irohakamon.com/kamon/ishidatami/mitsuishi.html": "纹名与传统构图参考，未复制该站图档",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html": "用于人物背景，家纹实物关联尚未核实"
+    }
+  },
+  "saegusa-matsu": {
+    "clan": "三枝",
+    "clanJa": "三枝",
+    "region": "甲信",
+    "province": "甲斐",
+    "base": "甲斐·武田家中",
+    "roles": [
+      "家臣"
+    ],
+    "affiliations": [
+      "武田",
+      "德川"
+    ],
+    "people": [
+      "三枝守友",
+      "三枝守英"
+    ],
+    "zh": "圆轮三枝松",
+    "name": "丸に三つ枝松",
+    "kind": "main",
+    "note": "收录三枝守友一系的通行纹样。三枝松与二引两的实际使用时间仍需逐件实物核对。 三层扇形松叶围绕枝干，松针细节按棋子显示简化。",
+    "evidence": "后世传承／通行图录",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://irohakamon.com/sengoku/#saegusamoritomo",
+      "https://irohakamon.com/kamon/matsu/marunimitsuedamatsu.html",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#47513c",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "three-pines",
+    "sortOrder": 111,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://irohakamon.com/sengoku/#saegusamoritomo": "现代图录中的人物配纹，使用年代仍需核对",
+      "https://irohakamon.com/kamon/matsu/marunimitsuedamatsu.html": "纹名与传统构图参考，未复制该站图档",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html": "用于人物背景，家纹实物关联尚未核实"
+    }
+  },
+  "saegusa-futatsubiki": {
+    "clan": "三枝",
+    "clanJa": "三枝",
+    "region": "甲信",
+    "province": "甲斐",
+    "base": "甲斐·武田家中",
+    "roles": [
+      "家臣"
+    ],
+    "affiliations": [
+      "武田",
+      "德川"
+    ],
+    "people": [
+      "三枝守友",
+      "三枝守英"
+    ],
+    "zh": "圆轮二引两·别纹",
+    "name": "丸に二つ引き（替紋）",
+    "kind": "variant",
+    "note": "收录三枝守友一系的通行纹样。三枝松与二引两的实际使用时间仍需逐件实物核对。 图录另列圆轮二引两。纹样共用，不为三枝氏额外添加虚构差别。",
+    "evidence": "后世传承／通行图录",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://irohakamon.com/sengoku/#saegusamoritomo",
+      "https://irohakamon.com/kamon/hikiryou/marunifutatsuhiki.html",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#47513c",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "maru-two-bars",
+    "sortOrder": 111,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://irohakamon.com/sengoku/#saegusamoritomo": "现代图录中的人物配纹，使用年代仍需核对",
+      "https://irohakamon.com/kamon/hikiryou/marunifutatsuhiki.html": "纹名与传统构图参考，未复制该站图档",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html": "用于人物背景，家纹实物关联尚未核实"
+    }
+  },
+  "akiyama-kai-sankaibishi": {
+    "clan": "秋山（甲斐）",
+    "clanJa": "秋山（甲斐）",
+    "region": "甲信",
+    "province": "甲斐",
+    "base": "甲斐出身·信浓伊那郡代",
+    "roles": [
+      "一门",
+      "家臣"
+    ],
+    "affiliations": [
+      "武田"
+    ],
+    "people": [
+      "秋山虎繁（信友）"
+    ],
+    "zh": "三阶菱",
+    "name": "三階菱",
+    "kind": "main",
+    "note": "甲斐源氏秋山支系、武田家臣秋山虎繁。以甲斐出身归档，另记信浓任地。 三层菱形由小至大相叠，区别于上下对称的松皮菱。",
+    "evidence": "后世传承／通行图录",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://irohakamon.com/sengoku/#akiyamanobutomo",
+      "https://irohakamon.com/kamon/hishi/sankaibishi.html",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#745b32",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "sankaibishi",
+    "sortOrder": 112,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://irohakamon.com/sengoku/#akiyamanobutomo": "现代图录中的人物配纹，使用年代仍需核对",
+      "https://irohakamon.com/kamon/hishi/sankaibishi.html": "纹名与传统构图参考，未复制该站图档",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html": "用于人物背景，家纹实物关联尚未核实"
+    }
+  },
+  "akiyama-kai-hanabishi": {
+    "clan": "秋山（甲斐）",
+    "clanJa": "秋山（甲斐）",
+    "region": "甲信",
+    "province": "甲斐",
+    "base": "甲斐出身·信浓伊那郡代",
+    "roles": [
+      "一门",
+      "家臣"
+    ],
+    "affiliations": [
+      "武田"
+    ],
+    "people": [
+      "秋山虎繁（信友）"
+    ],
+    "zh": "花菱·别纹",
+    "name": "花菱（替紋）",
+    "kind": "variant",
+    "note": "甲斐源氏秋山支系、武田家臣秋山虎繁。以甲斐出身归档，另记信浓任地。 通行纹样资料另列花菱，具体年代与用途未确认。",
+    "evidence": "后世传承／通行图录",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://irohakamon.com/sengoku/#akiyamanobutomo",
+      "https://irohakamon.com/kamon/hanabishi/hanabishi.html",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#745b32",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "hanabishi",
+    "sortOrder": 112,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://irohakamon.com/sengoku/#akiyamanobutomo": "现代图录中的人物配纹，使用年代仍需核对",
+      "https://irohakamon.com/kamon/hanabishi/hanabishi.html": "纹名与传统构图参考，未复制该站图档",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html": "用于人物背景，家纹实物关联尚未核实"
+    }
+  },
+  "yokota-meyui": {
+    "clan": "横田",
+    "clanJa": "横田",
+    "region": "甲信",
+    "province": "甲斐",
+    "base": "甲斐·武田家中",
+    "roles": [
+      "家臣"
+    ],
+    "affiliations": [
+      "武田"
+    ],
+    "people": [
+      "横田高松",
+      "横田康景"
+    ],
+    "zh": "隅立四目结",
+    "name": "隅立て四つ目結",
+    "kind": "main",
+    "note": "以武田家臣横田高松一系为范围。四目结、钉拔分别保留，不混同为同一种纹。 四个带方孔的方形组合后旋转四十五度，中央孔随缩放保留。",
+    "evidence": "后世传承／通行图录",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://irohakamon.com/sengoku/#yokotatakamatsu",
+      "https://irohakamon.com/kamon/meyui/sumitateyotsume.html",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#46415c",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "four-eyes",
+    "sortOrder": 113,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://irohakamon.com/sengoku/#yokotatakamatsu": "现代图录中的人物配纹，使用年代仍需核对",
+      "https://irohakamon.com/kamon/meyui/sumitateyotsume.html": "纹名与传统构图参考，未复制该站图档",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html": "用于人物背景，家纹实物关联尚未核实"
+    }
+  },
+  "yokota-kuginuki": {
+    "clan": "横田",
+    "clanJa": "横田",
+    "region": "甲信",
+    "province": "甲斐",
+    "base": "甲斐·武田家中",
+    "roles": [
+      "家臣"
+    ],
+    "affiliations": [
+      "武田"
+    ],
+    "people": [
+      "横田高松",
+      "横田康景"
+    ],
+    "zh": "钉拔·别纹",
+    "name": "釘抜（替紋）",
+    "kind": "variant",
+    "note": "以武田家臣横田高松一系为范围。四目结、钉拔分别保留，不混同为同一种纹。 一大菱形中央留孔，与四目结的四孔构图区分。",
+    "evidence": "后世传承／通行图录",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://irohakamon.com/sengoku/#yokotatakamatsu",
+      "https://irohakamon.com/kamon/kuginuki/kuginuki.html",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#46415c",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "nail-puller",
+    "sortOrder": 113,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://irohakamon.com/sengoku/#yokotatakamatsu": "现代图录中的人物配纹，使用年代仍需核对",
+      "https://irohakamon.com/kamon/kuginuki/kuginuki.html": "纹名与传统构图参考，未复制该站图档",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html": "用于人物背景，家纹实物关联尚未核实"
+    }
+  },
+  "atobe-matsukawa": {
+    "clan": "迹部",
+    "clanJa": "跡部",
+    "region": "甲信",
+    "province": "甲斐",
+    "base": "甲斐·武田家中",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "武田"
+    ],
+    "people": [
+      "迹部胜资"
+    ],
+    "zh": "松皮菱",
+    "name": "松皮菱",
+    "kind": "main",
+    "note": "甲斐迹部氏，收录迹部胜资的通行松皮菱，不以其他迹部支系替代。 三层角边连为一体，中段最宽。",
+    "evidence": "后世传承／通行图录",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://irohakamon.com/sengoku/#atobekatsusuke",
+      "https://irohakamon.com/kamon/hishi/matsukawabishi.html",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#40586b",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "matsukawabishi",
+    "sortOrder": 114,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://irohakamon.com/sengoku/#atobekatsusuke": "现代图录中的人物配纹，使用年代仍需核对",
+      "https://irohakamon.com/kamon/hishi/matsukawabishi.html": "纹名与传统构图参考，未复制该站图档",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html": "用于人物背景，家纹实物关联尚未核实"
+    }
+  },
+  "obata-kai-take": {
+    "clan": "小畠",
+    "clanJa": "小畠（小幡）",
+    "region": "甲信",
+    "province": "甲斐",
+    "base": "外地出身·甲斐武田家中",
+    "roles": [
+      "家臣"
+    ],
+    "affiliations": [
+      "武田",
+      "德川"
+    ],
+    "people": [
+      "小畠虎盛",
+      "小畠昌盛"
+    ],
+    "zh": "七五三叶竹",
+    "name": "七五三の葉付き竹",
+    "kind": "main",
+    "note": "又写小幡。这里专指虎盛、昌盛一系的武田家臣，与上野国众小幡氏区分。甲斐表示仕官地。 带竹节的竖竹配七、五、三组叶。此为传统纹样的简化重绘，不沿用外站位图。",
+    "evidence": "后世传承／通行图录",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://irohakamon.com/sengoku/#obatatoramori",
+      "https://irohakamon.com/kamon/sasa/shichigosanhatsukikiritake.html",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#6c4540",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "bamboo-753",
+    "sortOrder": 115,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://irohakamon.com/sengoku/#obatatoramori": "现代图录中的人物配纹，使用年代仍需核对",
+      "https://irohakamon.com/kamon/sasa/shichigosanhatsukikiritake.html": "纹名与传统构图参考，未复制该站图档",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html": "用于人物背景，家纹实物关联尚未核实"
+    }
+  },
+  "obata-kai-juuboshi": {
+    "clan": "小畠",
+    "clanJa": "小畠（小幡）",
+    "region": "甲信",
+    "province": "甲斐",
+    "base": "外地出身·甲斐武田家中",
+    "roles": [
+      "家臣"
+    ],
+    "affiliations": [
+      "武田",
+      "德川"
+    ],
+    "people": [
+      "小畠虎盛",
+      "小畠昌盛"
+    ],
+    "zh": "十星·别纹",
+    "name": "十星（替紋）",
+    "kind": "variant",
+    "note": "又写小幡。这里专指虎盛、昌盛一系的武田家臣，与上野国众小幡氏区分。甲斐表示仕官地。 中央一星，外围九星，共十星，区别于九曜。图录另列，使用时间未确认。",
+    "evidence": "后世传承／通行图录",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://irohakamon.com/sengoku/#obatatoramori",
+      "https://irohakamon.com/kamon/hoshi/juuboshi.html",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#6c4540",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "juuboshi",
+    "sortOrder": 115,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://irohakamon.com/sengoku/#obatatoramori": "现代图录中的人物配纹，使用年代仍需核对",
+      "https://irohakamon.com/kamon/hoshi/juuboshi.html": "纹名与传统构图参考，未复制该站图档",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html": "用于人物背景，家纹实物关联尚未核实"
+    }
+  },
+  "yamamoto-kansuke-tomoe": {
+    "clan": "山本（勘助系）",
+    "clanJa": "山本（勘助伝承）",
+    "region": "甲信",
+    "province": "甲斐",
+    "base": "甲斐·武田家中",
+    "roles": [
+      "家臣"
+    ],
+    "affiliations": [
+      "武田"
+    ],
+    "people": [
+      "山本勘助（菅助）"
+    ],
+    "zh": "三头右巴·传承",
+    "name": "三頭右巴（伝承）",
+    "kind": "main",
+    "note": "按与山本勘助相关的后世传承收录。纹样归属及具体使用年代尚未由战国当代实物确认。 三头向右回旋的巴纹。按后世勘助传承收录，不作为已确证的战国军旗。",
+    "evidence": "后世人物传承",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://irohakamon.com/sengoku/#yamamotokansuke",
+      "https://irohakamon.com/kamon/tomoe/santoumigidomoe.html",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#3b594f",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "three-head-right-tomoe",
+    "sortOrder": 116,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://irohakamon.com/sengoku/#yamamotokansuke": "现代图录中的人物配纹，使用年代仍需核对",
+      "https://irohakamon.com/kamon/tomoe/santoumigidomoe.html": "纹名与传统构图参考，未复制该站图档",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html": "用于人物背景，家纹实物关联尚未核实"
+    }
+  },
+  "yamamoto-kansuke-suhama": {
+    "clan": "山本（勘助系）",
+    "clanJa": "山本（勘助伝承）",
+    "region": "甲信",
+    "province": "甲斐",
+    "base": "甲斐·武田家中",
+    "roles": [
+      "家臣"
+    ],
+    "affiliations": [
+      "武田"
+    ],
+    "people": [
+      "山本勘助（菅助）"
+    ],
+    "zh": "洲滨·传承别纹",
+    "name": "洲浜（伝承の替紋）",
+    "kind": "variant",
+    "note": "按与山本勘助相关的后世传承收录。纹样归属及具体使用年代尚未由战国当代实物确认。 图录另列洲滨。纹样归属及时代待进一步核对。",
+    "evidence": "后世人物传承",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://irohakamon.com/sengoku/#yamamotokansuke",
+      "https://irohakamon.com/kamon/suhama/suhama.html",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#3b594f",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "suhama",
+    "sortOrder": 116,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://irohakamon.com/sengoku/#yamamotokansuke": "现代图录中的人物配纹，使用年代仍需核对",
+      "https://irohakamon.com/kamon/suhama/suhama.html": "纹名与传统构图参考，未复制该站图档",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html": "用于人物背景，家纹实物关联尚未核实"
+    }
+  },
+  "ogiwara-manji": {
+    "clan": "荻原",
+    "clanJa": "荻原",
+    "region": "甲信",
+    "province": "甲斐",
+    "base": "甲斐·武田家中",
+    "roles": [
+      "家臣"
+    ],
+    "affiliations": [
+      "武田"
+    ],
+    "people": [
+      "荻原昌胜",
+      "荻原昌之"
+    ],
+    "zh": "圆轮右万字",
+    "name": "丸に右万字",
+    "kind": "main",
+    "note": "收录武田家臣荻原氏的丸轮右万字纹。这里的万字为日本传统纹样。 圆轮内的传统右万字，按荻原昌胜名下的通行配纹重绘。",
+    "evidence": "后世传承／通行图录",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://irohakamon.com/sengoku/#ogiwaramasakatsu",
+      "https://irohakamon.com/kamon/manji/marunimigimanji.html",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#665349",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "maru-right-manji",
+    "sortOrder": 117,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://irohakamon.com/sengoku/#ogiwaramasakatsu": "现代图录中的人物配纹，使用年代仍需核对",
+      "https://irohakamon.com/kamon/manji/marunimigimanji.html": "纹名与传统构图参考，未复制该站图档",
+      "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html": "用于人物背景，家纹实物关联尚未核实"
+    }
+  },
+  "ogasawara-sankaibishi": {
+    "clan": "小笠原",
+    "clanJa": "小笠原",
+    "region": "甲信",
+    "province": "信浓",
+    "base": "筑摩郡·林城",
+    "roles": [
+      "大名",
+      "国人"
+    ],
+    "affiliations": [
+      "独立",
+      "德川"
+    ],
+    "people": [
+      "小笠原长时",
+      "小笠原贞庆"
+    ],
+    "zh": "三阶菱",
+    "name": "三階菱",
+    "kind": "main",
+    "note": "以信浓守护小笠原氏为范围。三阶菱与其他地区同姓支系的细部可能不同。 三层菱由上至下渐宽。各时代的比例有差异，此版保留传统轮廓。",
+    "evidence": "后世传承／通行图录",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://irohakamon.com/sengoku/#ogasawaranagatoki",
+      "https://irohakamon.com/kamon/hishi/sankaibishi.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#774037",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "sankaibishi",
+    "sortOrder": 118,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://irohakamon.com/sengoku/#ogasawaranagatoki": "现代图录中的人物配纹，使用年代仍需核对",
+      "https://irohakamon.com/kamon/hishi/sankaibishi.html": "纹名与传统构图参考，未复制该站图档"
+    }
+  },
+  "murakami-shinano-maru-kami": {
+    "clan": "信浓村上",
+    "clanJa": "村上（信濃）",
+    "region": "甲信",
+    "province": "信浓",
+    "base": "埴科郡·葛尾城",
+    "roles": [
+      "大名",
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "独立",
+      "上杉"
+    ],
+    "people": [
+      "村上义清",
+      "山浦国清"
+    ],
+    "zh": "圆轮简笔上字",
+    "name": "丸に上文字（点形の横画）",
+    "kind": "main",
+    "note": "与濑户内海的能岛村上氏分开归档。失去北信据点后，部分族人转入上杉家。 采用短横作点形的上字构图，字形独立重写。",
+    "evidence": "后世传承／通行图录",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://irohakamon.com/sengoku/#murakamiyoshikiyo",
+      "https://irohakamon.com/kamon/ji/maruniuemoji2.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#3b5565",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "maru-kami-short",
+    "sortOrder": 119,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://irohakamon.com/sengoku/#murakamiyoshikiyo": "现代图录中的人物配纹，使用年代仍需核对",
+      "https://irohakamon.com/kamon/ji/maruniuemoji2.html": "纹名与传统构图参考，未复制该站图档"
+    }
+  },
+  "murakami-shinano-kami": {
+    "clan": "信浓村上",
+    "clanJa": "村上（信濃）",
+    "region": "甲信",
+    "province": "信浓",
+    "base": "埴科郡·葛尾城",
+    "roles": [
+      "大名",
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "独立",
+      "上杉"
+    ],
+    "people": [
+      "村上义清",
+      "山浦国清"
+    ],
+    "zh": "简笔上字·无轮",
+    "name": "上文字（輪なし）",
+    "kind": "variant",
+    "note": "与濑户内海的能岛村上氏分开归档。失去北信据点后，部分族人转入上杉家。 相同简笔上字的无轮形制。未把两式强行对应到某一年。",
+    "evidence": "后世传承／通行图录",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://irohakamon.com/sengoku/#murakamiyoshikiyo",
+      "https://irohakamon.com/kamon/ji/uemoji2.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#3b5565",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "kami-short",
+    "sortOrder": 119,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://irohakamon.com/sengoku/#murakamiyoshikiyo": "现代图录中的人物配纹，使用年代仍需核对",
+      "https://irohakamon.com/kamon/ji/uemoji2.html": "纹名与传统构图参考，未复制该站图档"
+    }
+  },
+  "takanashi-yotsuishi": {
+    "clan": "高梨",
+    "clanJa": "高梨",
+    "region": "甲信",
+    "province": "信浓",
+    "base": "高井郡·中野馆",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "独立",
+      "上杉"
+    ],
+    "people": [
+      "高梨政赖",
+      "高梨秀政"
+    ],
+    "zh": "四石·石叠",
+    "name": "四つ石（石畳）",
+    "kind": "main",
+    "note": "北信高井郡的有力国人。此处采用石叠四石，未将同姓其他家系的菱纹视为同一纹。 四枚方石留缝排列。不同资料使用四石、石叠等名称，此处合并为一个纹样编号。",
+    "evidence": "后世传承／通行图录",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://sengokuroku.com/kamon/kamon-koushinetu.html",
+      "https://ja.wikipedia.org/wiki/高梨氏"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#47513c",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "four-stones",
+    "sortOrder": 120,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://sengokuroku.com/kamon/kamon-koushinetu.html": "家族与家纹传承参考",
+      "https://ja.wikipedia.org/wiki/高梨氏": "家族与家纹传承参考"
+    }
+  },
+  "suwa-kaji": {
+    "clan": "诹访",
+    "clanJa": "諏訪",
+    "region": "甲信",
+    "province": "信浓",
+    "base": "诹访郡·上原城、诹访上社",
+    "roles": [
+      "国人",
+      "神职",
+      "家臣"
+    ],
+    "affiliations": [
+      "独立",
+      "武田",
+      "德川"
+    ],
+    "people": [
+      "诹访赖重",
+      "诹访赖忠"
+    ],
+    "zh": "三叶有根诹访梶",
+    "name": "諏訪梶の葉（三つ葉根あり）",
+    "kind": "main",
+    "note": "诹访上社大祝一族及武家支系。这里只收诹访梶的通行构图，不把所有神社神纹都列为其战旗。 三片梶叶连于共同枝干，下部四根。叶齿、叶脉按小尺寸简化；此款不代表下社五根式。",
+    "evidence": "后世传承／通行图录",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://irohakamon.com/sengoku/#suwayorishige",
+      "https://irohakamon.com/kamon/kaji/suwakajinoha.html",
+      "https://sengokuroku.com/kamon/kamon-koushinetu.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#745b32",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "suwa-kaji",
+    "sortOrder": 121,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://irohakamon.com/sengoku/#suwayorishige": "现代图录中的人物配纹，使用年代仍需核对",
+      "https://irohakamon.com/kamon/kaji/suwakajinoha.html": "纹名与传统构图参考，未复制该站图档",
+      "https://sengokuroku.com/kamon/kamon-koushinetu.html": "家族与家纹传承参考"
+    }
+  },
+  "nishina-agehacho": {
+    "clan": "仁科",
+    "clanJa": "仁科",
+    "region": "甲信",
+    "province": "信浓",
+    "base": "安昙郡·森城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "独立",
+      "武田"
+    ],
+    "people": [
+      "仁科盛政",
+      "仁科盛信"
+    ],
+    "zh": "扬羽蝶",
+    "name": "揚羽蝶",
+    "kind": "main",
+    "note": "传统仁科氏的扬羽蝶，与武田晴信之子盛信继入仁科后的割菱分开标记。 按传统仁科氏的通行扬羽蝶重绘。羽翅细纹简化，未将现代复原图直接打包。",
+    "evidence": "后世传承／通行图录",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://irohakamon.com/sengoku/#nishinanobumori",
+      "https://ja.wikipedia.org/wiki/仁科氏"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#46415c",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "butterfly",
+    "sortOrder": 122,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://irohakamon.com/sengoku/#nishinanobumori": "现代图录中的人物配纹，使用年代仍需核对",
+      "https://ja.wikipedia.org/wiki/仁科氏": "家族与家纹传承参考"
+    }
+  },
+  "nishina-hishi-morinobu": {
+    "clan": "仁科",
+    "clanJa": "仁科",
+    "region": "甲信",
+    "province": "信浓",
+    "base": "安昙郡·森城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "独立",
+      "武田"
+    ],
+    "people": [
+      "仁科盛信（武田氏出身）"
+    ],
+    "zh": "割菱·武田系盛信",
+    "name": "割菱（武田系仁科盛信）",
+    "kind": "variant",
+    "note": "传统仁科氏的扬羽蝶，与武田晴信之子盛信继入仁科后的割菱分开标记。 这一项明确对应武田氏出身的仁科盛信传承，与传统仁科氏扬羽蝶区分。",
+    "evidence": "后世传承／通行图录",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://irohakamon.com/sengoku/#nishinanobumori",
+      "https://irohakamon.com/kamon/hishi/takedahishi.html",
+      "https://ja.wikipedia.org/wiki/仁科氏"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#46415c",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "takeda-hishi",
+    "sortOrder": 122,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://irohakamon.com/sengoku/#nishinanobumori": "现代图录中的人物配纹，使用年代仍需核对",
+      "https://irohakamon.com/kamon/hishi/takedahishi.html": "纹名与传统构图参考，未复制该站图档",
+      "https://ja.wikipedia.org/wiki/仁科氏": "家族与家纹传承参考"
+    }
+  },
+  "kiso-rindo": {
+    "clan": "木曾",
+    "clanJa": "木曽",
+    "region": "甲信",
+    "province": "信浓",
+    "base": "木曾谷·福岛城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "武田",
+      "织田",
+      "德川",
+      "丰臣"
+    ],
+    "people": [
+      "木曾义昌"
+    ],
+    "zh": "笹龙胆",
+    "name": "笹竜胆",
+    "kind": "main",
+    "note": "木曾谷领主。势力标签覆盖不同时期，不表示同时效忠。笹龙胆叶脉按棋子尺寸简化。 三朵龙胆、竹叶与中轴构图。细部为可辨识的小尺寸重绘。",
+    "evidence": "后世传承／通行图录",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://irohakamon.com/sengoku/#kisoyoshimasa",
+      "https://irohakamon.com/kamon/rindou/sasarindou.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#40586b",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "sasa-rindo",
+    "sortOrder": 123,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://irohakamon.com/sengoku/#kisoyoshimasa": "现代图录中的人物配纹，使用年代仍需核对",
+      "https://irohakamon.com/kamon/rindou/sasarindou.html": "纹名与传统构图参考，未复制该站图档"
+    }
+  },
+  "unno-rokumonsen": {
+    "clan": "海野",
+    "clanJa": "海野",
+    "region": "甲信",
+    "province": "信浓",
+    "base": "小县郡·海野庄",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "独立",
+      "武田"
+    ],
+    "people": [
+      "海野栋纲",
+      "海野幸义"
+    ],
+    "zh": "六连钱",
+    "name": "六連銭（六文銭）",
+    "kind": "main",
+    "note": "东信海野一族。六连钱是与真田共用的纹类，雁金另作别纹，不直接用真田结雁金替代。 六枚方孔钱排作两行，与真田家共用纹类，保留独立家族编号。",
+    "evidence": "后世传承／通行图录",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://irohakamon.com/sengoku/#unnomasayuki",
+      "https://irohakamon.com/kamon/zeni/sanadarokumonsen.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#6c4540",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "rokumonsen",
+    "sortOrder": 124,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://irohakamon.com/sengoku/#unnomasayuki": "现代图录中的人物配纹，使用年代仍需核对",
+      "https://irohakamon.com/kamon/zeni/sanadarokumonsen.html": "纹名与传统构图参考，未复制该站图档"
+    }
+  },
+  "unno-karigane": {
+    "clan": "海野",
+    "clanJa": "海野",
+    "region": "甲信",
+    "province": "信浓",
+    "base": "小县郡·海野庄",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "独立",
+      "武田"
+    ],
+    "people": [
+      "海野栋纲",
+      "海野幸义"
+    ],
+    "zh": "雁金·别纹",
+    "name": "雁金（替紋）",
+    "kind": "variant",
+    "note": "东信海野一族。六连钱是与真田共用的纹类，雁金另作别纹，不直接用真田结雁金替代。 单只展翅雁金，区别于真田家的结雁金。按图录的另列纹样收录。",
+    "evidence": "后世传承／通行图录",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://irohakamon.com/sengoku/#unnomasayuki",
+      "https://irohakamon.com/kamon/kari/karigane.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#6c4540",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "flying-goose",
+    "sortOrder": 124,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://irohakamon.com/sengoku/#unnomasayuki": "现代图录中的人物配纹，使用年代仍需核对",
+      "https://irohakamon.com/kamon/kari/karigane.html": "纹名与传统构图参考，未复制该站图档"
+    }
+  },
+  "mochizuki-kuyo": {
+    "clan": "望月",
+    "clanJa": "望月",
+    "region": "甲信",
+    "province": "信浓",
+    "base": "佐久郡·望月城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "独立",
+      "武田"
+    ],
+    "people": [
+      "望月盛时",
+      "望月信雅"
+    ],
+    "zh": "九曜",
+    "name": "九曜",
+    "kind": "main",
+    "note": "东信望月氏。九曜与丸轮七曜有不同传承，未按图样推断其使用先后。 中央一星、周围八星。此处只列东信望月家传承，不代表所有望月同姓。",
+    "evidence": "后世传承／通行图录",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://irohakamon.com/kamon/hoshi/kuyou.html",
+      "http://www2.harimaya.com/sengoku/html/motizuki.html",
+      "https://ja.wikipedia.org/wiki/望月氏"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#3b594f",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "kuyo",
+    "sortOrder": 125,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://irohakamon.com/kamon/hoshi/kuyou.html": "纹名与传统构图参考，未复制该站图档",
+      "http://www2.harimaya.com/sengoku/html/motizuki.html": "家族与家纹传承参考",
+      "https://ja.wikipedia.org/wiki/望月氏": "家族与家纹传承参考"
+    }
+  },
+  "mochizuki-shichiyo": {
+    "clan": "望月",
+    "clanJa": "望月",
+    "region": "甲信",
+    "province": "信浓",
+    "base": "佐久郡·望月城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "独立",
+      "武田"
+    ],
+    "people": [
+      "望月盛时",
+      "望月信雅"
+    ],
+    "zh": "圆轮七曜·异传",
+    "name": "丸に七曜（別伝）",
+    "kind": "variant",
+    "note": "东信望月氏。九曜与丸轮七曜有不同传承，未按图样推断其使用先后。 中央一星、外围六星并加圆轮，共七星。后世资料另传，时代未确认。",
+    "evidence": "后世传承／通行图录",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://irohakamon.com/kamon/hoshi/marunishichiyou.html",
+      "http://www2.harimaya.com/sengoku/html/motizuki.html",
+      "https://ja.wikipedia.org/wiki/望月氏"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#3b594f",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "maru-shichiyo",
+    "sortOrder": 125,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://irohakamon.com/kamon/hoshi/marunishichiyou.html": "纹名与传统构图参考，未复制该站图档",
+      "http://www2.harimaya.com/sengoku/html/motizuki.html": "家族与家纹传承参考",
+      "https://ja.wikipedia.org/wiki/望月氏": "家族与家纹传承参考"
+    }
+  },
+  "nezu-tsuki": {
+    "clan": "祢津",
+    "clanJa": "禰津・祢津",
+    "region": "甲信",
+    "province": "信浓",
+    "base": "小县郡·祢津城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "独立",
+      "武田",
+      "德川"
+    ],
+    "people": [
+      "祢津元直",
+      "祢津昌纲"
+    ],
+    "zh": "圆轮月字",
+    "name": "丸に月の字",
+    "kind": "main",
+    "note": "东信祢津氏。采用丸轮月字纹，月字为独立重写的端正规范字形。 圆轮内写月字。按东御市刊物及家族纹样资料整理，字形为独立重写。",
+    "evidence": "地方刊物记载",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://www.city.tomi.nagano.jp/file/17408.pdf",
+      "https://ja.wikipedia.org/wiki/禰津氏"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#665349",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "maru-moon-character",
+    "sortOrder": 126,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://www.city.tomi.nagano.jp/file/17408.pdf": "东御市刊物，人物与地方背景参考",
+      "https://ja.wikipedia.org/wiki/禰津氏": "家族与家纹传承参考"
+    }
+  },
+  "yoda-mitsucho": {
+    "clan": "依田",
+    "clanJa": "依田・蘆田",
+    "region": "甲信",
+    "province": "信浓",
+    "base": "小县郡·依田、佐久郡芦田",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "武田",
+      "德川"
+    ],
+    "people": [
+      "依田信蕃",
+      "依田康国"
+    ],
+    "zh": "圆轮三蝶·简化",
+    "name": "丸に三蝶（簡略）",
+    "kind": "main",
+    "note": "以信浓依田氏为范围，分列圆轮三蝶及伴野系支流的扬羽蝶。支系配纹不自动套用于信蕃本人。 采用谱牒所记圆轮三蝶结构。三蝶呈圆周排列，翅脉为独立简化重绘，不对应单件实物的精确细节。",
+    "evidence": "后世传承／通行图录",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://irohakamon.com/kamon/chou/mitsuchou.html",
+      "https://www.myouji.org/MFDocuments2/yoda.htm",
+      "https://ja.wikipedia.org/wiki/依田氏"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#774037",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "maru-three-butterflies",
+    "sortOrder": 127,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://irohakamon.com/kamon/chou/mitsuchou.html": "纹名与传统构图参考，未复制该站图档",
+      "https://www.myouji.org/MFDocuments2/yoda.htm": "后世谱牒摘记，各支系须分别对照",
+      "https://ja.wikipedia.org/wiki/依田氏": "家族与家纹传承参考"
+    }
+  },
+  "yoda-agehacho": {
+    "clan": "依田",
+    "clanJa": "依田・蘆田",
+    "region": "甲信",
+    "province": "信浓",
+    "base": "小县郡·依田、佐久郡芦田",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "武田",
+      "德川"
+    ],
+    "people": [
+      "依田守直（伴野系）"
+    ],
+    "zh": "扬羽蝶·伴野系支流",
+    "name": "揚羽蝶（伴野流の支流）",
+    "kind": "variant",
+    "note": "以信浓依田氏为范围，分列圆轮三蝶及伴野系支流的扬羽蝶。支系配纹不自动套用于信蕃本人。 后世谱牒在伴野系、守直改称依田的支流下列扬羽蝶。本项不直接标作信蕃亲用纹。",
+    "evidence": "后世传承／通行图录",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://www.myouji.org/MFDocuments2/yoda.htm",
+      "https://ja.wikipedia.org/wiki/依田氏"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#774037",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "butterfly",
+    "sortOrder": 127,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://www.myouji.org/MFDocuments2/yoda.htm": "后世谱牒摘记，各支系须分别对照",
+      "https://ja.wikipedia.org/wiki/依田氏": "家族与家纹传承参考"
+    }
+  },
+  "hoshina-narabi-kuyo": {
+    "clan": "保科",
+    "clanJa": "保科",
+    "region": "甲信",
+    "province": "信浓",
+    "base": "高井郡·保科、伊那郡高远",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "武田",
+      "德川"
+    ],
+    "people": [
+      "保科正俊",
+      "保科正直"
+    ],
+    "zh": "并九曜·方列",
+    "name": "並び九曜（角九曜）",
+    "kind": "main",
+    "note": "代表据点包含祖地保科和后来的高远。方列九曜、立梶分别保留。 九个圆点排成三行三列，区别于中一外八的圆列九曜。",
+    "evidence": "后世传承／通行图录",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://irohakamon.com/sengoku/#hoshinamasanao",
+      "https://irohakamon.com/kamon/hoshi/kakukuyou.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#3b5565",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "narabi-kuyo",
+    "sortOrder": 128,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://irohakamon.com/sengoku/#hoshinamasanao": "现代图录中的人物配纹，使用年代仍需核对",
+      "https://irohakamon.com/kamon/hoshi/kakukuyou.html": "纹名与传统构图参考，未复制该站图档"
+    }
+  },
+  "hoshina-kaji": {
+    "clan": "保科",
+    "clanJa": "保科",
+    "region": "甲信",
+    "province": "信浓",
+    "base": "高井郡·保科、伊那郡高远",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "武田",
+      "德川"
+    ],
+    "people": [
+      "保科正俊",
+      "保科正直"
+    ],
+    "zh": "立梶叶·别纹",
+    "name": "立ち梶の葉（替紋）",
+    "kind": "variant",
+    "note": "代表据点包含祖地保科和后来的高远。方列九曜、立梶分别保留。 一片直立梶叶带短柄，与诹访三叶有根式分开。",
+    "evidence": "后世传承／通行图录",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://irohakamon.com/sengoku/#hoshinamasanao",
+      "https://irohakamon.com/kamon/kaji/tachikajinoha.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#3b5565",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "standing-kaji",
+    "sortOrder": 128,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://irohakamon.com/sengoku/#hoshinamasanao": "现代图录中的人物配纹，使用年代仍需核对",
+      "https://irohakamon.com/kamon/kaji/tachikajinoha.html": "纹名与传统构图参考，未复制该站图档"
+    }
+  },
+  "chiku-kuruma": {
+    "clan": "知久",
+    "clanJa": "知久",
+    "region": "甲信",
+    "province": "信浓",
+    "base": "下伊那·神之峰城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "武田",
+      "德川"
+    ],
+    "people": [
+      "知久赖元",
+      "知久赖氏"
+    ],
+    "zh": "七辐御所车·传承",
+    "name": "七本骨御所車（伝承）",
+    "kind": "main",
+    "note": "下伊那知久氏。车纹见地方史与家传记录，七辐形制按传承复原。图录所列桔梗另作为异传。 以武家家传所示御所车纹为构图参考，保留七根辐条并简化轮毂。未据此认定存世旗帜均为七辐。",
+    "evidence": "后世家传／现代图录",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/tiku_k.html",
+      "https://ja.wikipedia.org/wiki/知久氏",
+      "https://irohakamon.com/sengoku/#chikunorinao"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#47513c",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "seven-spoke-wheel",
+    "sortOrder": 129,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "http://www2.harimaya.com/sengoku/html/tiku_k.html": "家族与家纹传承参考",
+      "https://ja.wikipedia.org/wiki/知久氏": "家族与家纹传承参考",
+      "https://irohakamon.com/sengoku/#chikunorinao": "现代图录中的人物配纹，使用年代仍需核对"
+    }
+  },
+  "chiku-kikyo": {
+    "clan": "知久",
+    "clanJa": "知久",
+    "region": "甲信",
+    "province": "信浓",
+    "base": "下伊那·神之峰城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "武田",
+      "德川"
+    ],
+    "people": [
+      "知久则直（图录记名）"
+    ],
+    "zh": "桔梗·江户期传承",
+    "name": "桔梗（江戸期の伝承）",
+    "kind": "variant",
+    "note": "下伊那知久氏。车纹见地方史与家传记录，七辐形制按传承复原。图录所列桔梗另作为异传。 武家家传将桔梗记为江户旗本知久氏所用，现代纹样图录也列于知久则直名下。收作后世对照，未推定它可代表战国赖元本人。",
+    "evidence": "后世家传／现代图录",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://irohakamon.com/kamon/kikyou/kikyou.html",
+      "http://www2.harimaya.com/sengoku/html/tiku_k.html",
+      "https://ja.wikipedia.org/wiki/知久氏",
+      "https://irohakamon.com/sengoku/#chikunorinao"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#47513c",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "kikyo",
+    "sortOrder": 129,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://irohakamon.com/kamon/kikyou/kikyou.html": "纹名与传统构图参考，未复制该站图档",
+      "http://www2.harimaya.com/sengoku/html/tiku_k.html": "家族与家纹传承参考",
+      "https://ja.wikipedia.org/wiki/知久氏": "家族与家纹传承参考",
+      "https://irohakamon.com/sengoku/#chikunorinao": "现代图录中的人物配纹，使用年代仍需核对"
+    }
+  },
+  "shimojo-sankaibishi": {
+    "clan": "下条",
+    "clanJa": "下條",
+    "region": "甲信",
+    "province": "信浓",
+    "base": "下伊那·吉冈城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "武田",
+      "德川"
+    ],
+    "people": [
+      "下条信氏",
+      "下条信升"
+    ],
+    "zh": "圆轮三阶菱",
+    "name": "丸に三階菱",
+    "kind": "main",
+    "note": "下伊那领主。地方馆藏介绍以三阶菱与立梶为家纹，未采用与之冲突的网络配纹。 下条村图书馆刊物记述，1481年受赐小笠原氏同式三阶菱，此前用立梶叶。此版按刊物图示保留圆轮，比例为重绘。",
+    "evidence": "地方刊物记载",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://irohakamon.com/kamon/hishi/marunisankaibishi.html",
+      "https://www.vill-shimojo.jp/gyousei/shisetu/ashitamu/toshokan/files/2023-0531-1545.pdf"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#745b32",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "maru-sankaibishi",
+    "sortOrder": 130,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://irohakamon.com/kamon/hishi/marunisankaibishi.html": "纹名与传统构图参考，未复制该站图档",
+      "https://www.vill-shimojo.jp/gyousei/shisetu/ashitamu/toshokan/files/2023-0531-1545.pdf": "下条村图书馆刊物，旧纹与改纹的地方记述"
+    }
+  },
+  "shimojo-kaji": {
+    "clan": "下条",
+    "clanJa": "下條",
+    "region": "甲信",
+    "province": "信浓",
+    "base": "下伊那·吉冈城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "武田",
+      "德川"
+    ],
+    "people": [
+      "下条信氏",
+      "下条信升"
+    ],
+    "zh": "立梶叶·早期传承",
+    "name": "立ち梶の葉（旧紋の伝承）",
+    "kind": "variant",
+    "note": "下伊那领主。地方馆藏介绍以三阶菱与立梶为家纹，未采用与之冲突的网络配纹。 地方刊物把立梶叶列作改用三阶菱前的旧纹。收作早期传承对照，不默认其为16世纪的战旗。",
+    "evidence": "地方刊物记载",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://irohakamon.com/kamon/kaji/tachikajinoha.html",
+      "https://www.vill-shimojo.jp/gyousei/shisetu/ashitamu/toshokan/files/2023-0531-1545.pdf"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#745b32",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "standing-kaji",
+    "sortOrder": 130,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://irohakamon.com/kamon/kaji/tachikajinoha.html": "纹名与传统构图参考，未复制该站图档",
+      "https://www.vill-shimojo.jp/gyousei/shisetu/ashitamu/toshokan/files/2023-0531-1545.pdf": "下条村图书馆刊物，旧纹与改纹的地方记述"
+    }
+  },
+  "suda-agehacho": {
+    "clan": "须田",
+    "clanJa": "須田",
+    "region": "甲信",
+    "province": "信浓",
+    "base": "高井郡·须田乡、福岛城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "村上",
+      "上杉"
+    ],
+    "people": [
+      "须田满亲"
+    ],
+    "zh": "圆轮扬羽蝶",
+    "name": "丸に揚羽蝶",
+    "kind": "main",
+    "note": "收录北信须田氏，圆轮扬羽蝶与松皮菱分别保留。不得据此代替所有须田分支的纹。 圆轮内的扬羽蝶。翅脉为棋子尺寸简化式。",
+    "evidence": "后世传承／通行图录",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://irohakamon.com/sengoku/#sudamitsuchika",
+      "https://irohakamon.com/kamon/chou/maruniagehachou.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#46415c",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "maru-butterfly",
+    "sortOrder": 131,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://irohakamon.com/sengoku/#sudamitsuchika": "现代图录中的人物配纹，使用年代仍需核对",
+      "https://irohakamon.com/kamon/chou/maruniagehachou.html": "纹名与传统构图参考，未复制该站图档"
+    }
+  },
+  "suda-matsukawa": {
+    "clan": "须田",
+    "clanJa": "須田",
+    "region": "甲信",
+    "province": "信浓",
+    "base": "高井郡·须田乡、福岛城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "村上",
+      "上杉"
+    ],
+    "people": [
+      "须田满亲"
+    ],
+    "zh": "松皮菱·别纹",
+    "name": "松皮菱（替紋）",
+    "kind": "variant",
+    "note": "收录北信须田氏，圆轮扬羽蝶与松皮菱分别保留。不得据此代替所有须田分支的纹。 通行纹样资料另列松皮菱，具体年代与支系仍需核对。",
+    "evidence": "后世传承／通行图录",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://irohakamon.com/sengoku/#sudamitsuchika",
+      "https://irohakamon.com/kamon/hishi/matsukawabishi.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#46415c",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "matsukawabishi",
+    "sortOrder": 131,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://irohakamon.com/sengoku/#sudamitsuchika": "现代图录中的人物配纹，使用年代仍需核对",
+      "https://irohakamon.com/kamon/hishi/matsukawabishi.html": "纹名与传统构图参考，未复制该站图档"
+    }
+  },
+  "kiyono-kami": {
+    "clan": "清野",
+    "clanJa": "清野",
+    "region": "甲信",
+    "province": "信浓",
+    "base": "埴科郡·清野",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "村上",
+      "武田",
+      "上杉",
+      "德川"
+    ],
+    "people": [
+      "清野满成"
+    ],
+    "zh": "圆轮上字",
+    "name": "丸に上文字",
+    "kind": "main",
+    "note": "村上氏分流。丸轮上字见后世谱牒，势力标签包括不同时期及分支，不代表全族始终一致。 按后世清野家谱所记丸轮上字重绘。上字使用完整短横。",
+    "evidence": "后世家谱记载",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://irohakamon.com/kamon/ji/maruniuemoji.html",
+      "https://www.myouji.org/MFDocuments2/kiyono.htm"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#40586b",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "maru-kami",
+    "sortOrder": 132,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://irohakamon.com/kamon/ji/maruniuemoji.html": "纹名与传统构图参考，未复制该站图档",
+      "https://www.myouji.org/MFDocuments2/kiyono.htm": "后世谱牒摘记，各支系须分别对照"
+    }
+  },
+  "yashiro-kami": {
+    "clan": "屋代",
+    "clanJa": "屋代",
+    "region": "甲信",
+    "province": "信浓",
+    "base": "埴科郡·屋代城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "村上",
+      "武田",
+      "上杉",
+      "德川"
+    ],
+    "people": [
+      "屋代正国",
+      "屋代秀正"
+    ],
+    "zh": "简笔上字",
+    "name": "上文字（点形の横画）",
+    "kind": "main",
+    "note": "北信村上氏一门。简笔上字与丸轮上字属于文字纹形制差异。 采用短横作点形的简笔上字，保留其与村上通行形制的联系。",
+    "evidence": "后世传承／通行图录",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://irohakamon.com/sengoku/#yasiromasakuni",
+      "https://irohakamon.com/kamon/ji/uemoji2.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#6c4540",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "kami-short",
+    "sortOrder": 133,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://irohakamon.com/sengoku/#yasiromasakuni": "现代图录中的人物配纹，使用年代仍需核对",
+      "https://irohakamon.com/kamon/ji/uemoji2.html": "纹名与传统构图参考，未复制该站图档"
+    }
+  },
+  "yashiro-maru-kami": {
+    "clan": "屋代",
+    "clanJa": "屋代",
+    "region": "甲信",
+    "province": "信浓",
+    "base": "埴科郡·屋代城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "村上",
+      "武田",
+      "上杉",
+      "德川"
+    ],
+    "people": [
+      "屋代正国",
+      "屋代秀正"
+    ],
+    "zh": "圆轮上字·别式",
+    "name": "丸に上文字（別式）",
+    "kind": "variant",
+    "note": "北信村上氏一门。简笔上字与丸轮上字属于文字纹形制差异。 图录另列的有轮、完整短横式。文字细部为独立重写。",
+    "evidence": "后世传承／通行图录",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://irohakamon.com/sengoku/#yasiromasakuni",
+      "https://irohakamon.com/kamon/ji/maruniuemoji.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#6c4540",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "maru-kami",
+    "sortOrder": 133,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://irohakamon.com/sengoku/#yasiromasakuni": "现代图录中的人物配纹，使用年代仍需核对",
+      "https://irohakamon.com/kamon/ji/maruniuemoji.html": "纹名与传统构图参考，未复制该站图档"
+    }
+  },
+  "muroga-kami": {
+    "clan": "室贺",
+    "clanJa": "室賀",
+    "region": "甲信",
+    "province": "信浓",
+    "base": "小县郡·室贺城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "村上",
+      "武田",
+      "真田"
+    ],
+    "people": [
+      "室贺正武"
+    ],
+    "zh": "圆轮上字",
+    "name": "丸に上文字",
+    "kind": "main",
+    "note": "室贺谷地方领主，村上氏分流。采用丸轮上字，不按影视道具的形状重绘。 上字置于圆轮内，与无轮式和点形短横式分别归档。",
+    "evidence": "后世传承／通行图录",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://irohakamon.com/sengoku/#murogamasatake",
+      "https://irohakamon.com/kamon/ji/maruniuemoji.html"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#3b594f",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "maru-kami",
+    "sortOrder": 134,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://irohakamon.com/sengoku/#murogamasatake": "现代图录中的人物配纹，使用年代仍需核对",
+      "https://irohakamon.com/kamon/ji/maruniuemoji.html": "纹名与传统构图参考，未复制该站图档"
+    }
+  },
+  "oi-shinano-matsukawa": {
+    "clan": "大井（信浓）",
+    "clanJa": "大井（信濃）",
+    "region": "甲信",
+    "province": "信浓",
+    "base": "佐久郡·岩村田、大井城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "独立",
+      "武田"
+    ],
+    "people": [
+      "大井贞隆",
+      "大井政成"
+    ],
+    "zh": "松皮菱",
+    "name": "松皮菱",
+    "kind": "main",
+    "note": "这里专指信浓佐久小笠原流大井氏。松皮菱见后世谱牒，与甲斐武田流大井氏区别归档。 佐久小笠原流大井氏的后世谱牒所记，不挪用甲斐同姓支系的配纹。",
+    "evidence": "后世家谱记载",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://irohakamon.com/kamon/hishi/matsukawabishi.html",
+      "https://www.myouji.org/MFDocuments2/ooi.htm"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#665349",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "matsukawabishi",
+    "sortOrder": 135,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://irohakamon.com/kamon/hishi/matsukawabishi.html": "纹名与传统构图参考，未复制该站图档",
+      "https://www.myouji.org/MFDocuments2/ooi.htm": "后世谱牒摘记，各支系须分别对照"
+    }
+  },
+  "tomono-sankaibishi": {
+    "clan": "伴野",
+    "clanJa": "伴野",
+    "region": "甲信",
+    "province": "信浓",
+    "base": "佐久郡·伴野、前山城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "独立",
+      "武田",
+      "德川"
+    ],
+    "people": [
+      "伴野信是",
+      "伴野信丰"
+    ],
+    "zh": "三阶菱",
+    "name": "三階菱",
+    "kind": "main",
+    "note": "信浓佐久小笠原流伴野氏。后世传承的松皮菱与多家共用，不据此虚构专用细节。 小笠原流伴野氏的通行家族形制。三阶菱从上至下渐宽，比例为重绘。",
+    "evidence": "后世家谱记载",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://irohakamon.com/kamon/hishi/sankaibishi.html",
+      "https://irohakamon.com/kamon/hishi/matsukawabishi.html",
+      "https://ja.wikipedia.org/wiki/伴野氏"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#774037",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "sankaibishi",
+    "sortOrder": 136,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://irohakamon.com/kamon/hishi/sankaibishi.html": "纹名与传统构图参考，未复制该站图档",
+      "https://irohakamon.com/kamon/hishi/matsukawabishi.html": "纹名与传统构图参考，未复制该站图档",
+      "https://ja.wikipedia.org/wiki/伴野氏": "家族与家纹传承参考"
+    }
+  },
+  "tomono-matsukawa": {
+    "clan": "伴野",
+    "clanJa": "伴野",
+    "region": "甲信",
+    "province": "信浓",
+    "base": "佐久郡·伴野、前山城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "独立",
+      "武田",
+      "德川"
+    ],
+    "people": [
+      "伴野贞守"
+    ],
+    "zh": "松皮菱·贞守系配纹",
+    "name": "松皮菱（伴野貞守の配紋）",
+    "kind": "variant",
+    "note": "信浓佐久小笠原流伴野氏。后世传承的松皮菱与多家共用，不据此虚构专用细节。 纹样图录在伴野贞守名下列松皮菱，本项与家族通行三阶菱分开，未扩大为所有伴野支系的共同定纹。",
+    "evidence": "后世家谱记载",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://irohakamon.com/kamon/hishi/matsukawabishi.html",
+      "https://ja.wikipedia.org/wiki/伴野氏"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#774037",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "matsukawabishi",
+    "sortOrder": 136,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://irohakamon.com/kamon/hishi/matsukawabishi.html": "纹名与传统构图参考，未复制该站图档",
+      "https://ja.wikipedia.org/wiki/伴野氏": "家族与家纹传承参考"
+    }
+  },
+  "inoue-shinano-karigane": {
+    "clan": "井上（信浓）",
+    "clanJa": "井上（信濃）",
+    "region": "甲信",
+    "province": "信浓",
+    "base": "高井郡·井上城、竹之城",
+    "roles": [
+      "国人",
+      "家臣"
+    ],
+    "affiliations": [
+      "村上",
+      "武田",
+      "上杉"
+    ],
+    "people": [
+      "井上广正（竹之城）"
+    ],
+    "zh": "两雁金",
+    "name": "二つ雁金",
+    "kind": "main",
+    "note": "只对应信浓源氏井上氏。采用家传两雁金形制。广正用于检索地方人物，本项尚未核到广正亲用实物。 两只展翅雁金上下相叠。轮廓按棋子显示简化，不对应德川家臣井上正就等异系。",
+    "evidence": "后世传承／通行图录",
+    "evidenceNote": "纹样、人物与时代的对应以本项说明为限。主纹用于图鉴的默认显示。战国定纹与具体使用年代以单项证据为准。",
+    "sources": [
+      "https://www.myouji.org/MFDocuments2/inoue.htm",
+      "https://ja.wikipedia.org/wiki/井上氏"
+    ],
+    "credit": "传统纹样独立 SVG 重绘。枝叶、鸟蝶及文字按棋子尺寸简化。",
+    "ink": "#f7f0dd",
+    "field": "#3b5565",
+    "colorBasis": "game",
+    "colorNote": "游戏配色。未找到这一家此纹的可靠战国带底配色依据，当前底色与纹色均可自定义。",
+    "motif": "two-geese",
+    "sortOrder": 137,
+    "reviewed": "2026-12-29",
+    "sourceNotes": {
+      "https://www.myouji.org/MFDocuments2/inoue.htm": "后世谱牒摘记，各支系须分别对照",
+      "https://ja.wikipedia.org/wiki/井上氏": "家族与家纹传承参考"
+    }
+  }
+}

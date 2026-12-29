@@ -1,0 +1,394 @@
+[
+  {
+    "url": "http://www2.harimaya.com/sengoku/html/motizuki.html",
+    "status": 200,
+    "title": "武家家伝＿望月氏",
+    "bytes": 25808,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "http://www2.harimaya.com/sengoku/html/tiku_k.html",
+    "status": 200,
+    "title": "武家家伝＿知久氏",
+    "bytes": 25108,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://irohakamon.com/kamon/chou/maruniagehachou.html",
+    "status": 200,
+    "title": "丸に揚羽蝶紋（まるにあげはちょう）：家紋のいろは",
+    "bytes": 78983,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://irohakamon.com/kamon/chou/mitsuchou.html",
+    "status": 200,
+    "title": "三つ蝶紋（みつちょう）：家紋のいろは",
+    "bytes": 77907,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://irohakamon.com/kamon/hanabishi/hanabishi.html",
+    "status": 200,
+    "title": "花菱紋（はなびし）：家紋のいろは",
+    "bytes": 96596,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://irohakamon.com/kamon/hanabishi/marunihanabishi.html",
+    "status": 200,
+    "title": "丸に花菱紋（まるにはなびし）：家紋のいろは",
+    "bytes": 94404,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://irohakamon.com/kamon/hanabishi/mitsumorihanabishi.html",
+    "status": 200,
+    "title": "三つ盛り花菱紋（みつもりはなびし）：家紋のいろは",
+    "bytes": 93187,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://irohakamon.com/kamon/hikiryou/marunifutatsuhiki.html",
+    "status": 200,
+    "title": "丸に二つ引き紋（まるにふたつひき）：家紋のいろは",
+    "bytes": 92590,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://irohakamon.com/kamon/hishi/marunisankaibishi.html",
+    "status": 200,
+    "title": "丸に三階菱紋（まるにさんかいびし）：家紋のいろは",
+    "bytes": 79499,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://irohakamon.com/kamon/hishi/matsukawabishi.html",
+    "status": 200,
+    "title": "松皮菱紋（まつかわびし）：家紋のいろは",
+    "bytes": 79608,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://irohakamon.com/kamon/hishi/sankaibishi.html",
+    "status": 200,
+    "title": "三階菱紋（さんがいびし）：家紋のいろは",
+    "bytes": 81919,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://irohakamon.com/kamon/hishi/takedahishi.html",
+    "status": 200,
+    "title": "武田菱紋（たけだびし）：家紋のいろは",
+    "bytes": 81349,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://irohakamon.com/kamon/hoshi/hachiyounitsuki.html",
+    "status": 200,
+    "title": "八曜に月紋（はちようにつき）：家紋のいろは",
+    "bytes": 93523,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://irohakamon.com/kamon/hoshi/juuboshi.html",
+    "status": 200,
+    "title": "十曜紋（じゅうよう）：家紋のいろは",
+    "bytes": 94356,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://irohakamon.com/kamon/hoshi/kakukuyou.html",
+    "status": 200,
+    "title": "角九曜紋（かくくよう）：家紋のいろは",
+    "bytes": 93349,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://irohakamon.com/kamon/hoshi/kuyou.html",
+    "status": 200,
+    "title": "九曜紋（くよう）：家紋のいろは",
+    "bytes": 99978,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://irohakamon.com/kamon/hoshi/marunishichiyou.html",
+    "status": 200,
+    "title": "丸に七曜紋（まるにしちよう）：家紋のいろは",
+    "bytes": 92966,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://irohakamon.com/kamon/ishidatami/mitsuishi.html",
+    "status": 200,
+    "title": "三つ石紋（みついし）：家紋のいろは",
+    "bytes": 65765,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://irohakamon.com/kamon/ji/maruniuemoji.html",
+    "status": 200,
+    "title": "丸に上文字紋（まるにうえもじ）：家紋のいろは",
+    "bytes": 103044,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://irohakamon.com/kamon/ji/maruniuemoji2.html",
+    "status": 200,
+    "title": "丸に上文字（２）紋（まるにうえもじ）：家紋のいろは",
+    "bytes": 103120,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://irohakamon.com/kamon/ji/uemoji2.html",
+    "status": 200,
+    "title": "上文字（２）紋（うえもじ）：家紋のいろは",
+    "bytes": 102808,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://irohakamon.com/kamon/kaji/suwakajinoha.html",
+    "status": 200,
+    "title": "諏訪梶の葉紋（すわかじのは）：家紋のいろは",
+    "bytes": 62605,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://irohakamon.com/kamon/kaji/tachikajinoha.html",
+    "status": 200,
+    "title": "立ち梶の葉紋（たちかじのは）：家紋のいろは",
+    "bytes": 62089,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://irohakamon.com/kamon/kari/karigane.html",
+    "status": 200,
+    "title": "雁金紋（かりがね）：家紋のいろは",
+    "bytes": 64779,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://irohakamon.com/kamon/kikyou/kikyou.html",
+    "status": 200,
+    "title": "桔梗紋（ききょう）：家紋のいろは",
+    "bytes": 88771,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://irohakamon.com/kamon/kuginuki/kuginuki.html",
+    "status": 200,
+    "title": "釘抜紋（くぎぬき）：家紋のいろは",
+    "bytes": 74065,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://irohakamon.com/kamon/manji/marunimigimanji.html",
+    "status": 200,
+    "title": "丸に右万字紋（まるにみぎまんじ）：家紋のいろは",
+    "bytes": 55271,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://irohakamon.com/kamon/matsu/marunimitsuedamatsu.html",
+    "status": 200,
+    "title": "丸に三つ枝松紋（まるにみつえだまつ）：家紋のいろは",
+    "bytes": 88962,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://irohakamon.com/kamon/meyui/sumitateyotsume.html",
+    "status": 200,
+    "title": "隅立て四つ目紋（すみたてよつめ）：家紋のいろは",
+    "bytes": 79842,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://irohakamon.com/kamon/omodaka/marunidakiomodaka.html",
+    "status": 200,
+    "title": "丸に抱き沢瀉紋（まるにだきおもだか）：家紋のいろは",
+    "bytes": 75762,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://irohakamon.com/kamon/rindou/sasarindou.html",
+    "status": 200,
+    "title": "笹竜胆紋（ささりんどう）：家紋のいろは",
+    "bytes": 62206,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://irohakamon.com/kamon/sasa/shichigosanhatsukikiritake.html",
+    "status": 200,
+    "title": "七五三葉付き切り竹紋（しちごさんはつききりたけ）：家紋のいろは",
+    "bytes": 91335,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://irohakamon.com/kamon/suhama/suhama.html",
+    "status": 200,
+    "title": "洲浜紋（すはま）：家紋のいろは",
+    "bytes": 63338,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://irohakamon.com/kamon/tomoe/santoumigidomoe.html",
+    "status": 200,
+    "title": "三頭右巴紋（さんとうみぎどもえ）：家紋のいろは",
+    "bytes": 87106,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://irohakamon.com/kamon/tusuki/tsukinihoshi.html",
+    "status": 200,
+    "title": "月に星紋（つきにほし）：家紋のいろは",
+    "bytes": 70215,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://irohakamon.com/kamon/zeni/sanadarokumonsen.html",
+    "status": 200,
+    "title": "真田六文銭紋（さなだろくもんせん）：家紋のいろは",
+    "bytes": 59787,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://irohakamon.com/sengoku/",
+    "status": 200,
+    "title": "戦国武将家紋一覧（807名の戦国武将）：家紋いろは",
+    "bytes": 415165,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://ja.wikipedia.org/wiki/井上氏",
+    "status": 200,
+    "title": "井上氏 - Wikipedia",
+    "bytes": 538554,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://ja.wikipedia.org/wiki/仁科氏",
+    "status": 200,
+    "title": "仁科氏 - Wikipedia",
+    "bytes": 225041,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://ja.wikipedia.org/wiki/伴野氏",
+    "status": 200,
+    "title": "伴野氏 - Wikipedia",
+    "bytes": 100096,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://ja.wikipedia.org/wiki/依田氏",
+    "status": 200,
+    "title": "依田氏 - Wikipedia",
+    "bytes": 327598,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://ja.wikipedia.org/wiki/小山田氏",
+    "status": 200,
+    "title": "小山田氏 - Wikipedia",
+    "bytes": 267332,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://ja.wikipedia.org/wiki/望月氏",
+    "status": 200,
+    "title": "望月氏 - Wikipedia",
+    "bytes": 197018,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://ja.wikipedia.org/wiki/板垣氏",
+    "status": 200,
+    "title": "板垣氏 - Wikipedia",
+    "bytes": 314246,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://ja.wikipedia.org/wiki/甘利氏",
+    "status": 200,
+    "title": "甘利氏 - Wikipedia",
+    "bytes": 86321,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://ja.wikipedia.org/wiki/知久氏",
+    "status": 200,
+    "title": "知久氏 - Wikipedia",
+    "bytes": 219903,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://ja.wikipedia.org/wiki/禰津氏",
+    "status": 200,
+    "title": "禰津氏 - Wikipedia",
+    "bytes": 209579,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://ja.wikipedia.org/wiki/高梨氏",
+    "status": 200,
+    "title": "高梨氏 - Wikipedia",
+    "bytes": 141026,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://sengokuroku.com/kamon/kamon-koushinetu.html",
+    "status": 200,
+    "title": "甲信越地方の家紋一覧｜戦国録",
+    "bytes": 11413,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://www.city.kofu.lg.jp/welcome/saijiki/24generals/index.html",
+    "status": 200,
+    "title": "武田二十四将／甲府市",
+    "bytes": 22554,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://www.city.tomi.nagano.jp/file/17408.pdf",
+    "status": 200,
+    "title": "",
+    "bytes": 2291499,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://www.myouji.org/MFDocuments2/inoue.htm",
+    "status": 200,
+    "title": "inoue",
+    "bytes": 33986,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://www.myouji.org/MFDocuments2/kiyono.htm",
+    "status": 200,
+    "title": "清　　　野(キヨノ・セイノ)",
+    "bytes": 14162,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://www.myouji.org/MFDocuments2/ooi.htm",
+    "status": 200,
+    "title": "ooi",
+    "bytes": 20092,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://www.myouji.org/MFDocuments2/yoda.htm",
+    "status": 200,
+    "title": "yoda",
+    "bytes": 17299,
+    "checked": "2026-12-29"
+  },
+  {
+    "url": "https://www.vill-shimojo.jp/gyousei/shisetu/ashitamu/toshokan/files/2023-0531-1545.pdf",
+    "status": 200,
+    "title": "",
+    "bytes": 1561707,
+    "checked": "2026-12-29"
+  }
+]

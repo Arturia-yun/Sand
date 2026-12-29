@@ -143,19 +143,21 @@ def validate(item):
 
 def main():
     items = sorted(records(), key=lambda a: (
-        REGIONS.index(a['region']), list(FIELDS).index(a['clan']), KINDS.index(a['kind']),
+        REGIONS.index(a['region']), a.get('sortOrder', list(FIELDS).index(a['clan']) if a['clan'] in FIELDS else 999), KINDS.index(a['kind']),
         0 if a['id'] in ('takeda-mukade', 'uesugi-bi') else 1))
     with ThreadPoolExecutor(max_workers=4) as pool:
         items = list(pool.map(export, items))
         list(pool.map(validate, items))
     # Give each sprite its own gutter, including fully transparent white pixels.
     rows = (len(items)+7)//8
-    atlas = Image.new('L', (2048, rows*256))
+    atlas_height = 1 << (max(2048, rows*256)-1).bit_length()
+    atlas = Image.new('L', (2048, atlas_height))
     for index, item in enumerate(items):
         xy = (index%8 * 256, index//8 * 256)
         alpha = Image.open(ROOT/item['white']).getchannel('A')
         atlas.paste(alpha.resize((256,256), Image.Resampling.LANCZOS), xy)
         item['atlasRect'] = [*xy, 256, 256]
+        item['atlasSize'] = list(atlas.size)
     tinted(atlas, '#ffffff').save(ROOT/'atlas-white.png', compress_level=7)
     (ROOT/'manifest.json').write_text(json.dumps(items, ensure_ascii=False, indent=2)+'\n', encoding='utf8')
     # Embed square masks for local file:// canvas export without network calls.
@@ -167,6 +169,11 @@ def main():
             item['flagData'] = 'data:image/png;base64,' + b64encode(png).decode('ascii')
     data = json.dumps(items, ensure_ascii=False, separators=(',', ':'))
     (ROOT/'catalog.js').write_text('window.KAMON='+data+';\n', encoding='utf8')
+    koshin = [a for a in items if a['region'] == '甲信']
+    for item in koshin:
+        item.pop('maskData', None)
+        item.pop('flagData', None)
+    (ROOT/'koshin.json').write_text(json.dumps(koshin, ensure_ascii=False, indent=2)+'\n', encoding='utf8')
     print(len(items), 'designs,', len({a['clan'] for a in items}), 'families,', Counter(a['kind'] for a in items))
 
 
