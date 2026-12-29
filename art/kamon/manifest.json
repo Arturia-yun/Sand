@@ -1,0 +1,2044 @@
+[
+  {
+    "id": "date-tatemitsubiki",
+    "clan": "伊达",
+    "region": "东北",
+    "province": "陆奥",
+    "name": "丸に竪三引両",
+    "zh": "圆轮竖三引两",
+    "kind": "main",
+    "note": "伊达家早期定纹，家传称由二引两幕纹演变而来。此版的三道竖引与圆轮相接。",
+    "sources": [
+      "https://www.datemasamune.com/history/family_crest.htm",
+      "https://lib-www.smt.city.sendai.jp/wysiwyg/file/download/1/556#page=3"
+    ],
+    "credit": "原创几何重绘",
+    "ink": "#ebc983",
+    "field": "#233a47",
+    "colorNote": "游戏配色。未指定固定旗色，底色与纹色均可替换。",
+    "source": "src/east/date-tatemitsubiki.svg",
+    "black": "01-东北/伊达家/date-tatemitsubiki.black.png",
+    "white": "01-东北/伊达家/date-tatemitsubiki.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "01-东北/伊达家/date-tatemitsubiki.color.png",
+    "atlasRect": [
+      0,
+      0,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "date-kuyo",
+    "clan": "伊达",
+    "region": "东北",
+    "province": "陆奥",
+    "name": "九曜",
+    "zh": "九曜",
+    "kind": "variant",
+    "note": "中央一星，周围八星。伊达家传称政宗向细川家求得此纹。",
+    "sources": [
+      "https://www.datemasamune.com/history/family_crest.htm"
+    ],
+    "credit": "原创几何重绘",
+    "ink": "#ebc983",
+    "field": "#233a47",
+    "colorNote": "游戏配色。未指定固定旗色，底色与纹色均可替换。",
+    "source": "src/east/date-kuyo.svg",
+    "black": "01-东北/伊达家/date-kuyo.black.png",
+    "white": "01-东北/伊达家/date-kuyo.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "01-东北/伊达家/date-kuyo.color.png",
+    "atlasRect": [
+      256,
+      0,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "date-tatemitsubiki-toshu",
+    "clan": "伊达",
+    "region": "东北",
+    "province": "陆奥",
+    "name": "竪三引両（当主用）",
+    "zh": "竖三引两·家主用",
+    "kind": "variant",
+    "note": "据仙台市图书馆所载的家纹规制，家主所用的三道竖引与圆轮之间留有空隙。此记述未注明规制定于何时。",
+    "sources": [
+      "https://lib-www.smt.city.sendai.jp/wysiwyg/file/download/1/556#page=3"
+    ],
+    "credit": "原创几何重绘",
+    "ink": "#ebc983",
+    "field": "#233a47",
+    "colorNote": "游戏配色。未指定固定旗色，底色与纹色均可替换。",
+    "source": "src/east/date-tatemitsubiki-toshu.svg",
+    "black": "01-东北/伊达家/date-tatemitsubiki-toshu.black.png",
+    "white": "01-东北/伊达家/date-tatemitsubiki-toshu.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "01-东北/伊达家/date-tatemitsubiki-toshu.color.png",
+    "atlasRect": [
+      512,
+      0,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "mogami-futatsubiki",
+    "clan": "最上",
+    "region": "东北",
+    "province": "出羽",
+    "name": "丸に二つ引両",
+    "zh": "圆轮二引两",
+    "kind": "main",
+    "note": "最上氏出自足利一族。最上义光历史馆将圆内两道横引列作最上家的代表纹。",
+    "sources": [
+      "https://samidare.jp/~lavo/yoshiaki/note.php?lid=527604&p=log"
+    ],
+    "credit": "原创几何重绘",
+    "ink": "#faf3df",
+    "field": "#534262",
+    "colorNote": "游戏配色。未指定固定旗色，底色与纹色均可替换。",
+    "source": "src/east/mogami-futatsubiki.svg",
+    "black": "01-东北/最上家/mogami-futatsubiki.black.png",
+    "white": "01-东北/最上家/mogami-futatsubiki.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "01-东北/最上家/mogami-futatsubiki.color.png",
+    "atlasRect": [
+      768,
+      0,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "mogami-sasa",
+    "clan": "最上",
+    "region": "东北",
+    "province": "出羽",
+    "name": "丸竹に雀（最上笹）",
+    "zh": "最上竹雀",
+    "kind": "variant",
+    "note": "最上义光历史馆记载，最上笹从竹环内侧三处各生三叶，双雀一张喙、一闭喙。此处专按最上家的结构绘制。",
+    "sources": [
+      "https://samidare.jp/~lavo/yoshiaki/note.php?lid=527604&p=log"
+    ],
+    "credit": "原创几何重绘",
+    "ink": "#faf3df",
+    "field": "#534262",
+    "colorNote": "游戏配色。未指定固定旗色，底色与纹色均可替换。",
+    "source": "src/east/mogami-sasa.svg",
+    "black": "01-东北/最上家/mogami-sasa.black.png",
+    "white": "01-东北/最上家/mogami-sasa.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "01-东北/最上家/mogami-sasa.color.png",
+    "atlasRect": [
+      1024,
+      0,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "nanbu-mukaizuru",
+    "clan": "南部",
+    "region": "东北",
+    "province": "陆奥",
+    "name": "向鶴（南部鶴）",
+    "zh": "南部对鹤",
+    "kind": "main",
+    "note": "胸配九曜的双鹤。采用南部町所述早期外七、中五、内三枚羽的排列，江户后期羽数另有增加。",
+    "sources": [
+      "https://www.town.aomori-nanbu.lg.jp/page/1709.html"
+    ],
+    "credit": "原创几何重绘",
+    "ink": "#faf3df",
+    "field": "#284b55",
+    "colorNote": "游戏配色。未指定固定旗色，底色与纹色均可替换。",
+    "source": "src/east/nanbu-mukaizuru.svg",
+    "black": "01-东北/南部家/nanbu-mukaizuru.black.png",
+    "white": "01-东北/南部家/nanbu-mukaizuru.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "01-东北/南部家/nanbu-mukaizuru.color.png",
+    "atlasRect": [
+      1280,
+      0,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "nanbu-hanabishi",
+    "clan": "南部",
+    "region": "东北",
+    "province": "陆奥",
+    "name": "花菱",
+    "zh": "花菱",
+    "kind": "variant",
+    "note": "南部町将花菱与割菱、九曜等列为南部氏的其他定纹。此版按花菱通式绘制，具体使用年代待考。",
+    "sources": [
+      "https://www.town.aomori-nanbu.lg.jp/page/1709.html"
+    ],
+    "credit": "原创几何重绘",
+    "ink": "#faf3df",
+    "field": "#284b55",
+    "colorNote": "游戏配色。未指定固定旗色，底色与纹色均可替换。",
+    "source": "src/east/nanbu-hanabishi.svg",
+    "black": "01-东北/南部家/nanbu-hanabishi.black.png",
+    "white": "01-东北/南部家/nanbu-hanabishi.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "01-东北/南部家/nanbu-hanabishi.color.png",
+    "atlasRect": [
+      1536,
+      0,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "hojo-mitsuuroko",
+    "clan": "后北条",
+    "region": "关东",
+    "province": "相模",
+    "name": "三つ鱗（北条鱗）",
+    "zh": "三鳞",
+    "kind": "main",
+    "note": "小田原后北条氏的三鳞纹，采用略扁的等腰三角。小田原市所引《北条五代记》记载氏康曾用三鳞大方旗。",
+    "sources": [
+      "https://www.city.odawara.kanagawa.jp/kanko/hojo/p17445.html"
+    ],
+    "credit": "原创几何重绘",
+    "ink": "#ebc983",
+    "field": "#213958",
+    "colorNote": "游戏配色。未指定固定旗色，底色与纹色均可替换。",
+    "source": "src/east/hojo-mitsuuroko.svg",
+    "black": "02-关东/后北条家/hojo-mitsuuroko.black.png",
+    "white": "02-关东/后北条家/hojo-mitsuuroko.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/后北条家/hojo-mitsuuroko.color.png",
+    "atlasRect": [
+      1792,
+      0,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "hojo-mu",
+    "clan": "后北条",
+    "region": "关东",
+    "province": "相模",
+    "zh": "氏直「无」字旗",
+    "name": "北条氏直「無」字旗",
+    "kind": "banner",
+    "note": "小田原市收录的《北条五代记》逸闻记载氏直以「無」字为标志。字形为重新书写。",
+    "sources": [
+      "https://www.city.odawara.kanagawa.jp/kanko/hojo/p17445.html"
+    ],
+    "credit": "传统纹样独立重绘",
+    "ratio": 2.6,
+    "placement": [
+      0.5,
+      0.245,
+      0.84,
+      0.42
+    ],
+    "field": "#e2b55c",
+    "ink": "#1d1814",
+    "colorNote": "金地据《北条五代记》，墨色与旗幅为示意。",
+    "source": "src/chubu/hojo-mu.svg",
+    "black": "02-关东/后北条家/hojo-mu.black.png",
+    "white": "02-关东/后北条家/hojo-mu.white.png",
+    "flagBlack": "02-关东/后北条家/hojo-mu.flag-black.png",
+    "flagWhite": "02-关东/后北条家/hojo-mu.flag-white.png",
+    "colorSize": [
+      768,
+      1997
+    ],
+    "color": "02-关东/后北条家/hojo-mu.color.png",
+    "atlasRect": [
+      0,
+      256,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "satake-ogitsukimaru",
+    "clan": "佐竹",
+    "region": "关东",
+    "province": "常陆",
+    "name": "五本骨扇に月丸",
+    "zh": "五骨扇月丸",
+    "kind": "main",
+    "note": "佐竹氏在战国时期据有常陆。日立市记载佐竹扇为黑扇上饰圆日，此处采用秋田市介绍的本阵旗配色。",
+    "sources": [
+      "https://www.city.hitachi.lg.jp/_res/projects/default_project/_page_/001/005/239/00bunkazaihozonkatsuyo.pdf#page=70",
+      "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/047/746/20251003spread.new.pdf#page=3"
+    ],
+    "credit": "原创几何重绘",
+    "ink": "#DBB564",
+    "field": "#1D2C49",
+    "colorNote": "秋田市所载佐竹本阵大旗为绀地金箔纹，色值为近似值。",
+    "source": "src/east/satake-ogitsukimaru.svg",
+    "black": "02-关东/佐竹家/satake-ogitsukimaru.black.png",
+    "white": "02-关东/佐竹家/satake-ogitsukimaru.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/佐竹家/satake-ogitsukimaru.color.png",
+    "atlasRect": [
+      256,
+      256,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "satake-seiki",
+    "clan": "佐竹",
+    "region": "关东",
+    "province": "常陆",
+    "name": "旌旗（五本骨扇に月丸）",
+    "zh": "佐竹本阵九扇旗",
+    "kind": "banner",
+    "note": "参照秋田市佐竹史料馆介绍的本阵大旗，每组三扇，上一下二，纵列三组。旗幅比例按图估算，所据介绍未标这面传世旗的制成年代。",
+    "sources": [
+      "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/047/746/20251003spread.new.pdf#page=3"
+    ],
+    "credit": "原创几何重绘",
+    "ink": "#DBB564",
+    "field": "#1D2C49",
+    "colorNote": "秋田市所载佐竹本阵大旗为绀地金箔纹，色值为近似值。",
+    "ratio": 4.1,
+    "placement": [
+      0.5,
+      0.441,
+      0.947,
+      0.714
+    ],
+    "source": "src/east/satake-seiki.svg",
+    "black": "02-关东/佐竹家/satake-seiki.black.png",
+    "white": "02-关东/佐竹家/satake-seiki.white.png",
+    "flagBlack": "02-关东/佐竹家/satake-seiki.flag-black.png",
+    "flagWhite": "02-关东/佐竹家/satake-seiki.flag-white.png",
+    "colorSize": [
+      768,
+      3149
+    ],
+    "color": "02-关东/佐竹家/satake-seiki.color.png",
+    "atlasRect": [
+      512,
+      256,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "utsunomiya-hidari-mitsudomoe",
+    "clan": "宇都宫",
+    "region": "关东",
+    "province": "下野",
+    "name": "左三つ巴",
+    "zh": "左三巴",
+    "kind": "main",
+    "note": "栃木县立博物馆藏宇都宫氏军旗带有左三巴纹，曾用于天文十八年（1549）早乙女坂之战。此处按传统三巴结构重绘。",
+    "sources": [
+      "https://www.digitalmuseum.pref.tochigi.lg.jp/museweb/detail?cls=collect3b&pkey=%E6%96%87%E8%B3%87-000105"
+    ],
+    "credit": "原创几何重绘",
+    "ink": "#faf3df",
+    "field": "#963e2d",
+    "colorNote": "游戏配色。未指定固定旗色，底色与纹色均可替换。",
+    "source": "src/east/utsunomiya-hidari-mitsudomoe.svg",
+    "black": "02-关东/宇都宫家/utsunomiya-hidari-mitsudomoe.black.png",
+    "white": "02-关东/宇都宫家/utsunomiya-hidari-mitsudomoe.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/宇都宫家/utsunomiya-hidari-mitsudomoe.color.png",
+    "atlasRect": [
+      768,
+      256,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "chiba-tsukiboshi",
+    "clan": "千叶",
+    "region": "关东",
+    "province": "下总",
+    "name": "月星",
+    "zh": "月星",
+    "kind": "main",
+    "note": "新月中置一星。千叶一族信奉将北极星与北斗七星神格化的妙见菩萨，家纹由此取象。",
+    "sources": [
+      "https://www.city.chiba.jp/chiba-shi/about/qa.html"
+    ],
+    "credit": "原创几何重绘",
+    "ink": "#ebc983",
+    "field": "#2b4365",
+    "colorNote": "游戏配色。未指定固定旗色，底色与纹色均可替换。",
+    "source": "src/east/chiba-tsukiboshi.svg",
+    "black": "02-关东/千叶家/chiba-tsukiboshi.black.png",
+    "white": "02-关东/千叶家/chiba-tsukiboshi.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/千叶家/chiba-tsukiboshi.color.png",
+    "atlasRect": [
+      1024,
+      256,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "chiba-tsuki-kuyo",
+    "clan": "千叶",
+    "region": "关东",
+    "province": "下总",
+    "name": "九曜（中央に三日月）",
+    "zh": "月心九曜",
+    "kind": "variant",
+    "note": "千叶市列举的九曜变体，以一弯新月代替中心星，周围仍有八星。",
+    "sources": [
+      "https://www.city.chiba.jp/chiba-shi/about/qa.html"
+    ],
+    "credit": "原创几何重绘",
+    "ink": "#ebc983",
+    "field": "#2b4365",
+    "colorNote": "游戏配色。未指定固定旗色，底色与纹色均可替换。",
+    "source": "src/east/chiba-tsuki-kuyo.svg",
+    "black": "02-关东/千叶家/chiba-tsuki-kuyo.black.png",
+    "white": "02-关东/千叶家/chiba-tsuki-kuyo.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "02-关东/千叶家/chiba-tsuki-kuyo.color.png",
+    "atlasRect": [
+      1280,
+      256,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "takeda-hishi",
+    "clan": "武田",
+    "region": "甲信",
+    "province": "甲斐",
+    "zh": "武田菱",
+    "name": "武田菱（割り菱）",
+    "kind": "main",
+    "note": "甲斐武田氏代表纹。四枚菱形之间留细隙，便于在小旗上读出分割。",
+    "sources": [
+      "https://irohakamon.com/sengoku/kamon_takedashingen.html",
+      "https://ja.wikipedia.org/wiki/武田氏#家紋"
+    ],
+    "credit": "传统纹样独立重绘",
+    "ink": "#faf3df",
+    "field": "#992d29",
+    "colorNote": "游戏配色。未指定固定旗色，底色与纹色均可替换。",
+    "source": "src/chubu/takeda-hishi.svg",
+    "black": "03-甲信/武田家/takeda-hishi.black.png",
+    "white": "03-甲信/武田家/takeda-hishi.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "03-甲信/武田家/takeda-hishi.color.png",
+    "atlasRect": [
+      1536,
+      256,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "takeda-hana",
+    "clan": "武田",
+    "region": "甲信",
+    "province": "甲斐",
+    "zh": "花菱",
+    "name": "花菱",
+    "kind": "variant",
+    "note": "四瓣作菱形排列。与直边的割菱可分作不同部队标志。",
+    "sources": [
+      "https://www.city.numazu.shizuoka.jp/kurashi/shisetsu/rekishiminzoku/dayori/pdf/248.pdf#page=1",
+      "https://ja.wikipedia.org/wiki/武田氏#家紋"
+    ],
+    "credit": "传统纹样独立重绘",
+    "ink": "#221e1c",
+    "field": "#f7f3e7",
+    "colorNote": "据《武田家旗指物图》中白地黑花菱的记录配色。",
+    "source": "src/chubu/takeda-hana.svg",
+    "black": "03-甲信/武田家/takeda-hana.black.png",
+    "white": "03-甲信/武田家/takeda-hana.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "03-甲信/武田家/takeda-hana.color.png",
+    "atlasRect": [
+      1792,
+      256,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "takeda-matsukawa",
+    "clan": "武田",
+    "region": "甲信",
+    "province": "甲斐",
+    "zh": "松皮菱",
+    "name": "松皮菱",
+    "kind": "variant",
+    "note": "与武田氏有关的菱纹变体，上下各加一层较小的菱角。",
+    "sources": [
+      "https://irohakamon.com/sengoku/kamon_takedashingen.html",
+      "https://ja.wikipedia.org/wiki/武田氏#家紋"
+    ],
+    "credit": "传统纹样独立重绘",
+    "ink": "#faf3df",
+    "field": "#992d29",
+    "colorNote": "游戏配色。未指定固定旗色，底色与纹色均可替换。",
+    "source": "src/chubu/takeda-matsukawa.svg",
+    "black": "03-甲信/武田家/takeda-matsukawa.black.png",
+    "white": "03-甲信/武田家/takeda-matsukawa.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "03-甲信/武田家/takeda-matsukawa.color.png",
+    "atlasRect": [
+      0,
+      512,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "takeda-mukade",
+    "name": "百足の旗（使番）",
+    "note": "武田家使番传令时背负的旗指物。百足纹有多种画法。《历史群像》据《甲阳军鉴》复原了金、银两种纹色和无横杆的旗式。这里参照复原例选用朱地，蜈蚣轮廓与旗幅比例为游戏重绘。",
+    "sources": [
+      "https://rekigun.net/original/photo/art/index.html",
+      "https://rekigun.net/original/photo/art/img/s-0501_0489.jpg"
+    ],
+    "ink": "#f4d17b",
+    "field": "#ae2825",
+    "ratio": 3.8,
+    "placement": [
+      0.5,
+      0.428,
+      0.9,
+      0.8
+    ],
+    "clan": "武田",
+    "province": "甲斐",
+    "region": "甲信",
+    "zh": "百足旗",
+    "kind": "banner",
+    "credit": "参照旗印资料独立重绘",
+    "colorNote": "按复原例取朱地金纹，另附银纹。",
+    "silverInk": "#e6e2d6",
+    "source": "src/banners/takeda-mukade.svg",
+    "black": "03-甲信/武田家/takeda-mukade.black.png",
+    "white": "03-甲信/武田家/takeda-mukade.white.png",
+    "flagBlack": "03-甲信/武田家/takeda-mukade.flag-black.png",
+    "flagWhite": "03-甲信/武田家/takeda-mukade.flag-white.png",
+    "silver": "03-甲信/武田家/takeda-mukade.silver.png",
+    "colorSize": [
+      768,
+      2918
+    ],
+    "color": "03-甲信/武田家/takeda-mukade.color.png",
+    "atlasRect": [
+      256,
+      512,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "takeda-furinkazan",
+    "zh": "风林火山旗",
+    "name": "孫子の旗（風林火山）",
+    "region": "甲信",
+    "clan": "武田",
+    "province": "甲斐",
+    "kind": "banner",
+    "ink": "#d9ae60",
+    "field": "#182231",
+    "note": "原有行军棋子的孙子旗。两列各七字，先右后左读作「疾如風徐如林侵」「掠如火不動如山」。保留布纹和原位置，透明版只取笔画。",
+    "colorNote": "沿用项目现有的绀绢金泥配色及完整旗面。",
+    "sources": [
+      "https://www.pref.yamanashi.jp/bunka/bunkazaihogo/bunkazai_data/yamanashinobunkazai_rc0003.html",
+      "https://www.npmh.net/exhibition/2022/11/09/b3c5aacea6fb80515d42499111d3ca8c.pdf#page=1"
+    ],
+    "credit": "沿用项目 art/models/markers/takeda-furinkazan 的旗面和字模。",
+    "ratio": 3.828125,
+    "source": "src/banners/takeda-furinkazan.png",
+    "black": "03-甲信/武田家/takeda-furinkazan.black.png",
+    "white": "03-甲信/武田家/takeda-furinkazan.white.png",
+    "flagBlack": "03-甲信/武田家/takeda-furinkazan.flag-black.png",
+    "flagWhite": "03-甲信/武田家/takeda-furinkazan.flag-white.png",
+    "colorSize": [
+      768,
+      2940
+    ],
+    "color": "03-甲信/武田家/takeda-furinkazan.color.png",
+    "atlasRect": [
+      512,
+      512,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "takeda-uma",
+    "clan": "武田",
+    "region": "甲信",
+    "province": "甲斐",
+    "zh": "三段花菱大马印",
+    "name": "赤地金三段花菱大馬印",
+    "kind": "banner",
+    "note": "《武田家旗指物图》中的总大将标志。三枚花菱纵向排列，旗宽二尺、高九尺。",
+    "sources": [
+      "https://www.city.numazu.shizuoka.jp/kurashi/shisetsu/rekishiminzoku/dayori/pdf/248.pdf#page=1"
+    ],
+    "credit": "传统纹样独立重绘",
+    "ratio": 4.5,
+    "placement": [
+      0.5,
+      0.43,
+      0.83,
+      0.79
+    ],
+    "field": "#a32121",
+    "ink": "#ecc269",
+    "colorNote": "据沼津市历史民俗资料馆记载用赤地金花菱，间距与色值为复原。",
+    "source": "src/chubu/takeda-uma.svg",
+    "black": "03-甲信/武田家/takeda-uma.black.png",
+    "white": "03-甲信/武田家/takeda-uma.white.png",
+    "flagBlack": "03-甲信/武田家/takeda-uma.flag-black.png",
+    "flagWhite": "03-甲信/武田家/takeda-uma.flag-white.png",
+    "colorSize": [
+      768,
+      3456
+    ],
+    "color": "03-甲信/武田家/takeda-uma.color.png",
+    "atlasRect": [
+      768,
+      512,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "sanada-rokumonsen",
+    "clan": "真田",
+    "region": "甲信",
+    "province": "信浓",
+    "zh": "六连钱",
+    "name": "六連銭（六文銭）",
+    "kind": "main",
+    "note": "六枚方孔钱排成两行，俗称六文钱。真田家曾以此作战场旗印。",
+    "sources": [
+      "https://www.sanadahoumotsukan.com/en/event-info.php?n=173",
+      "https://www.city.ueda.nagano.jp/uploaded/attachment/12750.pdf",
+      "https://rekigun.net/original/photo/art/index.html"
+    ],
+    "credit": "传统纹样独立重绘",
+    "field": "#191b1d",
+    "ink": "#f6f1e5",
+    "colorNote": "采用《历史群像》复原的黑地白六连钱配色。",
+    "source": "src/chubu/sanada-rokumonsen.svg",
+    "black": "03-甲信/真田家/sanada-rokumonsen.black.png",
+    "white": "03-甲信/真田家/sanada-rokumonsen.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "03-甲信/真田家/sanada-rokumonsen.color.png",
+    "atlasRect": [
+      1024,
+      512,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "sanada-suhama",
+    "clan": "真田",
+    "region": "甲信",
+    "province": "信浓",
+    "zh": "洲滨",
+    "name": "洲浜",
+    "kind": "variant",
+    "note": "又写作州浜。三段圆弧连成洲渚，真田家的替纹之一。",
+    "sources": [
+      "https://www.sanadahoumotsukan.com/en/event-info.php?n=173",
+      "https://www.city.ueda.nagano.jp/uploaded/attachment/12750.pdf"
+    ],
+    "credit": "传统纹样独立重绘",
+    "ink": "#faf3df",
+    "field": "#862719",
+    "colorNote": "游戏配色。未指定固定旗色，底色与纹色均可替换。",
+    "source": "src/chubu/sanada-suhama.svg",
+    "black": "03-甲信/真田家/sanada-suhama.black.png",
+    "white": "03-甲信/真田家/sanada-suhama.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "03-甲信/真田家/sanada-suhama.color.png",
+    "atlasRect": [
+      1280,
+      512,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "sanada-karigane",
+    "clan": "真田",
+    "region": "甲信",
+    "province": "信浓",
+    "zh": "结雁金",
+    "name": "結び雁金",
+    "kind": "variant",
+    "note": "鸟身回绕成结，真田家曾在日常器物上使用。",
+    "sources": [
+      "https://www.sanadahoumotsukan.com/en/event-info.php?n=173",
+      "https://www.city.ueda.nagano.jp/uploaded/attachment/12750.pdf"
+    ],
+    "credit": "传统纹样独立重绘",
+    "ink": "#faf3df",
+    "field": "#862719",
+    "colorNote": "游戏配色。未指定固定旗色，底色与纹色均可替换。",
+    "source": "src/chubu/sanada-karigane.svg",
+    "black": "03-甲信/真田家/sanada-karigane.black.png",
+    "white": "03-甲信/真田家/sanada-karigane.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "03-甲信/真田家/sanada-karigane.color.png",
+    "atlasRect": [
+      1536,
+      512,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "uesugi-sasa",
+    "clan": "上杉",
+    "region": "北陆",
+    "province": "越后",
+    "zh": "上杉笹 · 竹雀",
+    "name": "上杉笹（竹に二羽飛び雀）",
+    "kind": "main",
+    "note": "两只展翅的雀相向，鸟喙一开一合，外围用竹节、竹叶围合成圆。羽纹按棋子尺寸简化。",
+    "sources": [
+      "https://www.pref.yamagata.jp/cgi-bin/yamagata-takara/?id=1438&m=detail",
+      "https://samidare.jp/u_jidaikan/lavo.php?ca=38&o=sd&p=list"
+    ],
+    "credit": "传统纹样独立重绘",
+    "ink": "#e6bb67",
+    "field": "#1c1d23",
+    "colorNote": "参照传为上杉景胜所用甲胄护膝的金莳绘竹雀，以墨色衬底。",
+    "source": "src/chubu/uesugi-sasa.svg",
+    "black": "04-北陆/上杉家/uesugi-sasa.black.png",
+    "white": "04-北陆/上杉家/uesugi-sasa.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "04-北陆/上杉家/uesugi-sasa.color.png",
+    "atlasRect": [
+      1792,
+      512,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "uesugi-bi",
+    "name": "毘沙門天の旗（毘）",
+    "note": "上杉谦信取毘沙门天的首字作本阵军旗，白地墨书。按日本国立历史民俗博物馆调查记录的旗幅 112 × 230 厘米和字幅 97 × 132 厘米重绘，保留楷书结构。",
+    "sources": [
+      "https://khirin.rekihaku.ac.jp/pid/nmjh_rekimin_h/10647084.html",
+      "https://joetsukankonavi.jp/spot/theme.php?id=1"
+    ],
+    "ink": "#201f1b",
+    "field": "#f7f3e8",
+    "ratio": 2.053571,
+    "placement": [
+      0.5,
+      0.39,
+      0.866071,
+      0.573913
+    ],
+    "clan": "上杉",
+    "province": "越后",
+    "region": "北陆",
+    "zh": "毘沙门天旗",
+    "kind": "banner",
+    "credit": "参照旗印资料独立重绘",
+    "colorNote": "按白地墨书复原。色值及落笔位置为近似值。",
+    "source": "src/banners/uesugi-bi.svg",
+    "black": "04-北陆/上杉家/uesugi-bi.black.png",
+    "white": "04-北陆/上杉家/uesugi-bi.white.png",
+    "flagBlack": "04-北陆/上杉家/uesugi-bi.flag-black.png",
+    "flagWhite": "04-北陆/上杉家/uesugi-bi.flag-white.png",
+    "colorSize": [
+      768,
+      1577
+    ],
+    "color": "04-北陆/上杉家/uesugi-bi.color.png",
+    "atlasRect": [
+      0,
+      768,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "uesugi-ryu",
+    "name": "懸り乱れ龍の旗",
+    "note": "上杉家相传在总攻时于本阵竖起的草书「龍」字旗。按日本国立历史民俗博物馆调查记录的旗幅 148 × 180 厘米和字幅 128 × 124 厘米重绘，笔画为游戏版演绎。",
+    "sources": [
+      "https://khirin.rekihaku.ac.jp/en/pid/nmjh_rekimin_h/10647085.html",
+      "https://joetsukankonavi.jp/spot/theme.php?id=1"
+    ],
+    "ink": "#201f1b",
+    "field": "#f7f3e8",
+    "ratio": 1.216216,
+    "placement": [
+      0.5,
+      0.48,
+      0.864865,
+      0.688889
+    ],
+    "clan": "上杉",
+    "province": "越后",
+    "region": "北陆",
+    "zh": "悬乱龙旗",
+    "kind": "banner",
+    "credit": "参照旗印资料独立重绘",
+    "colorNote": "按白地墨书复原。色值及落笔位置为近似值。",
+    "source": "src/banners/uesugi-ryu.svg",
+    "black": "04-北陆/上杉家/uesugi-ryu.black.png",
+    "white": "04-北陆/上杉家/uesugi-ryu.white.png",
+    "flagBlack": "04-北陆/上杉家/uesugi-ryu.flag-black.png",
+    "flagWhite": "04-北陆/上杉家/uesugi-ryu.flag-white.png",
+    "colorSize": [
+      768,
+      934
+    ],
+    "color": "04-北陆/上杉家/uesugi-ryu.color.png",
+    "atlasRect": [
+      256,
+      768,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "uesugi-hinomaru",
+    "clan": "上杉",
+    "region": "北陆",
+    "province": "越后",
+    "zh": "绀地日之丸旗",
+    "name": "紺地日の丸（天賜の御旗）",
+    "kind": "banner",
+    "note": "上杉家传来军旗，亦称天赐御旗。按记录的 69 × 310 厘米旗幅和 58.5 × 60 厘米日轮绘制。",
+    "sources": [
+      "https://khirin.rekihaku.ac.jp/pid/nmjh_rekimin_h/10647086.html",
+      "https://samidare.jp/u_jidaikan/note.php?lid=279969&p=log"
+    ],
+    "credit": "传统纹样独立重绘",
+    "ratio": 4.492753623188406,
+    "placement": [
+      0.5,
+      0.2032258064516129,
+      0.8478260869565217,
+      0.1935483870967742
+    ],
+    "field": "#192e51",
+    "ink": "#cf3f2d",
+    "colorNote": "绀地据馆藏记录，朱色日轮参照上杉时代馆图示。",
+    "source": "src/chubu/uesugi-hinomaru.svg",
+    "black": "04-北陆/上杉家/uesugi-hinomaru.black.png",
+    "white": "04-北陆/上杉家/uesugi-hinomaru.white.png",
+    "flagBlack": "04-北陆/上杉家/uesugi-hinomaru.flag-black.png",
+    "flagWhite": "04-北陆/上杉家/uesugi-hinomaru.flag-white.png",
+    "colorSize": [
+      768,
+      3450
+    ],
+    "color": "04-北陆/上杉家/uesugi-hinomaru.color.png",
+    "atlasRect": [
+      512,
+      768,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "maeda-kaga",
+    "clan": "前田",
+    "region": "北陆",
+    "province": "加贺",
+    "zh": "加贺梅钵",
+    "name": "加賀梅鉢（幼剣梅鉢）",
+    "kind": "main",
+    "note": "加贺前田宗家的后世定式。保留短剑状花蕊，供与早期无剑式对照。",
+    "sources": [
+      "https://www.city.toyama.toyama.jp/etc/muse/tayori/tayori07/tayori07.htm"
+    ],
+    "credit": "传统纹样独立重绘",
+    "ink": "#ebc983",
+    "field": "#472d47",
+    "colorNote": "游戏配色。未指定固定旗色，底色与纹色均可替换。",
+    "source": "src/chubu/maeda-kaga.svg",
+    "black": "04-北陆/前田家/maeda-kaga.black.png",
+    "white": "04-北陆/前田家/maeda-kaga.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "04-北陆/前田家/maeda-kaga.color.png",
+    "atlasRect": [
+      768,
+      768,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "maeda-hoshi",
+    "clan": "前田",
+    "region": "北陆",
+    "province": "加贺",
+    "zh": "星梅钵",
+    "name": "星梅鉢（無剣梅鉢）",
+    "kind": "variant",
+    "note": "七日市前田家所传的无剑梅钵。收录为后世分支形制，五瓣与花芯彼此分开。",
+    "sources": [
+      "https://www.city.toyama.toyama.jp/etc/muse/tayori/tayori07/tayori07.htm"
+    ],
+    "credit": "传统纹样独立重绘",
+    "ink": "#ebc983",
+    "field": "#472d47",
+    "colorNote": "游戏配色。未指定固定旗色，底色与纹色均可替换。",
+    "source": "src/chubu/maeda-hoshi.svg",
+    "black": "04-北陆/前田家/maeda-hoshi.black.png",
+    "white": "04-北陆/前田家/maeda-hoshi.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "04-北陆/前田家/maeda-hoshi.color.png",
+    "atlasRect": [
+      1024,
+      768,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "imagawa-hikiryo",
+    "clan": "今川",
+    "region": "东海",
+    "province": "骏河",
+    "zh": "二引两",
+    "name": "二つ引両",
+    "kind": "main",
+    "note": "出自足利一门的引两纹，保留两道横引，采用无外轮的幕纹形式。",
+    "sources": [
+      "https://www.shizuoka-cb.com/wp-content/uploads/2021/03/putiryoko2020.pdf#page=20",
+      "https://ja.wikipedia.org/wiki/今川氏"
+    ],
+    "credit": "传统纹样独立重绘",
+    "ink": "#faf3df",
+    "field": "#293c55",
+    "colorNote": "游戏配色。未指定固定旗色，底色与纹色均可替换。",
+    "source": "src/chubu/imagawa-hikiryo.svg",
+    "black": "05-东海/今川家/imagawa-hikiryo.black.png",
+    "white": "05-东海/今川家/imagawa-hikiryo.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "05-东海/今川家/imagawa-hikiryo.color.png",
+    "atlasRect": [
+      1280,
+      768,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "imagawa-akatori",
+    "clan": "今川",
+    "region": "东海",
+    "province": "骏河",
+    "zh": "今川赤鸟",
+    "name": "今川赤鳥",
+    "kind": "banner",
+    "note": "今川家的识别旗印。上方一孔，下部分作六条长羽。",
+    "sources": [
+      "https://www.shizuoka-cb.com/wp-content/uploads/2021/03/putiryoko2020.pdf#page=20",
+      "https://ja.wikipedia.org/wiki/今川氏"
+    ],
+    "credit": "传统纹样独立重绘",
+    "ratio": 2.65,
+    "placement": [
+      0.5,
+      0.254,
+      0.8,
+      0.38
+    ],
+    "field": "#f2ead4",
+    "ink": "#b73325",
+    "colorNote": "赤鸟用朱红，白底及旗幅按游戏展示设定。",
+    "source": "src/chubu/imagawa-akatori.svg",
+    "black": "05-东海/今川家/imagawa-akatori.black.png",
+    "white": "05-东海/今川家/imagawa-akatori.white.png",
+    "flagBlack": "05-东海/今川家/imagawa-akatori.flag-black.png",
+    "flagWhite": "05-东海/今川家/imagawa-akatori.flag-white.png",
+    "colorSize": [
+      768,
+      2035
+    ],
+    "color": "05-东海/今川家/imagawa-akatori.color.png",
+    "atlasRect": [
+      1536,
+      768,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "oda-mokko",
+    "clan": "织田",
+    "region": "东海",
+    "province": "尾张",
+    "zh": "织田木瓜",
+    "name": "織田木瓜（五つ木瓜）",
+    "kind": "main",
+    "note": "五瓣外瓜围绕内层唐花。选取织田木瓜纹缝合旗的主纹，省略旗上其余装饰。",
+    "sources": [
+      "https://www.meihaku.jp/armor-basic/hatasashimono/",
+      "https://irohakamon.com/sengoku/kamon_odanobunaga.html"
+    ],
+    "credit": "传统纹样独立重绘",
+    "ink": "#223c5f",
+    "field": "#f4efdc",
+    "colorNote": "参照名古屋刀剑博物馆所述白地蓝纹旗。",
+    "source": "src/chubu/oda-mokko.svg",
+    "black": "05-东海/织田家/oda-mokko.black.png",
+    "white": "05-东海/织田家/oda-mokko.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "05-东海/织田家/oda-mokko.color.png",
+    "atlasRect": [
+      1792,
+      768,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "oda-eiraku",
+    "clan": "织田",
+    "region": "东海",
+    "province": "尾张",
+    "zh": "永乐通宝旗",
+    "name": "永楽通宝銭の旗",
+    "kind": "banner",
+    "note": "织田军的永乐钱旗印。钱文按上、下、右、左读作「永樂通寶」，方孔和文字均为独立绘制。",
+    "sources": [
+      "https://irohakamon.com/sengoku/kamon_odanobunaga.html",
+      "https://rekigun.net/original/photo/art/index.html",
+      "https://rekigun.net/original/photo/art/img/s-0501_0497.jpg"
+    ],
+    "credit": "传统纹样独立重绘",
+    "ratio": 1.945,
+    "placement": [
+      0.5,
+      0.26,
+      0.655,
+      0.37
+    ],
+    "ink": "#211e1a",
+    "field": "#e2c34a",
+    "colorNote": "参照《历史群像》的黄地黑钱纹旗，位置与旗幅为估算。",
+    "source": "src/chubu/oda-eiraku.svg",
+    "black": "05-东海/织田家/oda-eiraku.black.png",
+    "white": "05-东海/织田家/oda-eiraku.white.png",
+    "flagBlack": "05-东海/织田家/oda-eiraku.flag-black.png",
+    "flagWhite": "05-东海/织田家/oda-eiraku.flag-white.png",
+    "colorSize": [
+      768,
+      1494
+    ],
+    "color": "05-东海/织田家/oda-eiraku.color.png",
+    "atlasRect": [
+      0,
+      1024,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "ii-tachibana",
+    "clan": "井伊",
+    "region": "东海",
+    "province": "远江",
+    "zh": "丸之橘",
+    "name": "丸に橘",
+    "kind": "main",
+    "note": "井伊家定纹。橘果连同五片叶置于圆轮中，作为与井桁旗相对的家纹。",
+    "sources": [
+      "https://hikone-castle-museum.jp/topics/21549.html",
+      "https://www.city.hikone.lg.jp/shisei/koho/1/1_2/30242.html"
+    ],
+    "credit": "传统纹样独立重绘",
+    "ink": "#faf3df",
+    "field": "#a52e23",
+    "colorNote": "游戏配色。未指定固定旗色，底色与纹色均可替换。",
+    "source": "src/chubu/ii-tachibana.svg",
+    "black": "05-东海/井伊家/ii-tachibana.black.png",
+    "white": "05-东海/井伊家/ii-tachibana.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "05-东海/井伊家/ii-tachibana.color.png",
+    "atlasRect": [
+      256,
+      1024,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "ii-igeta",
+    "clan": "井伊",
+    "region": "东海",
+    "province": "远江",
+    "zh": "朱地金井桁旗",
+    "name": "朱地井桁紋旗印",
+    "kind": "banner",
+    "note": "井伊家副纹。彦根城博物馆藏旗传为关原之战所用，标示大将位置。",
+    "sources": [
+      "https://hikone-castle-museum.jp/topics/21549.html",
+      "https://www.city.hikone.lg.jp/shisei/koho/1/1_2/30242.html"
+    ],
+    "credit": "传统纹样独立重绘",
+    "ratio": 1.8289473684210527,
+    "placement": [
+      0.5,
+      0.43,
+      0.88,
+      0.51
+    ],
+    "ink": "#eec569",
+    "field": "#ae251e",
+    "colorNote": "参照彦根城博物馆藏朱地井桁纹旗印的金纹与旗幅，按正立井字重绘。",
+    "source": "src/chubu/ii-igeta.svg",
+    "black": "05-东海/井伊家/ii-igeta.black.png",
+    "white": "05-东海/井伊家/ii-igeta.white.png",
+    "flagBlack": "05-东海/井伊家/ii-igeta.flag-black.png",
+    "flagWhite": "05-东海/井伊家/ii-igeta.flag-white.png",
+    "colorSize": [
+      768,
+      1405
+    ],
+    "color": "05-东海/井伊家/ii-igeta.color.png",
+    "atlasRect": [
+      512,
+      1024,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "tokugawa-aoi",
+    "clan": "德川",
+    "region": "东海",
+    "province": "三河",
+    "zh": "丸之三叶葵",
+    "name": "丸に三つ葉葵",
+    "kind": "main",
+    "note": "德川一门的三叶葵。叶柄、叶脉与外轮随时代和支系变化，此图采用常见构图并简化叶脉。",
+    "sources": [
+      "https://www.zojoji.or.jp/takara/event/aoinogomon.html",
+      "https://grant-kajima-fa.jp/ebook/contents/book_r028/pageindices/index456.html"
+    ],
+    "credit": "传统纹样独立重绘",
+    "field": "#1c354a",
+    "ink": "#f8f2de",
+    "colorNote": "参照相传家康所用小袖的绀地白纹，省去浅葱色细部。",
+    "source": "src/chubu/tokugawa-aoi.svg",
+    "black": "05-东海/德川家/tokugawa-aoi.black.png",
+    "white": "05-东海/德川家/tokugawa-aoi.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "05-东海/德川家/tokugawa-aoi.color.png",
+    "atlasRect": [
+      768,
+      1024,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "toyotomi-goshichi-kiri",
+    "clan": "丰臣",
+    "province": "摄津",
+    "name": "五七桐",
+    "zh": "五七桐",
+    "kind": "main",
+    "note": "三束桐花依次为五、七、五朵。大阪市收录的丰臣时期金箔方形饰瓦上也有这种纹样。",
+    "sources": [
+      "https://www.city.osaka.lg.jp/kyoiku/cmsfiles/contents/0000673/673855/13.pdf#page=1",
+      "https://irohakamon.com/sengoku/kamon_toyotomihideyoshi.html"
+    ],
+    "credit": "原创几何重绘",
+    "region": "近畿",
+    "ink": "#eabd59",
+    "field": "#27262a",
+    "colorNote": "借鉴丰臣时期瓦饰的贴金与深色陶胎，非军旗定色。",
+    "source": "src/kinki/toyotomi-goshichi-kiri.svg",
+    "black": "06-近畿/丰臣家/toyotomi-goshichi-kiri.black.png",
+    "white": "06-近畿/丰臣家/toyotomi-goshichi-kiri.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "06-近畿/丰臣家/toyotomi-goshichi-kiri.color.png",
+    "atlasRect": [
+      1024,
+      1024,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "toyotomi-maru-gosan",
+    "clan": "丰臣",
+    "province": "摄津",
+    "name": "丸に五三桐",
+    "zh": "丸中五三桐",
+    "kind": "variant",
+    "note": "与秀吉早期经历相关的桐纹式样，花序由左至右为三、五、三朵，外围一圈。",
+    "sources": [
+      "https://irohakamon.com/sengoku/kamon_toyotomihideyoshi.html",
+      "https://irohakamon.com/kamon/kiri/marunigosankiri.html"
+    ],
+    "credit": "原创几何重绘",
+    "region": "近畿",
+    "ink": "#ebc983",
+    "field": "#302a2a",
+    "colorNote": "游戏配色。未指定固定旗色，底色与纹色均可替换。",
+    "source": "src/kinki/toyotomi-maru-gosan.svg",
+    "black": "06-近畿/丰臣家/toyotomi-maru-gosan.black.png",
+    "white": "06-近畿/丰臣家/toyotomi-maru-gosan.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "06-近畿/丰臣家/toyotomi-maru-gosan.color.png",
+    "atlasRect": [
+      1280,
+      1024,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "azai-mitsu-kikko",
+    "clan": "浅井",
+    "province": "近江",
+    "name": "三つ盛り亀甲に花菱",
+    "zh": "三盛龟甲花菱",
+    "kind": "main",
+    "note": "浅井长政肖像所见的三盛式。上层一枚龟甲，下层两枚，各置四瓣花菱。",
+    "sources": [
+      "https://irohakamon.com/sengoku/kamon_azainagamasa.html",
+      "https://www.kizuya.jp/azai.html"
+    ],
+    "credit": "原创几何重绘",
+    "region": "近畿",
+    "ink": "#faf3df",
+    "field": "#274951",
+    "colorNote": "游戏配色。未指定固定旗色，底色与纹色均可替换。",
+    "source": "src/kinki/azai-mitsu-kikko.svg",
+    "black": "06-近畿/浅井家/azai-mitsu-kikko.black.png",
+    "white": "06-近畿/浅井家/azai-mitsu-kikko.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "06-近畿/浅井家/azai-mitsu-kikko.color.png",
+    "atlasRect": [
+      1536,
+      1024,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "azai-igeta",
+    "clan": "浅井",
+    "province": "近江",
+    "name": "井桁",
+    "zh": "井桁",
+    "kind": "variant",
+    "note": "井栏样的古纹，见于浅井久政肖像，亦与浅井家菩提寺德胜寺有关。",
+    "sources": [
+      "https://irohakamon.com/sengoku/kamon_azainagamasa.html",
+      "https://www.kizuya.jp/azai.html"
+    ],
+    "credit": "原创几何重绘",
+    "region": "近畿",
+    "ink": "#faf3df",
+    "field": "#274951",
+    "colorNote": "游戏配色。未指定固定旗色，底色与纹色均可替换。",
+    "source": "src/kinki/azai-igeta.svg",
+    "black": "06-近畿/浅井家/azai-igeta.black.png",
+    "white": "06-近畿/浅井家/azai-igeta.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "06-近畿/浅井家/azai-igeta.color.png",
+    "atlasRect": [
+      1792,
+      1024,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "ashikaga-futatsuhiki",
+    "clan": "足利",
+    "province": "山城",
+    "name": "足利二つ引き",
+    "zh": "足利二引两",
+    "kind": "main",
+    "note": "室町将军家常用的二引两式，以足利义昭在京都活动时期归档。两道横带留空。",
+    "sources": [
+      "https://irohakamon.com/sengoku/kamon_ashikagayoshiaki.html",
+      "https://irohakamon.com/kamon/hikiryou/ashikagafutatsuhiki.html"
+    ],
+    "credit": "原创几何重绘",
+    "region": "近畿",
+    "ink": "#faf3df",
+    "field": "#4f3654",
+    "colorNote": "游戏配色。未指定固定旗色，底色与纹色均可替换。",
+    "source": "src/kinki/ashikaga-futatsuhiki.svg",
+    "black": "06-近畿/足利家/ashikaga-futatsuhiki.black.png",
+    "white": "06-近畿/足利家/ashikaga-futatsuhiki.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "06-近畿/足利家/ashikaga-futatsuhiki.color.png",
+    "atlasRect": [
+      0,
+      1280,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "akechi-mizuiro-kikyo",
+    "clan": "明智",
+    "province": "丹波",
+    "name": "水色桔梗",
+    "zh": "水色桔梗",
+    "kind": "main",
+    "note": "明智光秀的代表纹样。五瓣桔梗配剑形花蕊，按其丹波领地归档。",
+    "sources": [
+      "https://irohakamon.com/sengoku/kamon_akechimitsuhide.html",
+      "https://irohakamon.com/kamon/kikyou/mizuirokikyou.html"
+    ],
+    "credit": "原创几何重绘",
+    "region": "近畿",
+    "field": "#74bcd3",
+    "ink": "#fffdf4",
+    "colorNote": "取传统水色地白花样式，水色深浅为美术选色。",
+    "source": "src/kinki/akechi-mizuiro-kikyo.svg",
+    "black": "06-近畿/明智家/akechi-mizuiro-kikyo.black.png",
+    "white": "06-近畿/明智家/akechi-mizuiro-kikyo.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "06-近畿/明智家/akechi-mizuiro-kikyo.color.png",
+    "atlasRect": [
+      256,
+      1280,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "akechi-kage-kikyo",
+    "clan": "明智",
+    "province": "丹波",
+    "name": "蔭桔梗",
+    "zh": "阴桔梗",
+    "kind": "variant",
+    "note": "部分系谱把轮廓式桔梗列为明智家纹。花瓣内镂空，另留五枚细蕊。",
+    "sources": [
+      "https://irohakamon.com/sengoku/kamon_akechimitsuhide.html",
+      "https://irohakamon.com/kamon/kikyou/kagekikyou.html"
+    ],
+    "credit": "原创几何重绘",
+    "region": "近畿",
+    "ink": "#faf3df",
+    "field": "#386785",
+    "colorNote": "游戏配色。未指定固定旗色，底色与纹色均可替换。",
+    "source": "src/kinki/akechi-kage-kikyo.svg",
+    "black": "06-近畿/明智家/akechi-kage-kikyo.black.png",
+    "white": "06-近畿/明智家/akechi-kage-kikyo.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "06-近畿/明智家/akechi-kage-kikyo.color.png",
+    "atlasRect": [
+      512,
+      1280,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "rokkaku-yotsume",
+    "clan": "六角",
+    "province": "近江",
+    "name": "隅立て四つ目結",
+    "zh": "隅立四目结",
+    "kind": "main",
+    "note": "近江佐佐木氏一系所传的目结纹。四枚方目倾斜排列，和正放的平四目相区别。",
+    "sources": [
+      "https://www.pref.shiga.lg.jp/sd00/2592.html",
+      "https://hakko-daiodo.com/kamon-c/cate0/yotsume/yotsume3.html"
+    ],
+    "credit": "原创几何重绘",
+    "region": "近畿",
+    "ink": "#faf3df",
+    "field": "#554433",
+    "colorNote": "游戏配色。未指定固定旗色，底色与纹色均可替换。",
+    "source": "src/kinki/rokkaku-yotsume.svg",
+    "black": "06-近畿/六角家/rokkaku-yotsume.black.png",
+    "white": "06-近畿/六角家/rokkaku-yotsume.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "06-近畿/六角家/rokkaku-yotsume.color.png",
+    "atlasRect": [
+      768,
+      1280,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "ishida-mitsuboshi",
+    "clan": "石田",
+    "province": "近江",
+    "name": "丸に三つ星",
+    "zh": "丸中三星",
+    "kind": "main",
+    "note": "传为石田三成所用的甲胄和旗印有此纹。石田家同时流传数种纹样，本项作为家纹代表收录。",
+    "sources": [
+      "https://irohakamon.com/sengoku/kamon_ishidamitsunari.html",
+      "https://irohakamon.com/kamon/hoshi/marunimitsuboshi.html"
+    ],
+    "credit": "原创几何重绘",
+    "region": "近畿",
+    "ink": "#faf3df",
+    "field": "#314842",
+    "colorNote": "游戏配色。未指定固定旗色，底色与纹色均可替换。",
+    "source": "src/kinki/ishida-mitsuboshi.svg",
+    "black": "06-近畿/石田家/ishida-mitsuboshi.black.png",
+    "white": "06-近畿/石田家/ishida-mitsuboshi.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "06-近畿/石田家/ishida-mitsuboshi.color.png",
+    "atlasRect": [
+      1024,
+      1280,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "ishida-daiichi",
+    "clan": "石田",
+    "province": "近江",
+    "name": "大一大万大吉",
+    "zh": "大一大万大吉旗",
+    "kind": "banner",
+    "note": "石田三成的文字旗印。上方「大一」横贯两列，下方左列书「大万」，右列书「大吉」。后世屏风及传说另有不同式样。",
+    "sources": [
+      "https://irohakamon.com/sengoku/kamon_ishidamitsunari.html",
+      "https://hikone-castle-museum.jp/collection/6645.html"
+    ],
+    "credit": "原创几何重绘",
+    "region": "近畿",
+    "field": "#f9f6e9",
+    "ink": "#191c24",
+    "colorNote": "据通行白地墨字式样配色，字形、比例与位置为美术重绘。",
+    "ratio": 3.25,
+    "placement": [
+      0.5,
+      0.215,
+      0.78,
+      0.325
+    ],
+    "source": "src/kinki/ishida-daiichi.svg",
+    "black": "06-近畿/石田家/ishida-daiichi.black.png",
+    "white": "06-近畿/石田家/ishida-daiichi.white.png",
+    "flagBlack": "06-近畿/石田家/ishida-daiichi.flag-black.png",
+    "flagWhite": "06-近畿/石田家/ishida-daiichi.flag-white.png",
+    "colorSize": [
+      768,
+      2496
+    ],
+    "color": "06-近畿/石田家/ishida-daiichi.color.png",
+    "atlasRect": [
+      1280,
+      1280,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "mori-hissei",
+    "clan": "毛利",
+    "region": "中国地方",
+    "province": "安艺",
+    "name": "筆勢一文字三星",
+    "zh": "笔势一文字三星",
+    "kind": "main",
+    "note": "毛利元就、辉元使用的一文字三星。上方的一字带笔锋，三颗星以实圆排成品字。两种一字的用途到江户时期才逐渐固定。",
+    "sources": [
+      "https://archives.pref.yamaguchi.lg.jp/user_data/upload/File/archivesexhibition/AW14%20jouhoutokiroku/003katsuyo%281%29.pdf#page=3",
+      "https://irohakamon.com/kamon/hoshi/ichimojimitsuboshi.html"
+    ],
+    "credit": "原创几何重绘",
+    "ink": "#faf3df",
+    "field": "#782825",
+    "colorNote": "游戏配色。未指定固定旗色，底色与纹色均可替换。",
+    "source": "src/west/mori-hissei.svg",
+    "black": "07-中国地方/毛利家/mori-hissei.black.png",
+    "white": "07-中国地方/毛利家/mori-hissei.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "07-中国地方/毛利家/mori-hissei.color.png",
+    "atlasRect": [
+      1536,
+      1280,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "mori-kiri",
+    "clan": "毛利",
+    "region": "中国地方",
+    "province": "安艺",
+    "name": "切一文字三星",
+    "zh": "切一文字三星",
+    "kind": "variant",
+    "note": "一字改为两端平切的长条。毛利家文书称旧时旗、幕均有使用，1801 年萩藩将此式列作替纹。",
+    "sources": [
+      "https://archives.pref.yamaguchi.lg.jp/user_data/upload/File/archivesexhibition/AW14%20jouhoutokiroku/003katsuyo%281%29.pdf#page=3",
+      "https://irohakamon.com/kamon/hoshi/ichimojimitsuboshi.html"
+    ],
+    "credit": "原创几何重绘",
+    "field": "#A43227",
+    "ink": "#FFF8E6",
+    "colorNote": "红底白纹参考毛利家《御武具覚書》的御圆居图，属后世画录配色。",
+    "source": "src/west/mori-kiri.svg",
+    "black": "07-中国地方/毛利家/mori-kiri.black.png",
+    "white": "07-中国地方/毛利家/mori-kiri.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "07-中国地方/毛利家/mori-kiri.color.png",
+    "atlasRect": [
+      1792,
+      1280,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "amago-hirayotsume",
+    "clan": "尼子",
+    "region": "中国地方",
+    "province": "出云",
+    "name": "平四つ目",
+    "zh": "平四目结",
+    "kind": "main",
+    "note": "尼子经久所用的目结纹。四个带方孔的小方块平排，来源于扎染的目结图样。",
+    "sources": [
+      "https://irohakamon.com/kamon/meyui/hirayotsume.html"
+    ],
+    "credit": "原创几何重绘",
+    "ink": "#faf3df",
+    "field": "#483f56",
+    "colorNote": "游戏配色。未指定固定旗色，底色与纹色均可替换。",
+    "source": "src/west/amago-hirayotsume.svg",
+    "black": "07-中国地方/尼子家/amago-hirayotsume.black.png",
+    "white": "07-中国地方/尼子家/amago-hirayotsume.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "07-中国地方/尼子家/amago-hirayotsume.color.png",
+    "atlasRect": [
+      0,
+      1536,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "ouchi-hishi",
+    "clan": "大内",
+    "region": "中国地方",
+    "province": "周防",
+    "name": "大内菱",
+    "zh": "大内菱",
+    "kind": "main",
+    "note": "周防大内氏的花菱。外沿带阶状菱饰，内有四片花瓣。毛利家传下的室町时代大内漆碗也饰有此纹。",
+    "sources": [
+      "https://irohakamon.com/kamon/hishi/oouchihishi.html",
+      "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/detail.asp?mid=90033&pid=gs_4_o_n"
+    ],
+    "credit": "原创几何重绘",
+    "field": "#8E271E",
+    "ink": "#EFC66F",
+    "colorNote": "取自大内漆器的深朱漆地与金箔，作为工艺配色示例。",
+    "source": "src/west/ouchi-hishi.svg",
+    "black": "07-中国地方/大内家/ouchi-hishi.black.png",
+    "white": "07-中国地方/大内家/ouchi-hishi.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "07-中国地方/大内家/ouchi-hishi.color.png",
+    "atlasRect": [
+      256,
+      1536,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "ukita-kenkatabami",
+    "clan": "宇喜多",
+    "region": "中国地方",
+    "province": "备前",
+    "name": "剣片喰",
+    "zh": "剑酢浆草",
+    "kind": "main",
+    "note": "宇喜多直家、秀家的家纹之一。三枚心形叶片的空隙各伸出一支剑尖。",
+    "sources": [
+      "https://irohakamon.com/kamon/katabami/kenkatabami.html"
+    ],
+    "credit": "原创几何重绘",
+    "ink": "#faf3df",
+    "field": "#3e4b31",
+    "colorNote": "游戏配色。未指定固定旗色，底色与纹色均可替换。",
+    "source": "src/west/ukita-kenkatabami.svg",
+    "black": "07-中国地方/宇喜多家/ukita-kenkatabami.black.png",
+    "white": "07-中国地方/宇喜多家/ukita-kenkatabami.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "07-中国地方/宇喜多家/ukita-kenkatabami.color.png",
+    "atlasRect": [
+      512,
+      1536,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "chosokabe-nanatsukatabami",
+    "clan": "长宗我部",
+    "region": "四国",
+    "province": "土佐",
+    "name": "丸に七つ割り片喰",
+    "zh": "丸内七酢浆草",
+    "kind": "main",
+    "note": "长宗我部元亲的代表纹。在圆轮中用六组三叶纹环绕中央一组，共七组。",
+    "sources": [
+      "https://irohakamon.com/kamon/katabami/maruninanatsukatabami.html"
+    ],
+    "credit": "原创几何重绘",
+    "ink": "#faf3df",
+    "field": "#48436b",
+    "colorNote": "游戏配色。未指定固定旗色，底色与纹色均可替换。",
+    "source": "src/west/chosokabe-nanatsukatabami.svg",
+    "black": "08-四国/长宗我部家/chosokabe-nanatsukatabami.black.png",
+    "white": "08-四国/长宗我部家/chosokabe-nanatsukatabami.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "08-四国/长宗我部家/chosokabe-nanatsukatabami.color.png",
+    "atlasRect": [
+      768,
+      1536,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "chosokabe-katabami",
+    "clan": "长宗我部",
+    "region": "四国",
+    "province": "土佐",
+    "name": "片喰",
+    "zh": "酢浆草",
+    "kind": "variant",
+    "note": "家纹资料也将不带外轮的单组片喰列于元亲名下。单组形式用于小尺寸棋子辨识度更高。",
+    "sources": [
+      "https://irohakamon.com/kamon/katabami/katabami.html"
+    ],
+    "credit": "原创几何重绘",
+    "ink": "#faf3df",
+    "field": "#48436b",
+    "colorNote": "游戏配色。未指定固定旗色，底色与纹色均可替换。",
+    "source": "src/west/chosokabe-katabami.svg",
+    "black": "08-四国/长宗我部家/chosokabe-katabami.black.png",
+    "white": "08-四国/长宗我部家/chosokabe-katabami.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "08-四国/长宗我部家/chosokabe-katabami.color.png",
+    "atlasRect": [
+      1024,
+      1536,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "murakami-marujo",
+    "clan": "能岛村上",
+    "region": "四国",
+    "province": "伊予",
+    "name": "丸に上文字",
+    "zh": "丸内上字",
+    "kind": "main",
+    "note": "濑户内海村上氏的上字纹有多种写法。这款为带外轮的形式，与通行船旗上的墨书有别。",
+    "sources": [
+      "https://irohakamon.com/kamon/ji/maruniuemoji.html"
+    ],
+    "credit": "原创几何重绘",
+    "ink": "#faf3df",
+    "field": "#882e26",
+    "colorNote": "游戏配色。未指定固定旗色，底色与纹色均可替换。",
+    "source": "src/west/murakami-marujo.svg",
+    "black": "08-四国/能岛村上家/murakami-marujo.black.png",
+    "white": "08-四国/能岛村上家/murakami-marujo.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "08-四国/能岛村上家/murakami-marujo.color.png",
+    "atlasRect": [
+      1280,
+      1536,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "murakami-kasho",
+    "clan": "能岛村上",
+    "region": "四国",
+    "province": "伊予",
+    "name": "過所船旗・上文字",
+    "zh": "海上通行旗·上字",
+    "kind": "banner",
+    "note": "1581 年村上武吉发给严岛神社祝师氏的海上通行凭证。保留中央上字的弯钩形点画，省略两侧受领人、日期与花押。",
+    "sources": [
+      "https://archives.pref.yamaguchi.lg.jp/user_data/upload/File/umi1.pdf",
+      "https://online.bunka.go.jp/heritages/detail/417392/1"
+    ],
+    "credit": "原创几何重绘",
+    "ratio": 1.18973,
+    "placement": [
+      0.517,
+      0.506,
+      0.701,
+      0.475
+    ],
+    "field": "#E7C895",
+    "ink": "#30261D",
+    "colorNote": "旗面按山口县文书馆实测图的 533 × 448 毫米取比例，文化厅另录为 534 × 421 毫米。绢地与墨色取近似值。",
+    "source": "src/west/murakami-kasho.svg",
+    "black": "08-四国/能岛村上家/murakami-kasho.black.png",
+    "white": "08-四国/能岛村上家/murakami-kasho.white.png",
+    "flagBlack": "08-四国/能岛村上家/murakami-kasho.flag-black.png",
+    "flagWhite": "08-四国/能岛村上家/murakami-kasho.flag-white.png",
+    "colorSize": [
+      768,
+      914
+    ],
+    "color": "08-四国/能岛村上家/murakami-kasho.color.png",
+    "atlasRect": [
+      1536,
+      1536,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "shimazu-maruju",
+    "clan": "岛津",
+    "region": "九州",
+    "province": "萨摩",
+    "name": "丸十紋",
+    "zh": "丸十",
+    "kind": "main",
+    "note": "尚古集成馆指出，十字外加圆轮的样式出现于战国末期。",
+    "sources": [
+      "https://www.shuseikan.jp/himotoku-shimadzu-shuseikan/"
+    ],
+    "credit": "原创几何重绘",
+    "ink": "#faf3df",
+    "field": "#2d394b",
+    "colorNote": "游戏配色。未指定固定旗色，底色与纹色均可替换。",
+    "source": "src/west/shimazu-maruju.svg",
+    "black": "09-九州/岛津家/shimazu-maruju.black.png",
+    "white": "09-九州/岛津家/shimazu-maruju.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "09-九州/岛津家/shimazu-maruju.color.png",
+    "atlasRect": [
+      1792,
+      1536,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "shimazu-ju",
+    "clan": "岛津",
+    "region": "九州",
+    "province": "萨摩",
+    "name": "十文字",
+    "zh": "十文字",
+    "kind": "variant",
+    "note": "无外轮的十字是岛津氏较早使用的形制。尚古集成馆亦提及沙勿略信中所记的白十字。",
+    "sources": [
+      "https://www.shuseikan.jp/himotoku-shimadzu-shuseikan/"
+    ],
+    "credit": "原创几何重绘",
+    "ink": "#FFF9E9",
+    "field": "#253346",
+    "colorNote": "白十字有文字记载，深蓝底用于展示对比。",
+    "source": "src/west/shimazu-ju.svg",
+    "black": "09-九州/岛津家/shimazu-ju.black.png",
+    "white": "09-九州/岛津家/shimazu-ju.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "09-九州/岛津家/shimazu-ju.color.png",
+    "atlasRect": [
+      0,
+      1792,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "otomo-hanagyoyo",
+    "clan": "大友",
+    "region": "九州",
+    "province": "丰后",
+    "name": "抱き花杏葉",
+    "zh": "抱花杏叶",
+    "kind": "main",
+    "note": "大友宗麟所用的花杏叶纹。左右相对的纹样源于马具饰片，中央留出花蕊状细线。",
+    "sources": [
+      "https://irohakamon.com/kamon/gyouyou/dakihanagyouyou.html"
+    ],
+    "credit": "原创几何重绘",
+    "ink": "#ebc983",
+    "field": "#295151",
+    "colorNote": "游戏配色。未指定固定旗色，底色与纹色均可替换。",
+    "source": "src/west/otomo-hanagyoyo.svg",
+    "black": "09-九州/大友家/otomo-hanagyoyo.black.png",
+    "white": "09-九州/大友家/otomo-hanagyoyo.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "09-九州/大友家/otomo-hanagyoyo.color.png",
+    "atlasRect": [
+      256,
+      1792,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "otomo-gyoyo",
+    "clan": "大友",
+    "region": "九州",
+    "province": "丰后",
+    "name": "抱き杏葉",
+    "zh": "抱杏叶",
+    "kind": "variant",
+    "note": "丰后大友氏及同族的杏叶纹。与花杏叶相比，本式省去花蕊，保留层叠相抱的轮廓。",
+    "sources": [
+      "https://irohakamon.com/kamon/gyouyou/dakigyouyou.html",
+      "https://commons.wikimedia.org/wiki/File:Japanese_Crest_daki_Gyouyou.svg"
+    ],
+    "credit": "原创几何重绘",
+    "ink": "#ebc983",
+    "field": "#295151",
+    "colorNote": "游戏配色。未指定固定旗色，底色与纹色均可替换。",
+    "source": "src/west/otomo-gyoyo.svg",
+    "black": "09-九州/大友家/otomo-gyoyo.black.png",
+    "white": "09-九州/大友家/otomo-gyoyo.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "09-九州/大友家/otomo-gyoyo.color.png",
+    "atlasRect": [
+      512,
+      1792,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "ryuzoji-hiashi",
+    "clan": "龙造寺",
+    "region": "九州",
+    "province": "肥前",
+    "name": "変り十二日足",
+    "zh": "变式十二日足",
+    "kind": "main",
+    "note": "龙造寺隆信所用的日足纹。日轮外围有十二道光芒，两两成组。",
+    "sources": [
+      "https://irohakamon.com/kamon/hi/kawarijuunihiashi.html"
+    ],
+    "credit": "原创几何重绘",
+    "ink": "#ebc983",
+    "field": "#513d29",
+    "colorNote": "游戏配色。未指定固定旗色，底色与纹色均可替换。",
+    "source": "src/west/ryuzoji-hiashi.svg",
+    "black": "09-九州/龙造寺家/ryuzoji-hiashi.black.png",
+    "white": "09-九州/龙造寺家/ryuzoji-hiashi.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "09-九州/龙造寺家/ryuzoji-hiashi.color.png",
+    "atlasRect": [
+      768,
+      1792,
+      256,
+      256
+    ]
+  },
+  {
+    "id": "kato-janome",
+    "clan": "加藤",
+    "region": "九州",
+    "province": "肥后",
+    "name": "蛇の目",
+    "zh": "蛇目",
+    "kind": "main",
+    "note": "以加藤清正知名的厚环纹。形制源于收纳备用弓弦的弦卷。",
+    "sources": [
+      "https://irohakamon.com/kamon/janome/janome.html"
+    ],
+    "credit": "原创几何重绘",
+    "ink": "#faf3df",
+    "field": "#252527",
+    "colorNote": "游戏配色。未指定固定旗色，底色与纹色均可替换。",
+    "source": "src/west/kato-janome.svg",
+    "black": "09-九州/加藤家/kato-janome.black.png",
+    "white": "09-九州/加藤家/kato-janome.white.png",
+    "colorSize": [
+      1024,
+      1024
+    ],
+    "color": "09-九州/加藤家/kato-janome.color.png",
+    "atlasRect": [
+      1024,
+      1792,
+      256,
+      256
+    ]
+  }
+]

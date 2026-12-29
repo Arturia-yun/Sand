@@ -1,0 +1,186 @@
+{
+  "date-tatemitsubiki": {
+    "clan": "伊达",
+    "region": "东北",
+    "province": "陆奥",
+    "name": "丸に竪三引両",
+    "zh": "圆轮竖三引两",
+    "kind": "main",
+    "note": "伊达家早期定纹，家传称由二引两幕纹演变而来。此版的三道竖引与圆轮相接。",
+    "sources": [
+      "https://www.datemasamune.com/history/family_crest.htm",
+      "https://lib-www.smt.city.sendai.jp/wysiwyg/file/download/1/556#page=3"
+    ],
+    "credit": "原创几何重绘"
+  },
+  "date-kuyo": {
+    "clan": "伊达",
+    "region": "东北",
+    "province": "陆奥",
+    "name": "九曜",
+    "zh": "九曜",
+    "kind": "variant",
+    "note": "中央一星，周围八星。伊达家传称政宗向细川家求得此纹。",
+    "sources": [
+      "https://www.datemasamune.com/history/family_crest.htm"
+    ],
+    "credit": "原创几何重绘"
+  },
+  "mogami-futatsubiki": {
+    "clan": "最上",
+    "region": "东北",
+    "province": "出羽",
+    "name": "丸に二つ引両",
+    "zh": "圆轮二引两",
+    "kind": "main",
+    "note": "最上氏出自足利一族。最上义光历史馆将圆内两道横引列作最上家的代表纹。",
+    "sources": [
+      "https://samidare.jp/~lavo/yoshiaki/note.php?lid=527604&p=log"
+    ],
+    "credit": "原创几何重绘"
+  },
+  "hojo-mitsuuroko": {
+    "clan": "后北条",
+    "region": "关东",
+    "province": "相模",
+    "name": "三つ鱗（北条鱗）",
+    "zh": "三鳞",
+    "kind": "main",
+    "note": "小田原后北条氏的三鳞纹，采用略扁的等腰三角。小田原市所引《北条五代记》记载氏康曾用三鳞大方旗。",
+    "sources": [
+      "https://www.city.odawara.kanagawa.jp/kanko/hojo/p17445.html"
+    ],
+    "credit": "原创几何重绘"
+  },
+  "chiba-tsukiboshi": {
+    "clan": "千叶",
+    "region": "关东",
+    "province": "下总",
+    "name": "月星",
+    "zh": "月星",
+    "kind": "main",
+    "note": "新月中置一星。千叶一族信奉将北极星与北斗七星神格化的妙见菩萨，家纹由此取象。",
+    "sources": [
+      "https://www.city.chiba.jp/chiba-shi/about/qa.html"
+    ],
+    "credit": "原创几何重绘"
+  },
+  "chiba-tsuki-kuyo": {
+    "clan": "千叶",
+    "region": "关东",
+    "province": "下总",
+    "name": "九曜（中央に三日月）",
+    "zh": "月心九曜",
+    "kind": "variant",
+    "note": "千叶市列举的九曜变体，以一弯新月代替中心星，周围仍有八星。",
+    "sources": [
+      "https://www.city.chiba.jp/chiba-shi/about/qa.html"
+    ],
+    "credit": "原创几何重绘"
+  },
+  "satake-ogitsukimaru": {
+    "clan": "佐竹",
+    "region": "关东",
+    "province": "常陆",
+    "name": "五本骨扇に月丸",
+    "zh": "五骨扇月丸",
+    "kind": "main",
+    "note": "佐竹氏在战国时期据有常陆。日立市记载佐竹扇为黑扇上饰圆日，此处采用秋田市介绍的本阵旗配色。",
+    "sources": [
+      "https://www.city.hitachi.lg.jp/_res/projects/default_project/_page_/001/005/239/00bunkazaihozonkatsuyo.pdf#page=70",
+      "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/047/746/20251003spread.new.pdf#page=3"
+    ],
+    "credit": "原创几何重绘",
+    "ink": "#DBB564",
+    "field": "#1D2C49",
+    "colorNote": "秋田市所载佐竹本阵大旗为绀地金箔纹，色值为近似值。"
+  },
+  "utsunomiya-hidari-mitsudomoe": {
+    "clan": "宇都宫",
+    "region": "关东",
+    "province": "下野",
+    "name": "左三つ巴",
+    "zh": "左三巴",
+    "kind": "main",
+    "note": "栃木县立博物馆藏宇都宫氏军旗带有左三巴纹，曾用于天文十八年（1549）早乙女坂之战。此处按传统三巴结构重绘。",
+    "sources": [
+      "https://www.digitalmuseum.pref.tochigi.lg.jp/museweb/detail?cls=collect3b&pkey=%E6%96%87%E8%B3%87-000105"
+    ],
+    "credit": "原创几何重绘"
+  },
+  "nanbu-hanabishi": {
+    "clan": "南部",
+    "region": "东北",
+    "province": "陆奥",
+    "name": "花菱",
+    "zh": "花菱",
+    "kind": "variant",
+    "note": "南部町将花菱与割菱、九曜等列为南部氏的其他定纹。此版按花菱通式绘制，具体使用年代待考。",
+    "sources": [
+      "https://www.town.aomori-nanbu.lg.jp/page/1709.html"
+    ],
+    "credit": "原创几何重绘"
+  },
+  "nanbu-mukaizuru": {
+    "clan": "南部",
+    "region": "东北",
+    "province": "陆奥",
+    "name": "向鶴（南部鶴）",
+    "zh": "南部对鹤",
+    "kind": "main",
+    "note": "胸配九曜的双鹤。采用南部町所述早期外七、中五、内三枚羽的排列，江户后期羽数另有增加。",
+    "sources": [
+      "https://www.town.aomori-nanbu.lg.jp/page/1709.html"
+    ],
+    "credit": "原创几何重绘"
+  },
+  "mogami-sasa": {
+    "clan": "最上",
+    "region": "东北",
+    "province": "出羽",
+    "name": "丸竹に雀（最上笹）",
+    "zh": "最上竹雀",
+    "kind": "variant",
+    "note": "最上义光历史馆记载，最上笹从竹环内侧三处各生三叶，双雀一张喙、一闭喙。此处专按最上家的结构绘制。",
+    "sources": [
+      "https://samidare.jp/~lavo/yoshiaki/note.php?lid=527604&p=log"
+    ],
+    "credit": "原创几何重绘"
+  },
+  "date-tatemitsubiki-toshu": {
+    "clan": "伊达",
+    "region": "东北",
+    "province": "陆奥",
+    "name": "竪三引両（当主用）",
+    "zh": "竖三引两·家主用",
+    "kind": "variant",
+    "note": "据仙台市图书馆所载的家纹规制，家主所用的三道竖引与圆轮之间留有空隙。此记述未注明规制定于何时。",
+    "sources": [
+      "https://lib-www.smt.city.sendai.jp/wysiwyg/file/download/1/556#page=3"
+    ],
+    "credit": "原创几何重绘"
+  },
+  "satake-seiki": {
+    "clan": "佐竹",
+    "region": "关东",
+    "province": "常陆",
+    "name": "旌旗（五本骨扇に月丸）",
+    "zh": "佐竹本阵九扇旗",
+    "kind": "banner",
+    "note": "参照秋田市佐竹史料馆介绍的本阵大旗，每组三扇，上一下二，纵列三组。旗幅比例按图估算，所据介绍未标这面传世旗的制成年代。",
+    "sources": [
+      "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/047/746/20251003spread.new.pdf#page=3"
+    ],
+    "credit": "原创几何重绘",
+    "ink": "#DBB564",
+    "field": "#1D2C49",
+    "colorNote": "秋田市所载佐竹本阵大旗为绀地金箔纹，色值为近似值。",
+    "ratio": 4.1,
+    "placement": [
+      0.5,
+      0.441,
+      0.947,
+      0.714
+    ]
+  }
+}

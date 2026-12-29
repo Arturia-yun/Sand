@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-512 -512 1024 1024" width="1024" height="1024" fill="#000">
+  <circle cx="0" cy="0" r="46"/>
+<g transform="rotate(60)">
+  <path fill-rule="evenodd" d="M0 -316 C62 -495 275 -460 301 -339 C321 -227 168 -169 36 -55 Q0 -77 -36 -55 C-168 -169 -321 -227 -301 -339 C-275 -460 -62 -495 0 -316Z"/>
+</g>
+<g transform="rotate(180)">
+  <path fill-rule="evenodd" d="M0 -316 C62 -495 275 -460 301 -339 C321 -227 168 -169 36 -55 Q0 -77 -36 -55 C-168 -169 -321 -227 -301 -339 C-275 -460 -62 -495 0 -316Z"/>
+</g>
+<g transform="rotate(300)">
+  <path fill-rule="evenodd" d="M0 -316 C62 -495 275 -460 301 -339 C321 -227 168 -169 36 -55 Q0 -77 -36 -55 C-168 -169 -321 -227 -301 -339 C-275 -460 -62 -495 0 -316Z"/>
+</g>
+<g transform="rotate(0)">
+  <path fill-rule="evenodd" d="M0 -497 L50 -348 11 -72 Q0 -75 -11 -72 L-50 -348Z"/>
+</g>
+<g transform="rotate(120)">
+  <path fill-rule="evenodd" d="M0 -497 L50 -348 11 -72 Q0 -75 -11 -72 L-50 -348Z"/>
+</g>
+<g transform="rotate(240)">
+  <path fill-rule="evenodd" d="M0 -497 L50 -348 11 -72 Q0 -75 -11 -72 L-50 -348Z"/>
+</g>
+</svg>

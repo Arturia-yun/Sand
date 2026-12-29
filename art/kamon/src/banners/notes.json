@@ -1,0 +1,93 @@
+{
+  "uesugi-bi": {
+    "name": "毘沙門天の旗（毘）",
+    "note": "上杉谦信取毘沙门天的首字作本阵军旗，白地墨书。按日本国立历史民俗博物馆调查记录的旗幅 112 × 230 厘米和字幅 97 × 132 厘米重绘，保留楷书结构。",
+    "sources": [
+      "https://khirin.rekihaku.ac.jp/pid/nmjh_rekimin_h/10647084.html",
+      "https://joetsukankonavi.jp/spot/theme.php?id=1"
+    ],
+    "ink": "#201f1b",
+    "field": "#f7f3e8",
+    "ratio": 2.053571,
+    "placement": [
+      0.5,
+      0.39,
+      0.866071,
+      0.573913
+    ],
+    "clan": "上杉",
+    "province": "越后",
+    "region": "北陆",
+    "zh": "毘沙门天旗",
+    "kind": "banner",
+    "credit": "参照旗印资料独立重绘",
+    "colorNote": "按白地墨书复原。色值及落笔位置为近似值。"
+  },
+  "uesugi-ryu": {
+    "name": "懸り乱れ龍の旗",
+    "note": "上杉家相传在总攻时于本阵竖起的草书「龍」字旗。按日本国立历史民俗博物馆调查记录的旗幅 148 × 180 厘米和字幅 128 × 124 厘米重绘，笔画为游戏版演绎。",
+    "sources": [
+      "https://khirin.rekihaku.ac.jp/en/pid/nmjh_rekimin_h/10647085.html",
+      "https://joetsukankonavi.jp/spot/theme.php?id=1"
+    ],
+    "ink": "#201f1b",
+    "field": "#f7f3e8",
+    "ratio": 1.216216,
+    "placement": [
+      0.5,
+      0.48,
+      0.864865,
+      0.688889
+    ],
+    "clan": "上杉",
+    "province": "越后",
+    "region": "北陆",
+    "zh": "悬乱龙旗",
+    "kind": "banner",
+    "credit": "参照旗印资料独立重绘",
+    "colorNote": "按白地墨书复原。色值及落笔位置为近似值。"
+  },
+  "takeda-mukade": {
+    "name": "百足の旗（使番）",
+    "note": "武田家使番传令时背负的旗指物。百足纹有多种画法。《历史群像》据《甲阳军鉴》复原了金、银两种纹色和无横杆的旗式。这里参照复原例选用朱地，蜈蚣轮廓与旗幅比例为游戏重绘。",
+    "sources": [
+      "https://rekigun.net/original/photo/art/index.html",
+      "https://rekigun.net/original/photo/art/img/s-0501_0489.jpg"
+    ],
+    "ink": "#f4d17b",
+    "field": "#ae2825",
+    "ratio": 3.8,
+    "placement": [
+      0.5,
+      0.428,
+      0.9,
+      0.8
+    ],
+    "clan": "武田",
+    "province": "甲斐",
+    "region": "甲信",
+    "zh": "百足旗",
+    "kind": "banner",
+    "credit": "参照旗印资料独立重绘",
+    "colorNote": "按复原例取朱地金纹，另附银纹。",
+    "silverInk": "#e6e2d6"
+  },
+  "takeda-furinkazan": {
+    "zh": "风林火山旗",
+    "name": "孫子の旗（風林火山）",
+    "region": "甲信",
+    "clan": "武田",
+    "province": "甲斐",
+    "kind": "banner",
+    "ink": "#d9ae60",
+    "field": "#182231",
+    "note": "原有行军棋子的孙子旗。两列各七字，先右后左读作「疾如風徐如林侵」「掠如火不動如山」。保留布纹和原位置，透明版只取笔画。",
+    "colorNote": "沿用项目现有的绀绢金泥配色及完整旗面。",
+    "sources": [
+      "https://www.pref.yamanashi.jp/bunka/bunkazaihogo/bunkazai_data/yamanashinobunkazai_rc0003.html",
+      "https://www.npmh.net/exhibition/2022/11/09/b3c5aacea6fb80515d42499111d3ca8c.pdf#page=1"
+    ],
+    "credit": "沿用项目 art/models/markers/takeda-furinkazan 的旗面和字模。",
+    "ratio": 3.828125
+  }
+}

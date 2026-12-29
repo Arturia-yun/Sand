@@ -1,0 +1,221 @@
+{
+  "mori-hissei": {
+    "clan": "毛利",
+    "region": "中国地方",
+    "province": "安艺",
+    "name": "筆勢一文字三星",
+    "zh": "笔势一文字三星",
+    "kind": "main",
+    "note": "毛利元就、辉元使用的一文字三星。上方的一字带笔锋，三颗星以实圆排成品字。两种一字的用途到江户时期才逐渐固定。",
+    "sources": [
+      "https://archives.pref.yamaguchi.lg.jp/user_data/upload/File/archivesexhibition/AW14%20jouhoutokiroku/003katsuyo%281%29.pdf#page=3",
+      "https://irohakamon.com/kamon/hoshi/ichimojimitsuboshi.html"
+    ],
+    "credit": "原创几何重绘"
+  },
+  "mori-kiri": {
+    "clan": "毛利",
+    "region": "中国地方",
+    "province": "安艺",
+    "name": "切一文字三星",
+    "zh": "切一文字三星",
+    "kind": "variant",
+    "note": "一字改为两端平切的长条。毛利家文书称旧时旗、幕均有使用，1801 年萩藩将此式列作替纹。",
+    "sources": [
+      "https://archives.pref.yamaguchi.lg.jp/user_data/upload/File/archivesexhibition/AW14%20jouhoutokiroku/003katsuyo%281%29.pdf#page=3",
+      "https://irohakamon.com/kamon/hoshi/ichimojimitsuboshi.html"
+    ],
+    "credit": "原创几何重绘",
+    "field": "#A43227",
+    "ink": "#FFF8E6",
+    "colorNote": "红底白纹参考毛利家《御武具覚書》的御圆居图，属后世画录配色。"
+  },
+  "amago-hirayotsume": {
+    "clan": "尼子",
+    "region": "中国地方",
+    "province": "出云",
+    "name": "平四つ目",
+    "zh": "平四目结",
+    "kind": "main",
+    "note": "尼子经久所用的目结纹。四个带方孔的小方块平排，来源于扎染的目结图样。",
+    "sources": [
+      "https://irohakamon.com/kamon/meyui/hirayotsume.html"
+    ],
+    "credit": "原创几何重绘"
+  },
+  "ouchi-hishi": {
+    "clan": "大内",
+    "region": "中国地方",
+    "province": "周防",
+    "name": "大内菱",
+    "zh": "大内菱",
+    "kind": "main",
+    "note": "周防大内氏的花菱。外沿带阶状菱饰，内有四片花瓣。毛利家传下的室町时代大内漆碗也饰有此纹。",
+    "sources": [
+      "https://irohakamon.com/kamon/hishi/oouchihishi.html",
+      "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/detail.asp?mid=90033&pid=gs_4_o_n"
+    ],
+    "credit": "原创几何重绘",
+    "field": "#8E271E",
+    "ink": "#EFC66F",
+    "colorNote": "取自大内漆器的深朱漆地与金箔，作为工艺配色示例。"
+  },
+  "ukita-kenkatabami": {
+    "clan": "宇喜多",
+    "region": "中国地方",
+    "province": "备前",
+    "name": "剣片喰",
+    "zh": "剑酢浆草",
+    "kind": "main",
+    "note": "宇喜多直家、秀家的家纹之一。三枚心形叶片的空隙各伸出一支剑尖。",
+    "sources": [
+      "https://irohakamon.com/kamon/katabami/kenkatabami.html"
+    ],
+    "credit": "原创几何重绘"
+  },
+  "chosokabe-nanatsukatabami": {
+    "clan": "长宗我部",
+    "region": "四国",
+    "province": "土佐",
+    "name": "丸に七つ割り片喰",
+    "zh": "丸内七酢浆草",
+    "kind": "main",
+    "note": "长宗我部元亲的代表纹。在圆轮中用六组三叶纹环绕中央一组，共七组。",
+    "sources": [
+      "https://irohakamon.com/kamon/katabami/maruninanatsukatabami.html"
+    ],
+    "credit": "原创几何重绘"
+  },
+  "chosokabe-katabami": {
+    "clan": "长宗我部",
+    "region": "四国",
+    "province": "土佐",
+    "name": "片喰",
+    "zh": "酢浆草",
+    "kind": "variant",
+    "note": "家纹资料也将不带外轮的单组片喰列于元亲名下。单组形式用于小尺寸棋子辨识度更高。",
+    "sources": [
+      "https://irohakamon.com/kamon/katabami/katabami.html"
+    ],
+    "credit": "原创几何重绘"
+  },
+  "murakami-marujo": {
+    "clan": "能岛村上",
+    "region": "四国",
+    "province": "伊予",
+    "name": "丸に上文字",
+    "zh": "丸内上字",
+    "kind": "main",
+    "note": "濑户内海村上氏的上字纹有多种写法。这款为带外轮的形式，与通行船旗上的墨书有别。",
+    "sources": [
+      "https://irohakamon.com/kamon/ji/maruniuemoji.html"
+    ],
+    "credit": "原创几何重绘"
+  },
+  "murakami-kasho": {
+    "clan": "能岛村上",
+    "region": "四国",
+    "province": "伊予",
+    "name": "過所船旗・上文字",
+    "zh": "海上通行旗·上字",
+    "kind": "banner",
+    "note": "1581 年村上武吉发给严岛神社祝师氏的海上通行凭证。保留中央上字的弯钩形点画，省略两侧受领人、日期与花押。",
+    "sources": [
+      "https://archives.pref.yamaguchi.lg.jp/user_data/upload/File/umi1.pdf",
+      "https://online.bunka.go.jp/heritages/detail/417392/1"
+    ],
+    "credit": "原创几何重绘",
+    "ratio": 1.18973,
+    "placement": [
+      0.517,
+      0.506,
+      0.701,
+      0.475
+    ],
+    "field": "#E7C895",
+    "ink": "#30261D",
+    "colorNote": "旗面按山口县文书馆实测图的 533 × 448 毫米取比例，文化厅另录为 534 × 421 毫米。绢地与墨色取近似值。"
+  },
+  "shimazu-maruju": {
+    "clan": "岛津",
+    "region": "九州",
+    "province": "萨摩",
+    "name": "丸十紋",
+    "zh": "丸十",
+    "kind": "main",
+    "note": "尚古集成馆指出，十字外加圆轮的样式出现于战国末期。",
+    "sources": [
+      "https://www.shuseikan.jp/himotoku-shimadzu-shuseikan/"
+    ],
+    "credit": "原创几何重绘"
+  },
+  "shimazu-ju": {
+    "clan": "岛津",
+    "region": "九州",
+    "province": "萨摩",
+    "name": "十文字",
+    "zh": "十文字",
+    "kind": "variant",
+    "note": "无外轮的十字是岛津氏较早使用的形制。尚古集成馆亦提及沙勿略信中所记的白十字。",
+    "sources": [
+      "https://www.shuseikan.jp/himotoku-shimadzu-shuseikan/"
+    ],
+    "credit": "原创几何重绘",
+    "ink": "#FFF9E9",
+    "field": "#253346",
+    "colorNote": "白十字有文字记载，深蓝底用于展示对比。"
+  },
+  "kato-janome": {
+    "clan": "加藤",
+    "region": "九州",
+    "province": "肥后",
+    "name": "蛇の目",
+    "zh": "蛇目",
+    "kind": "main",
+    "note": "以加藤清正知名的厚环纹。形制源于收纳备用弓弦的弦卷。",
+    "sources": [
+      "https://irohakamon.com/kamon/janome/janome.html"
+    ],
+    "credit": "原创几何重绘"
+  },
+  "ryuzoji-hiashi": {
+    "clan": "龙造寺",
+    "region": "九州",
+    "province": "肥前",
+    "name": "変り十二日足",
+    "zh": "变式十二日足",
+    "kind": "main",
+    "note": "龙造寺隆信所用的日足纹。日轮外围有十二道光芒，两两成组。",
+    "sources": [
+      "https://irohakamon.com/kamon/hi/kawarijuunihiashi.html"
+    ],
+    "credit": "原创几何重绘"
+  },
+  "otomo-hanagyoyo": {
+    "clan": "大友",
+    "region": "九州",
+    "province": "丰后",
+    "name": "抱き花杏葉",
+    "zh": "抱花杏叶",
+    "kind": "main",
+    "note": "大友宗麟所用的花杏叶纹。左右相对的纹样源于马具饰片，中央留出花蕊状细线。",
+    "sources": [
+      "https://irohakamon.com/kamon/gyouyou/dakihanagyouyou.html"
+    ],
+    "credit": "原创几何重绘"
+  },
+  "otomo-gyoyo": {
+    "clan": "大友",
+    "region": "九州",
+    "province": "丰后",
+    "name": "抱き杏葉",
+    "zh": "抱杏叶",
+    "kind": "variant",
+    "note": "丰后大友氏及同族的杏叶纹。与花杏叶相比，本式省去花蕊，保留层叠相抱的轮廓。",
+    "sources": [
+      "https://irohakamon.com/kamon/gyouyou/dakigyouyou.html",
+      "https://commons.wikimedia.org/wiki/File:Japanese_Crest_daki_Gyouyou.svg"
+    ],
+    "credit": "原创几何重绘"
+  }
+}

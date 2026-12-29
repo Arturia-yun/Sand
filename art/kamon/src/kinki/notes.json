@@ -1,0 +1,158 @@
+{
+  "akechi-mizuiro-kikyo": {
+    "clan": "明智",
+    "province": "丹波",
+    "name": "水色桔梗",
+    "zh": "水色桔梗",
+    "kind": "main",
+    "note": "明智光秀的代表纹样。五瓣桔梗配剑形花蕊，按其丹波领地归档。",
+    "sources": [
+      "https://irohakamon.com/sengoku/kamon_akechimitsuhide.html",
+      "https://irohakamon.com/kamon/kikyou/mizuirokikyou.html"
+    ],
+    "credit": "原创几何重绘",
+    "region": "近畿",
+    "field": "#74bcd3",
+    "ink": "#fffdf4",
+    "colorNote": "取传统水色地白花样式，水色深浅为美术选色。"
+  },
+  "akechi-kage-kikyo": {
+    "clan": "明智",
+    "province": "丹波",
+    "name": "蔭桔梗",
+    "zh": "阴桔梗",
+    "kind": "variant",
+    "note": "部分系谱把轮廓式桔梗列为明智家纹。花瓣内镂空，另留五枚细蕊。",
+    "sources": [
+      "https://irohakamon.com/sengoku/kamon_akechimitsuhide.html",
+      "https://irohakamon.com/kamon/kikyou/kagekikyou.html"
+    ],
+    "credit": "原创几何重绘",
+    "region": "近畿"
+  },
+  "azai-mitsu-kikko": {
+    "clan": "浅井",
+    "province": "近江",
+    "name": "三つ盛り亀甲に花菱",
+    "zh": "三盛龟甲花菱",
+    "kind": "main",
+    "note": "浅井长政肖像所见的三盛式。上层一枚龟甲，下层两枚，各置四瓣花菱。",
+    "sources": [
+      "https://irohakamon.com/sengoku/kamon_azainagamasa.html",
+      "https://www.kizuya.jp/azai.html"
+    ],
+    "credit": "原创几何重绘",
+    "region": "近畿"
+  },
+  "azai-igeta": {
+    "clan": "浅井",
+    "province": "近江",
+    "name": "井桁",
+    "zh": "井桁",
+    "kind": "variant",
+    "note": "井栏样的古纹，见于浅井久政肖像，亦与浅井家菩提寺德胜寺有关。",
+    "sources": [
+      "https://irohakamon.com/sengoku/kamon_azainagamasa.html",
+      "https://www.kizuya.jp/azai.html"
+    ],
+    "credit": "原创几何重绘",
+    "region": "近畿"
+  },
+  "ashikaga-futatsuhiki": {
+    "clan": "足利",
+    "province": "山城",
+    "name": "足利二つ引き",
+    "zh": "足利二引两",
+    "kind": "main",
+    "note": "室町将军家常用的二引两式，以足利义昭在京都活动时期归档。两道横带留空。",
+    "sources": [
+      "https://irohakamon.com/sengoku/kamon_ashikagayoshiaki.html",
+      "https://irohakamon.com/kamon/hikiryou/ashikagafutatsuhiki.html"
+    ],
+    "credit": "原创几何重绘",
+    "region": "近畿"
+  },
+  "rokkaku-yotsume": {
+    "clan": "六角",
+    "province": "近江",
+    "name": "隅立て四つ目結",
+    "zh": "隅立四目结",
+    "kind": "main",
+    "note": "近江佐佐木氏一系所传的目结纹。四枚方目倾斜排列，和正放的平四目相区别。",
+    "sources": [
+      "https://www.pref.shiga.lg.jp/sd00/2592.html",
+      "https://hakko-daiodo.com/kamon-c/cate0/yotsume/yotsume3.html"
+    ],
+    "credit": "原创几何重绘",
+    "region": "近畿"
+  },
+  "ishida-mitsuboshi": {
+    "clan": "石田",
+    "province": "近江",
+    "name": "丸に三つ星",
+    "zh": "丸中三星",
+    "kind": "main",
+    "note": "传为石田三成所用的甲胄和旗印有此纹。石田家同时流传数种纹样，本项作为家纹代表收录。",
+    "sources": [
+      "https://irohakamon.com/sengoku/kamon_ishidamitsunari.html",
+      "https://irohakamon.com/kamon/hoshi/marunimitsuboshi.html"
+    ],
+    "credit": "原创几何重绘",
+    "region": "近畿"
+  },
+  "ishida-daiichi": {
+    "clan": "石田",
+    "province": "近江",
+    "name": "大一大万大吉",
+    "zh": "大一大万大吉旗",
+    "kind": "banner",
+    "note": "石田三成的文字旗印。上方「大一」横贯两列，下方左列书「大万」，右列书「大吉」。后世屏风及传说另有不同式样。",
+    "sources": [
+      "https://irohakamon.com/sengoku/kamon_ishidamitsunari.html",
+      "https://hikone-castle-museum.jp/collection/6645.html"
+    ],
+    "credit": "原创几何重绘",
+    "region": "近畿",
+    "field": "#f9f6e9",
+    "ink": "#191c24",
+    "colorNote": "据通行白地墨字式样配色，字形、比例与位置为美术重绘。",
+    "ratio": 3.25,
+    "placement": [
+      0.5,
+      0.215,
+      0.78,
+      0.325
+    ]
+  },
+  "toyotomi-goshichi-kiri": {
+    "clan": "丰臣",
+    "province": "摄津",
+    "name": "五七桐",
+    "zh": "五七桐",
+    "kind": "main",
+    "note": "三束桐花依次为五、七、五朵。大阪市收录的丰臣时期金箔方形饰瓦上也有这种纹样。",
+    "sources": [
+      "https://www.city.osaka.lg.jp/kyoiku/cmsfiles/contents/0000673/673855/13.pdf#page=1",
+      "https://irohakamon.com/sengoku/kamon_toyotomihideyoshi.html"
+    ],
+    "credit": "原创几何重绘",
+    "region": "近畿",
+    "ink": "#eabd59",
+    "field": "#27262a",
+    "colorNote": "借鉴丰臣时期瓦饰的贴金与深色陶胎，非军旗定色。"
+  },
+  "toyotomi-maru-gosan": {
+    "clan": "丰臣",
+    "province": "摄津",
+    "name": "丸に五三桐",
+    "zh": "丸中五三桐",
+    "kind": "variant",
+    "note": "与秀吉早期经历相关的桐纹式样，花序由左至右为三、五、三朵，外围一圈。",
+    "sources": [
+      "https://irohakamon.com/sengoku/kamon_toyotomihideyoshi.html",
+      "https://irohakamon.com/kamon/kiri/marunigosankiri.html"
+    ],
+    "credit": "原创几何重绘",
+    "region": "近畿"
+  }
+}

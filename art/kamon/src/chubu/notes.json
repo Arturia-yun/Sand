@@ -1,0 +1,341 @@
+{
+  "takeda-hishi": {
+    "clan": "武田",
+    "region": "甲信",
+    "province": "甲斐",
+    "zh": "武田菱",
+    "name": "武田菱（割り菱）",
+    "kind": "main",
+    "note": "甲斐武田氏代表纹。四枚菱形之间留细隙，便于在小旗上读出分割。",
+    "sources": [
+      "https://irohakamon.com/sengoku/kamon_takedashingen.html",
+      "https://ja.wikipedia.org/wiki/武田氏#家紋"
+    ],
+    "credit": "传统纹样独立重绘"
+  },
+  "takeda-hana": {
+    "clan": "武田",
+    "region": "甲信",
+    "province": "甲斐",
+    "zh": "花菱",
+    "name": "花菱",
+    "kind": "variant",
+    "note": "四瓣作菱形排列。与直边的割菱可分作不同部队标志。",
+    "sources": [
+      "https://www.city.numazu.shizuoka.jp/kurashi/shisetsu/rekishiminzoku/dayori/pdf/248.pdf#page=1",
+      "https://ja.wikipedia.org/wiki/武田氏#家紋"
+    ],
+    "credit": "传统纹样独立重绘",
+    "ink": "#221e1c",
+    "field": "#f7f3e7",
+    "colorNote": "据《武田家旗指物图》中白地黑花菱的记录配色。"
+  },
+  "takeda-matsukawa": {
+    "clan": "武田",
+    "region": "甲信",
+    "province": "甲斐",
+    "zh": "松皮菱",
+    "name": "松皮菱",
+    "kind": "variant",
+    "note": "与武田氏有关的菱纹变体，上下各加一层较小的菱角。",
+    "sources": [
+      "https://irohakamon.com/sengoku/kamon_takedashingen.html",
+      "https://ja.wikipedia.org/wiki/武田氏#家紋"
+    ],
+    "credit": "传统纹样独立重绘"
+  },
+  "takeda-uma": {
+    "clan": "武田",
+    "region": "甲信",
+    "province": "甲斐",
+    "zh": "三段花菱大马印",
+    "name": "赤地金三段花菱大馬印",
+    "kind": "banner",
+    "note": "《武田家旗指物图》中的总大将标志。三枚花菱纵向排列，旗宽二尺、高九尺。",
+    "sources": [
+      "https://www.city.numazu.shizuoka.jp/kurashi/shisetsu/rekishiminzoku/dayori/pdf/248.pdf#page=1"
+    ],
+    "credit": "传统纹样独立重绘",
+    "ratio": 4.5,
+    "placement": [
+      0.5,
+      0.43,
+      0.83,
+      0.79
+    ],
+    "field": "#a32121",
+    "ink": "#ecc269",
+    "colorNote": "据沼津市历史民俗资料馆记载用赤地金花菱，间距与色值为复原。"
+  },
+  "sanada-rokumonsen": {
+    "clan": "真田",
+    "region": "甲信",
+    "province": "信浓",
+    "zh": "六连钱",
+    "name": "六連銭（六文銭）",
+    "kind": "main",
+    "note": "六枚方孔钱排成两行，俗称六文钱。真田家曾以此作战场旗印。",
+    "sources": [
+      "https://www.sanadahoumotsukan.com/en/event-info.php?n=173",
+      "https://www.city.ueda.nagano.jp/uploaded/attachment/12750.pdf",
+      "https://rekigun.net/original/photo/art/index.html"
+    ],
+    "credit": "传统纹样独立重绘",
+    "field": "#191b1d",
+    "ink": "#f6f1e5",
+    "colorNote": "采用《历史群像》复原的黑地白六连钱配色。"
+  },
+  "sanada-suhama": {
+    "clan": "真田",
+    "region": "甲信",
+    "province": "信浓",
+    "zh": "洲滨",
+    "name": "洲浜",
+    "kind": "variant",
+    "note": "又写作州浜。三段圆弧连成洲渚，真田家的替纹之一。",
+    "sources": [
+      "https://www.sanadahoumotsukan.com/en/event-info.php?n=173",
+      "https://www.city.ueda.nagano.jp/uploaded/attachment/12750.pdf"
+    ],
+    "credit": "传统纹样独立重绘"
+  },
+  "sanada-karigane": {
+    "clan": "真田",
+    "region": "甲信",
+    "province": "信浓",
+    "zh": "结雁金",
+    "name": "結び雁金",
+    "kind": "variant",
+    "note": "鸟身回绕成结，真田家曾在日常器物上使用。",
+    "sources": [
+      "https://www.sanadahoumotsukan.com/en/event-info.php?n=173",
+      "https://www.city.ueda.nagano.jp/uploaded/attachment/12750.pdf"
+    ],
+    "credit": "传统纹样独立重绘"
+  },
+  "maeda-hoshi": {
+    "clan": "前田",
+    "region": "北陆",
+    "province": "加贺",
+    "zh": "星梅钵",
+    "name": "星梅鉢（無剣梅鉢）",
+    "kind": "variant",
+    "note": "七日市前田家所传的无剑梅钵。收录为后世分支形制，五瓣与花芯彼此分开。",
+    "sources": [
+      "https://www.city.toyama.toyama.jp/etc/muse/tayori/tayori07/tayori07.htm"
+    ],
+    "credit": "传统纹样独立重绘"
+  },
+  "maeda-kaga": {
+    "clan": "前田",
+    "region": "北陆",
+    "province": "加贺",
+    "zh": "加贺梅钵",
+    "name": "加賀梅鉢（幼剣梅鉢）",
+    "kind": "main",
+    "note": "加贺前田宗家的后世定式。保留短剑状花蕊，供与早期无剑式对照。",
+    "sources": [
+      "https://www.city.toyama.toyama.jp/etc/muse/tayori/tayori07/tayori07.htm"
+    ],
+    "credit": "传统纹样独立重绘"
+  },
+  "imagawa-hikiryo": {
+    "clan": "今川",
+    "region": "东海",
+    "province": "骏河",
+    "zh": "二引两",
+    "name": "二つ引両",
+    "kind": "main",
+    "note": "出自足利一门的引两纹，保留两道横引，采用无外轮的幕纹形式。",
+    "sources": [
+      "https://www.shizuoka-cb.com/wp-content/uploads/2021/03/putiryoko2020.pdf#page=20",
+      "https://ja.wikipedia.org/wiki/今川氏"
+    ],
+    "credit": "传统纹样独立重绘"
+  },
+  "imagawa-akatori": {
+    "clan": "今川",
+    "region": "东海",
+    "province": "骏河",
+    "zh": "今川赤鸟",
+    "name": "今川赤鳥",
+    "kind": "banner",
+    "note": "今川家的识别旗印。上方一孔，下部分作六条长羽。",
+    "sources": [
+      "https://www.shizuoka-cb.com/wp-content/uploads/2021/03/putiryoko2020.pdf#page=20",
+      "https://ja.wikipedia.org/wiki/今川氏"
+    ],
+    "credit": "传统纹样独立重绘",
+    "ratio": 2.65,
+    "placement": [
+      0.5,
+      0.254,
+      0.8,
+      0.38
+    ],
+    "field": "#f2ead4",
+    "ink": "#b73325",
+    "colorNote": "赤鸟用朱红，白底及旗幅按游戏展示设定。"
+  },
+  "ii-igeta": {
+    "clan": "井伊",
+    "region": "东海",
+    "province": "远江",
+    "zh": "朱地金井桁旗",
+    "name": "朱地井桁紋旗印",
+    "kind": "banner",
+    "note": "井伊家副纹。彦根城博物馆藏旗传为关原之战所用，标示大将位置。",
+    "sources": [
+      "https://hikone-castle-museum.jp/topics/21549.html",
+      "https://www.city.hikone.lg.jp/shisei/koho/1/1_2/30242.html"
+    ],
+    "credit": "传统纹样独立重绘",
+    "ratio": 1.8289473684210527,
+    "placement": [
+      0.5,
+      0.43,
+      0.88,
+      0.51
+    ],
+    "ink": "#eec569",
+    "field": "#ae251e",
+    "colorNote": "参照彦根城博物馆藏朱地井桁纹旗印的金纹与旗幅，按正立井字重绘。"
+  },
+  "oda-mokko": {
+    "clan": "织田",
+    "region": "东海",
+    "province": "尾张",
+    "zh": "织田木瓜",
+    "name": "織田木瓜（五つ木瓜）",
+    "kind": "main",
+    "note": "五瓣外瓜围绕内层唐花。选取织田木瓜纹缝合旗的主纹，省略旗上其余装饰。",
+    "sources": [
+      "https://www.meihaku.jp/armor-basic/hatasashimono/",
+      "https://irohakamon.com/sengoku/kamon_odanobunaga.html"
+    ],
+    "credit": "传统纹样独立重绘",
+    "ink": "#223c5f",
+    "field": "#f4efdc",
+    "colorNote": "参照名古屋刀剑博物馆所述白地蓝纹旗。"
+  },
+  "oda-eiraku": {
+    "clan": "织田",
+    "region": "东海",
+    "province": "尾张",
+    "zh": "永乐通宝旗",
+    "name": "永楽通宝銭の旗",
+    "kind": "banner",
+    "note": "织田军的永乐钱旗印。钱文按上、下、右、左读作「永樂通寶」，方孔和文字均为独立绘制。",
+    "sources": [
+      "https://irohakamon.com/sengoku/kamon_odanobunaga.html",
+      "https://rekigun.net/original/photo/art/index.html",
+      "https://rekigun.net/original/photo/art/img/s-0501_0497.jpg"
+    ],
+    "credit": "传统纹样独立重绘",
+    "ratio": 1.945,
+    "placement": [
+      0.5,
+      0.26,
+      0.655,
+      0.37
+    ],
+    "ink": "#211e1a",
+    "field": "#e2c34a",
+    "colorNote": "参照《历史群像》的黄地黑钱纹旗，位置与旗幅为估算。"
+  },
+  "tokugawa-aoi": {
+    "clan": "德川",
+    "region": "东海",
+    "province": "三河",
+    "zh": "丸之三叶葵",
+    "name": "丸に三つ葉葵",
+    "kind": "main",
+    "note": "德川一门的三叶葵。叶柄、叶脉与外轮随时代和支系变化，此图采用常见构图并简化叶脉。",
+    "sources": [
+      "https://www.zojoji.or.jp/takara/event/aoinogomon.html",
+      "https://grant-kajima-fa.jp/ebook/contents/book_r028/pageindices/index456.html"
+    ],
+    "credit": "传统纹样独立重绘",
+    "field": "#1c354a",
+    "ink": "#f8f2de",
+    "colorNote": "参照相传家康所用小袖的绀地白纹，省去浅葱色细部。"
+  },
+  "ii-tachibana": {
+    "clan": "井伊",
+    "region": "东海",
+    "province": "远江",
+    "zh": "丸之橘",
+    "name": "丸に橘",
+    "kind": "main",
+    "note": "井伊家定纹。橘果连同五片叶置于圆轮中，作为与井桁旗相对的家纹。",
+    "sources": [
+      "https://hikone-castle-museum.jp/topics/21549.html",
+      "https://www.city.hikone.lg.jp/shisei/koho/1/1_2/30242.html"
+    ],
+    "credit": "传统纹样独立重绘"
+  },
+  "uesugi-sasa": {
+    "clan": "上杉",
+    "region": "北陆",
+    "province": "越后",
+    "zh": "上杉笹 · 竹雀",
+    "name": "上杉笹（竹に二羽飛び雀）",
+    "kind": "main",
+    "note": "两只展翅的雀相向，鸟喙一开一合，外围用竹节、竹叶围合成圆。羽纹按棋子尺寸简化。",
+    "sources": [
+      "https://www.pref.yamagata.jp/cgi-bin/yamagata-takara/?id=1438&m=detail",
+      "https://samidare.jp/u_jidaikan/lavo.php?ca=38&o=sd&p=list"
+    ],
+    "credit": "传统纹样独立重绘",
+    "ink": "#e6bb67",
+    "field": "#1c1d23",
+    "colorNote": "参照传为上杉景胜所用甲胄护膝的金莳绘竹雀，以墨色衬底。"
+  },
+  "uesugi-hinomaru": {
+    "clan": "上杉",
+    "region": "北陆",
+    "province": "越后",
+    "zh": "绀地日之丸旗",
+    "name": "紺地日の丸（天賜の御旗）",
+    "kind": "banner",
+    "note": "上杉家传来军旗，亦称天赐御旗。按记录的 69 × 310 厘米旗幅和 58.5 × 60 厘米日轮绘制。",
+    "sources": [
+      "https://khirin.rekihaku.ac.jp/pid/nmjh_rekimin_h/10647086.html",
+      "https://samidare.jp/u_jidaikan/note.php?lid=279969&p=log"
+    ],
+    "credit": "传统纹样独立重绘",
+    "ratio": 4.492753623188406,
+    "placement": [
+      0.5,
+      0.2032258064516129,
+      0.8478260869565217,
+      0.1935483870967742
+    ],
+    "field": "#192e51",
+    "ink": "#cf3f2d",
+    "colorNote": "绀地据馆藏记录，朱色日轮参照上杉时代馆图示。"
+  },
+  "hojo-mu": {
+    "clan": "后北条",
+    "region": "关东",
+    "province": "相模",
+    "zh": "氏直「无」字旗",
+    "name": "北条氏直「無」字旗",
+    "kind": "banner",
+    "note": "小田原市收录的《北条五代记》逸闻记载氏直以「無」字为标志。字形为重新书写。",
+    "sources": [
+      "https://www.city.odawara.kanagawa.jp/kanko/hojo/p17445.html"
+    ],
+    "credit": "传统纹样独立重绘",
+    "ratio": 2.6,
+    "placement": [
+      0.5,
+      0.245,
+      0.84,
+      0.42
+    ],
+    "field": "#e2b55c",
+    "ink": "#1d1814",
+    "colorNote": "金地据《北条五代记》，墨色与旗幅为示意。"
+  }
+}

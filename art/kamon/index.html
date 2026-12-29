@@ -1,0 +1,503 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>战国家纹图鉴 · Sand 美术库</title>
+<style>
+  :root {
+    --paper: #f3efe5; --sheet: #fcfaf3; --ink: #202b28; --muted: #6b695f;
+    --rule: #d7d0c0; --red: #a63725; --deep: #182d2c; --gold: #e1bc7c;
+    --serif: 'Songti SC', 'Noto Serif SC', 'STSong', SimSun, serif;
+    font: 15px/1.5 'PingFang SC','Microsoft YaHei',sans-serif;
+    color: var(--ink); background: var(--paper);
+  }
+  * { box-sizing: border-box }
+  body,h1,h2,h3,figure,p { margin: 0 }
+  button,input,select,a { color: inherit; font: inherit }
+  button { cursor: pointer; border: 0; background: none; padding: 0 }
+  button:disabled { cursor: default; opacity: .54 }
+  button,a,input { -webkit-tap-highlight-color: transparent }
+  :focus-visible { outline: 2px solid #bd6334; outline-offset: 3px }
+  img,svg,canvas { display: block }
+  [hidden] { display: none !important }
+  a { text-underline-offset: .2em }
+  .wrap { width: min(1536px, 94%); margin-inline: auto }
+  header { color: #fdf4df; background: var(--deep); position: relative; isolation: isolate }
+  header::before {
+    content: ''; position: absolute; inset: 0; z-index: -1; opacity: .18;
+    background: url('data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" width="72" height="36" fill="%23182d2c" stroke="%23d1bd8a"%3E%3Cdefs%3E%3Cg id="m"%3E%3Ccircle r="35"/%3E%3Ccircle r="29"/%3E%3Ccircle r="23"/%3E%3Ccircle r="17"/%3E%3Ccircle r="11"/%3E%3Ccircle r="5"/%3E%3C/g%3E%3C/defs%3E%3Cuse href="%23m" x="36" y="0"/%3E%3Cuse href="%23m" x="0" y="18"/%3E%3Cuse href="%23m" x="72" y="18"/%3E%3Cuse href="%23m" x="36" y="36"/%3E%3Cuse href="%23m" x="0" y="54"/%3E%3Cuse href="%23m" x="72" y="54"/%3E%3C/svg%3E');
+    mask-image: linear-gradient(105deg, transparent 24%, #000 68%, transparent 98%);
+  }
+  header .wrap, .title, .search, .filters, .tabs, .palette, .controls, .sidehead, .swatch {
+    display: flex; align-items: center;
+  }
+  header .wrap { gap: 24px; min-height: 102px; padding: 18px 0 }
+  .title { gap: 16px }
+  .title svg { width: 53px; color: var(--gold) }
+  h1 { font: bold 31px/1.28 var(--serif); letter-spacing:.11em }
+  .eyebrow { color: var(--gold); font-size: 11px; letter-spacing: .24em; margin-bottom: 3px }
+  #totals { color: #ede1c8; font-size: 13px; letter-spacing: .04em; white-space: nowrap }
+  .search { margin-left: auto; padding: 0 12px; width: min(330px,34vw); gap: 9px; min-height: 40px;
+    border: 1px solid #c0c1ad80; border-radius: 4px; background: #132523eb }
+  .search:focus-within { border-color: var(--gold) }
+  .search svg { width: 18px; flex-shrink: 0; color: #ded5bd }
+  #query { width: 100%; min-width: 0; padding: 0; background: none; border: none; color-scheme: dark; font-size: 14px }
+  #query:focus-visible { outline: none }
+  #query::placeholder { color: #b4bcb2 }
+  nav { background: var(--sheet); border-bottom: 1px solid var(--rule) }
+  #regions { display: flex; gap: clamp(18px, 2.35vw, 42px); overflow-x: auto; scrollbar-width: thin }
+  #regions button { letter-spacing: .04em; padding: 15px 1px 12px; white-space: nowrap; border-bottom: 3px solid transparent }
+  #regions button[aria-pressed=true] { color: var(--red); font-weight: 600; border-color: var(--red) }
+  #regions button:hover, .muted-button:hover { color: var(--red) }
+  #regions button:focus-visible { outline-offset: -2px }
+  main { display: grid; grid-template-columns: minmax(0,1fr) clamp(350px,30vw,438px); align-items: start;
+    gap: clamp(20px,2.3vw,44px); padding: 25px 0 44px }
+  .filters { gap: 10px 14px; flex-wrap: wrap; font-size: 14px }
+  .tabs, select { border: 1px solid #c9c2b2; border-radius: 4px; background: var(--sheet); min-height: 36px }
+  .tabs { padding: 2px; flex-shrink: 0 }
+  .tabs button { padding: 4px 13px; border-radius: 2px; color: #595b52 }
+  .tabs button:hover { color: var(--red) }
+  .tabs button[aria-pressed=true] { color: var(--sheet); background: var(--deep) }
+  select { padding: 4px 8px; min-width: 116px; max-width: 100%; cursor: pointer }
+  #matches { color: var(--muted); white-space: nowrap; font-size: 13px }
+  #style-tabs { margin-left: auto }
+  .group-title { display: flex; align-items: center; gap: 12px; margin: 25px 0 13px; font: bold 21px var(--serif); letter-spacing: .07em }
+  .group-title::before { content: ''; width: 6px; height: 6px; background: var(--red); transform: rotate(45deg); margin-inline: 2px -3px }
+  .group-title::after { content: ''; height: 1px; flex: 1; background: var(--rule) }
+  .group-title small { color: var(--muted); font: normal 12px/1.5 sans-serif; letter-spacing: 0 }
+  .gallery { display: grid; grid-template-columns: repeat(auto-fill,minmax(147px,1fr)); gap: 14px }
+  .tile { position: relative; align-self: stretch; text-align: left; background: var(--sheet); border: 1px solid var(--rule);
+    border-radius: 4px; padding: 7px; display: flex; flex-direction: column; min-width: 0 }
+  .tile:hover { border-color: #a18a6b; box-shadow: 0 4px 12px #4d412519 }
+  .tile[aria-pressed=true] { border-color: var(--red); box-shadow: 0 0 0 1px var(--red) }
+  .tile[aria-pressed=true]::after { content: '✓'; position: absolute; right: 0; top: 0; color: white; background: var(--red);
+    font-weight: 700; width: 26px; height: 26px; text-align: center; line-height: 26px; border-radius: 0 3px 0 4px }
+  .tile img { width: 100%; aspect-ratio: 1; object-fit: contain; background: #eeeadd; border-radius: 2px }
+  .tile[data-kind=banner] img { padding: 7px; background: repeating-linear-gradient(135deg,#eee9df,#eee9df 3px,#e9e4d7 3px,#e9e4d7 4px) }
+  .mono .tile img { background: #f5f1e7; padding: 6px }
+  .tile .info { display: flex; justify-content: space-between; align-items: center; padding: 10px 5px 4px;
+    color: var(--muted); width: 100%; font-size: 12px }
+  .kind { color: #64675d; font-size: 11px; letter-spacing: .08em; border: 1px solid #cec9bc; padding: 0 4px; border-radius: 2px }
+  [data-kind=banner] .kind { color: var(--red); border-color: #d5a593 }
+  .tile strong { padding: 1px 5px 5px; font: bold 17px/1.32 var(--serif); overflow-wrap: anywhere }
+  .empty { margin: 50px auto; text-align: center; color: var(--muted) }
+  .empty button { display: block; color: var(--red); margin: 12px auto; text-decoration: underline }
+  aside { position: sticky; top: 14px; overflow: auto; overscroll-behavior: contain; max-height: calc(100dvh - 28px);
+    background: var(--sheet); border: 1px solid var(--rule); border-top: 3px solid var(--deep); border-radius: 3px;
+    padding: 20px; box-shadow: 0 5px 18px #3d341509; scrollbar-width: thin; scrollbar-color: #b7b4a4 transparent }
+  .sidehead { justify-content: space-between; gap: 18px }
+  #location { font-size: 13px; color: var(--red); letter-spacing: .06em; margin-bottom: 4px }
+  #title { font: bold 25px/1.36 var(--serif) }
+  #kana { color: var(--muted); font-size: 13px; margin-top: 3px }
+  .stage { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-block: 16px }
+  .stage figure { min-width: 0 }
+  .exhibit, #original { display: grid; place-items: center; aspect-ratio: 1; border-radius: 3px; background: #e6e0d2 }
+  #original img { width: 100%; aspect-ratio: 1; object-fit: contain; border-radius: 3px }
+  #original:hover { outline: 1px solid var(--red) }
+  .exhibit { background: radial-gradient(ellipse, #ddd6c7, #efece3) }
+  #flag-preview { width: 100%; height: auto; aspect-ratio: 1; object-fit: contain }
+  .piece { width: 85%; aspect-ratio: 1; border-radius: 50%; background: #bd934a; padding: 3.5%;
+    box-shadow: inset 0 2px 3px #fdf0d4, inset 0 -3px 3px #674623, 0 1px 0 2px #674422, 0 4px 0 2px #38281b, 0 8px 10px #3e2e1b4d }
+  .piece canvas { width: 100%; height: 100%; background: var(--field); padding: 6%; border-radius: 50%;
+    box-shadow: inset 0 0 0 2px #392c23, inset 0 0 0 3px #f4d48d, inset 0 2px 7px #1d140e66 }
+  figcaption { font-size: 13px; color: var(--muted); text-align: center; margin-top: 7px }
+  .palette { gap: 8px }
+  .swatch { flex: 1; gap: 5px; font-size: 13px; min-width: 0; white-space: nowrap }
+  .palette input[type=color] { border: 1px solid #c5bfad; width: 27px; height: 27px; padding: 1px;
+    border-radius: 50%; background: transparent; cursor: pointer; overflow: hidden }
+  .palette input[type=color]::-webkit-color-swatch-wrapper { padding: 0 }
+  .palette input[type=color]::-webkit-color-swatch { border: none; border-radius: 50% }
+  .palette input[type=color]::-moz-color-swatch { border: none; border-radius: 50% }
+  .hex { color: var(--muted); font: 12px/1.5 Consolas,monospace; width: 8ch; min-width: 0;
+    border: 0; border-bottom: 1px dotted var(--rule); background: transparent; padding: 0 }
+  .hex:focus { color: var(--ink) }
+  #swap { width: 32px; font-size: 20px; color: var(--muted) }
+  .muted-button { color: var(--muted); font-size: 13px; text-decoration: underline; text-underline-offset: .2em }
+  .controls { gap: 10px; margin-top: 12px }
+  #layout { font-size: 13px; min-width: 0; min-height: 39px; padding-inline: 6px }
+  #files a:last-child:nth-child(6) { grid-column: 1/-1 }
+  #export { flex: 1; color: #fffaf0; background: var(--red); padding: 10px 8px; border-radius: 3px; font-weight: bold; font-size: 14px }
+  #export:hover { background: #8a2919 }
+  .controls label { white-space: nowrap; font-size: 13px; color: var(--muted) }
+  .controls input { accent-color: var(--red); vertical-align: middle; margin: 0 4px 2px 0 }
+  .section { margin-top: 17px; padding-top: 14px; border-top: 1px solid var(--rule); font-size: 13px }
+  .section h3 { font-weight: 600; font-size: 14px; margin-bottom: 8px; letter-spacing: .04em }
+  .section p { line-height: 1.75; margin-top: 5px; overflow-wrap: anywhere }
+  #size { color: var(--muted); font-weight: normal; font-size: 12px; margin-left: 9px; letter-spacing: 0 }
+  #files { display: grid; gap: 7px; grid-template-columns: repeat(6,minmax(0,1fr)) }
+  #files a { grid-column: span 2 }
+  #files a:nth-child(n+4) { grid-column: span 3 }
+  #files a { display: flex; gap: 5px; justify-content: center; align-items: center; min-height: 34px;
+    font-size: 13px; background: #f4f0e7; border: 1px solid var(--rule); border-radius: 3px; text-decoration: none }
+  #files a:hover { color: var(--red); border-color: var(--red) }
+  #files svg { width: 14px }
+  #color-note, #credit { color: var(--muted) }
+  details { margin-top: 9px; color: #54574e }
+  summary { cursor: pointer }
+  #sources { margin: 6px 0; padding-left: 20px; line-height: 1.9; color: #375954; overflow-wrap: anywhere }
+  #close, #inspect { display: none }
+  @media (max-width:1060px) {
+    .gallery { grid-template-columns: repeat(auto-fill,minmax(132px,1fr)); gap: 10px }
+    aside { padding: 15px }
+    .filters { gap: 8px }
+    .tabs button { padding-inline: 9px }
+    #totals { font-size: 12px }
+  }
+  @media (max-width:850px) {
+    main { display: block; padding: 18px 0 90px }
+    aside { display: none }
+    body.inspecting { overflow: hidden }
+    .inspecting aside { display: block; position: fixed; inset: auto 0 0; margin-inline: auto; width: min(100%,480px);
+      max-height: 94dvh; z-index: 3; box-shadow: 0 0 0 100vmax #102320aa; padding: 0 18px 36px }
+    .inspecting .sidehead { position: sticky; top: 0; background: var(--sheet); padding-block: 13px; border-bottom: 1px solid var(--rule) }
+    #close { display: block; padding: 0 10px; line-height: 40px; color: var(--muted); font-size: 26px }
+    #inspect { display: block; position: fixed; inset: auto 0 0; background: var(--deep); padding: 15px;
+      color: var(--sheet); width: 100%; box-shadow: 0 -3px 12px #15292130 }
+    .inspecting #inspect { display: none }
+    header .wrap { gap: 16px; flex-wrap: wrap; min-height: 80px }
+    #totals { margin-left: auto }
+    .search { flex-basis: 100%; margin: 0 }
+    .wrap { width: 92% }
+    .title svg { width: 42px }
+    h1 { font-size: 26px }
+    .title { gap: 10px }
+    #regions button { padding: 12px 0 10px; font-size: 14px }
+  }
+  @media (max-width:500px) {
+    #totals { display: none }
+    .gallery { grid-template-columns: repeat(2, minmax(0,1fr)) }
+    #matches { flex: 1 0 38% }
+    select { margin-left: auto; min-width: 85px; max-width: 34%; padding-inline: 4px }
+    .tabs button { padding-inline: 8px }
+    .filters { font-size: 13px }
+    .palette { gap: 6px }
+    .hex { font-size: 11px }
+    .swatch { gap: 3px }
+    #swap { width: 24px }
+    .group-title { margin-top: 19px }
+  }
+  @media (max-width:370px) {
+    .hex { display: none }
+    .tabs button { padding-inline: 6px }
+    #files a { font-size: 12px; gap: 2px }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="title">
+      <svg aria-hidden="true" viewBox="-32 -32 64 64" fill="currentColor">
+        <circle r="29" fill="none" stroke="currentColor" stroke-width="2.6"/>
+        <path d="M0-18 11-10 0-2-11-10ZM0 18 11 10 0 2-11 10ZM-24 0-13-8-2 0-13 8ZM24 0 13-8 2 0 13 8Z"/>
+      </svg>
+      <div><div class="eyebrow">SAND　美术库</div><h1>战国家纹图鉴</h1></div>
+    </div>
+    <span id="totals"></span>
+    <label class="search">
+      <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="m12 12 6 6"/></svg>
+      <input id="query" type="search" placeholder="搜索家族、旧国、纹名或日文名" aria-label="搜索家纹" autocomplete="off">
+    </label>
+  </div>
+</header>
+<nav aria-label="按地区筛选"><div class="wrap" id="regions"></div></nav>
+<main class="wrap">
+  <section id="library" aria-label="纹样列表">
+    <div class="filters">
+      <div class="tabs" id="types" role="group" aria-label="类别"></div>
+      <select id="clan" aria-label="按家族筛选"></select>
+      <span id="matches" aria-live="polite"></span>
+      <div class="tabs" id="style-tabs" role="group" aria-label="缩略图样式"></div>
+    </div>
+    <div id="groups"></div>
+    <div class="empty" id="empty" hidden>没有匹配的纹样<button id="clear">清除筛选</button></div>
+  </section>
+  <button id="inspect" aria-controls="detail" aria-expanded="false"></button>
+  <aside id="detail" aria-labelledby="title">
+    <div class="sidehead">
+      <div><p id="location"></p><h2 id="title"></h2><p id="kana" lang="ja"></p></div>
+      <button id="close" aria-label="关闭详情">×</button>
+    </div>
+    <div class="stage">
+      <figure><a id="original" target="_blank" rel="noopener"><img id="sample" alt="查看带底原图"></a><figcaption>带底图 ↗</figcaption></figure>
+      <figure><div class="exhibit"><div id="piece" class="piece"><canvas id="token" width="384" height="384" aria-label="自定义棋子预览"></canvas></div><canvas id="flag-preview" hidden aria-label="自定义旗帜预览"></canvas></div><figcaption id="preview-label">棋子试色</figcaption></figure>
+    </div>
+    <div class="palette">
+      <div class="swatch"><label for="ink">纹色</label><input type="color" id="ink"><input id="ink-hex" class="hex" aria-label="纹色十六进制值" maxlength="7" spellcheck="false"></div>
+      <button id="swap" title="交换纹色与底色" aria-label="交换纹色与底色">⇄</button>
+      <div class="swatch"><label for="field">底色</label><input type="color" id="field"><input id="field-hex" class="hex" aria-label="底色十六进制值" maxlength="7" spellcheck="false"></div>
+      <button class="muted-button" id="reset">复原</button>
+    </div>
+    <div class="controls">
+      <select id="layout" aria-label="导出尺寸" hidden><option value="token">棋子</option><option value="flag">旗面</option></select>
+      <button id="export" disabled>导出透明 PNG</button>
+      <label><input type="checkbox" id="solid">保留底色</label>
+    </div>
+    <div class="section">
+      <h3>下载素材<span id="size"></span></h3><div id="files"></div>
+    </div>
+    <div class="section">
+      <h3>纹样与用途</h3>
+      <p id="note"></p><p id="color-note"></p>
+      <details id="reference"><summary>图稿与资料来源</summary><p id="credit"></p><ol id="sources"></ol></details>
+    </div>
+  </aside>
+</main>
+<script src="catalog.js"></script>
+<script>
+(() => {
+  'use strict';
+  const $ = id => document.getElementById(id);
+  const all = window.KAMON || [];
+  if (!all.length) {
+    $('detail').hidden = $('inspect').hidden = true;
+    $('groups').textContent = '未读取到纹样，请确认同目录的 catalog.js 已生成。';
+    return;
+  }
+  const kind = {main:'主纹', variant:'别纹', banner:'旗印'};
+  const mobile = matchMedia('(max-width:850px)');
+  const unique = values => [...new Set(values)];
+  const regions = unique(all.map(item => item.region));
+  const normalize = value => value.normalize('NFKC').toLowerCase().trim()
+    .replace(/[毗比]沙/g,'毘沙').replace(/門/g,'门').replace(/龍/g,'龙').replace(/紋/g,'纹');
+  const aliases = {'uesugi-bi':'比沙门天旗 毘旗 毗旗', 'takeda-mukade':'百足の旗 蜈蚣旗'};
+  const japanese = {伊达:'伊達',后北条:'後北条',宇都宫:'宇都宮',千叶:'千葉',织田:'織田',德川:'徳川',丰臣:'豊臣',
+    长宗我部:'長宗我部',能岛村上:'能島村上',岛津:'島津',龙造寺:'龍造寺'};
+  const terms = new Map(all.map(item => [item, normalize([item.region, item.clan+'家', item.province,
+    (japanese[item.clan] || item.clan)+'家',item.zh, item.name, item.id, item.note, kind[item.kind], aliases[item.id]].join(' '))]));
+  let current = all.find(item => item.id === 'takeda-mukade') || all[0];
+  let activeTile, mask, flagMask;
+  $('totals').textContent = regions.length + ' 地区　' + unique(all.map(item => item.clan)).length + ' 家族　' + all.length + ' 款';
+
+  function make(tag, text, cls) {
+    const element = document.createElement(tag);
+    if (text) element.textContent = text;
+    if (cls) element.className = cls;
+    return element;
+  }
+
+  function choices(id, options, change) {
+    const buttons = options.map(([value, label]) => {
+      const button = make('button', label);
+      button.value = value;
+      button.onclick = () => { select(value); change(); };
+      $(id).append(button);
+      return button;
+    });
+    function select(value) {
+      for (const b of buttons) b.setAttribute('aria-pressed', String(b.value === value));
+    }
+    select(buttons[0].value);
+    return { select, get value() { return buttons.find(b => b.getAttribute('aria-pressed') === 'true').value; } };
+  }
+  const region = choices('regions', [['','全部地区'], ...regions.map(r => [r,r])], changeRegion);
+  const type = choices('types', [['','全部'], ...Object.entries(kind)], render);
+  const style = choices('style-tabs', [['color','配色'], ['black','墨纹']], render);
+  $('clan').onchange = $('query').oninput = render;
+  $('clear').onclick = () => {
+    region.select(''); type.select(''); $('query').value = '';
+    changeRegion(); $('query').focus();
+  };
+  function changeRegion() {
+    const clans = unique(all.filter(a => !region.value || a.region === region.value).map(a => a.clan));
+    $('clan').replaceChildren(new Option('全部家族',''), ...clans.map(c => new Option(c+'家',c)));
+    render();
+  }
+
+  function render() {
+    const words = normalize($('query').value).split(/\s+/);
+    const list = all.filter(a => (!region.value || a.region === region.value) &&
+      (!type.value || type.value === a.kind) && (!$('clan').value || $('clan').value === a.clan) &&
+      words.every(word => terms.get(a).includes(word)));
+    $('matches').textContent = list.length + ' 款';
+    $('empty').hidden = !!list.length;
+    $('groups').classList.toggle('mono', style.value === 'black');
+    const fragment = document.createDocumentFragment();
+    activeTile = null;
+    if (list.length && !list.includes(current)) show(list[0]);
+    for (const area of regions) {
+      const items = list.filter(a => a.region === area);
+      if (!items.length) continue;
+      const title = make('h2', area, 'group-title');
+      title.append(make('small', unique(items.map(a => a.clan)).length + ' 家族　' + items.length + ' 款'));
+      const grid = make('div', '', 'gallery');
+      for (const item of items) {
+        const tile = make('button', '', 'tile');
+        tile.dataset.kind = item.kind;
+        tile.setAttribute('aria-pressed', String(item === current));
+        if (item === current) activeTile = tile;
+        tile.onclick = () => {
+          activeTile?.setAttribute('aria-pressed', 'false');
+          activeTile = tile;
+          tile.setAttribute('aria-pressed', 'true');
+          if (item !== current) show(item);
+          openDetail();
+        };
+        const image = new Image();
+        image.alt = ''; image.loading = 'lazy'; image.src = item[style.value];
+        const info = make('span',item.clan+'家','info');
+        info.append(make('span',kind[item.kind],'kind'));
+        tile.append(image,info,make('strong',item.zh));
+        grid.append(tile);
+      }
+      fragment.append(title,grid);
+    }
+    $('groups').replaceChildren(fragment);
+  }
+
+  function openDetail() {
+    if (!mobile.matches) return;
+    document.body.classList.add('inspecting');
+    for (const id of ['header','nav','#library']) document.querySelector(id).inert = true;
+    $('inspect').setAttribute('aria-expanded','true');
+    $('close').focus({preventScroll:true});
+  }
+  function closeDetail() {
+    if (!document.body.classList.contains('inspecting')) return;
+    document.body.classList.remove('inspecting');
+    for (const id of ['header','nav','#library']) document.querySelector(id).inert = false;
+    $('inspect').setAttribute('aria-expanded','false');
+    (activeTile || $('inspect')).focus({preventScroll:true});
+  }
+  $('inspect').onclick = openDetail;
+  $('close').onclick = closeDetail;
+  document.addEventListener('keydown', event => { if (event.key === 'Escape') closeDetail(); });
+  mobile.addEventListener('change', closeDetail);
+
+  function show(item) {
+    current = item;
+    $('location').textContent = [item.region, item.province, kind[item.kind]].filter(Boolean).join('　/　');
+    $('title').textContent = item.clan + '家 · ' + item.zh;
+    $('kana').textContent = item.name === item.zh ? '' : item.name;
+    $('inspect').textContent = '试色与下载　' + $('title').textContent + '　↑';
+    $('original').href = $('sample').src = item.color;
+    $('note').textContent = item.note;
+    $('color-note').textContent = item.colorNote;
+    $('credit').textContent = item.credit;
+    $('reference').open = false;
+    $('sources').replaceChildren();
+    for (const url of item.sources || []) {
+      if (!/^https?:\/\//i.test(url)) continue;
+      const li = make('li');
+      const link = make('a');
+      link.href = url; link.title = url; link.target = '_blank'; link.rel = 'noopener noreferrer';
+      link.textContent = link.hostname.replace(/^www\./,'') + ' ↗';
+      li.append(link); $('sources').append(li);
+    }
+    $('files').replaceChildren();
+    for (const [key,label] of [['color','带底图'], ['black','透明黑纹'], ['white','透明白纹'],
+                                ['flagBlack','原旗幅 · 透明黑纹'], ['flagWhite','原旗幅 · 透明白纹'], ['silver','朱地银纹旗']]) {
+      if (!item[key]) continue;
+      const link = make('a');
+      link.href = item[key]; link.download = item.id + '-' + key + '.png';
+      link.title = item[key];
+      link.innerHTML = '<svg viewBox="0 0 16 16" stroke="currentColor" stroke-width="1.45" fill="none" aria-hidden="true"><path d="M8 1v9M4 6.5l4 4 4-4M2 10v4h12v-4"/></svg>';
+      link.append(label); $('files').append(link);
+    }
+    $('detail').scrollTop = 0;
+    // A local file opened in a browser can taint a canvas. Use the embedded alpha image for export.
+    mask = flagMask = null;
+    $('layout').hidden = !item.flagData;
+    $('layout').value = 'token';
+    updateSize();
+    $('export').disabled = true; $('size').textContent = '';
+    if (item.flagData) {
+      const flag = new Image();
+      flag.onload = () => {
+        if (current !== item) return;
+        flagMask = flag;
+        updateSize();
+      };
+      flag.src = item.flagData;
+    }
+    const image = new Image();
+    image.onload = () => {
+      if (current !== item) return;
+      mask = image;
+      updateSize();
+      recolor();
+    };
+    image.src = item.maskData || item.black;
+    reset();
+  }
+  function reset() {
+    $('ink').value = current.ink; $('field').value = current.field; recolor();
+  }
+  function outputMask() { return $('layout').value === 'flag' ? flagMask : mask; }
+  function updateSize() {
+    const image = outputMask();
+    const flag = $('layout').value === 'flag';
+    $('piece').hidden = flag;
+    $('flag-preview').hidden = !flag;
+    $('preview-label').textContent = flag ? '旗面试色' : '棋子试色';
+    $('export').disabled = !image || !current.maskData;
+    $('size').textContent = image ? '导出 ' + image.naturalWidth + ' × ' + image.naturalHeight : '';
+    if (flag) recolor();
+  }
+  $('layout').onchange = updateSize;
+  function draw(canvas, field, source = mask) {
+    const ctx = canvas.getContext('2d');
+    ctx.clearRect(0,0,canvas.width,canvas.height);
+    if (!source) return;
+    ctx.imageSmoothingQuality = 'high';
+    ctx.drawImage(source,0,0,canvas.width,canvas.height);
+    ctx.globalCompositeOperation = 'source-in';
+    ctx.fillStyle = $('ink').value;
+    ctx.fillRect(0,0,canvas.width,canvas.height);
+    if (field) {
+      ctx.globalCompositeOperation = 'destination-over';
+      ctx.fillStyle = field;
+      ctx.fillRect(0,0,canvas.width,canvas.height);
+    }
+    ctx.globalCompositeOperation = 'source-over';
+  }
+  function recolor() {
+    $('ink-hex').value = $('ink').value.toUpperCase();
+    $('field-hex').value = $('field').value.toUpperCase();
+    $('token').style.setProperty('--field',$('field').value);
+    draw($('token'));
+    if (!$('flag-preview').hidden) {
+      const canvas = $('flag-preview');
+      canvas.height = 576;
+      canvas.width = Math.round(canvas.height / current.ratio);
+      draw(canvas, $('field').value, flagMask);
+    }
+  }
+  for (const id of ['ink','field']) {
+    $(id).oninput = recolor;
+    const hex = $(id+'-hex');
+    hex.onfocus = () => hex.select();
+    hex.onkeydown = event => { if (event.key === 'Enter') hex.blur(); };
+    hex.onchange = () => {
+      const value = hex.value.trim().replace(/^#/,'');
+      if (/^[0-9a-f]{6}$/i.test(value)) $(id).value = '#'+value;
+      recolor();
+    };
+  }
+  $('reset').onclick = reset;
+  $('swap').onclick = () => {
+    const ink = $('ink').value; $('ink').value = $('field').value; $('field').value = ink; recolor();
+  };
+  $('solid').onchange = () => { $('export').textContent = $('solid').checked ? '导出带底 PNG' : '导出透明 PNG'; };
+  $('export').onclick = () => {
+    const canvas = make('canvas');
+    const source = outputMask();
+    canvas.width = source.naturalWidth; canvas.height = source.naturalHeight;
+    const name = [current.id, $('layout').value, $('ink').value.slice(1)];
+    if ($('solid').checked) name.push($('field').value.slice(1));
+    draw(canvas, $('solid').checked && $('field').value, source);
+    canvas.toBlob(blob => {
+      const link = make('a');
+      link.href = URL.createObjectURL(blob);
+      link.download = name.join('-') + '.png';
+      link.click();
+      setTimeout(() => URL.revokeObjectURL(link.href), 30000);
+    });
+  };
+  show(current);
+  changeRegion();
+})();
+</script>
+</body>
+</html>

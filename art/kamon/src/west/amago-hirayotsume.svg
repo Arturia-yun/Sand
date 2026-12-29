@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-512 -512 1024 1024" width="1024" height="1024" fill="#000">
+<g transform="rotate(0)">
+  <path fill-rule="evenodd" d="M15 15H449V449H15Z M175 175H289V289H175Z"/>
+</g>
+<g transform="rotate(90)">
+  <path fill-rule="evenodd" d="M15 15H449V449H15Z M175 175H289V289H175Z"/>
+</g>
+<g transform="rotate(180)">
+  <path fill-rule="evenodd" d="M15 15H449V449H15Z M175 175H289V289H175Z"/>
+</g>
+<g transform="rotate(270)">
+  <path fill-rule="evenodd" d="M15 15H449V449H15Z M175 175H289V289H175Z"/>
+</g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-512 -512 1024 1024" fill="#000">
+<g transform="rotate(0)">
+<path fill-rule="evenodd" d="M0 -484L233 -251L0 -18L-233 -251Z M0 -349L98 -251L0 -153L-98 -251Z"/>
+</g>
+<g transform="rotate(90)">
+<path fill-rule="evenodd" d="M0 -484L233 -251L0 -18L-233 -251Z M0 -349L98 -251L0 -153L-98 -251Z"/>
+</g>
+<g transform="rotate(180)">
+<path fill-rule="evenodd" d="M0 -484L233 -251L0 -18L-233 -251Z M0 -349L98 -251L0 -153L-98 -251Z"/>
+</g>
+<g transform="rotate(270)">
+<path fill-rule="evenodd" d="M0 -484L233 -251L0 -18L-233 -251Z M0 -349L98 -251L0 -153L-98 -251Z"/>
+</g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-510 -510 1020 1020" fill="#000000">
+<g transform="translate(0 270)">
+<path fill-rule="evenodd" d="M-493.13 -345.29A602 602 0 0 1 493.13 -345.29L214.62 -150.28A262 262 0 0 0 -214.62 -150.28ZM-122.00 -429.00a122 122 0 1 0 244 0a122 122 0 1 0 -244 0Z"/>
+<g transform="rotate(-51)">
+<path fill-rule="evenodd" d="M-17 -265H17L11 64H-11Z"/>
+</g>
+<g transform="rotate(-25.5)">
+<path fill-rule="evenodd" d="M-17 -265H17L11 64H-11Z"/>
+</g>
+<g transform="rotate(0)">
+<path fill-rule="evenodd" d="M-17 -265H17L11 64H-11Z"/>
+</g>
+<g transform="rotate(25.5)">
+<path fill-rule="evenodd" d="M-17 -265H17L11 64H-11Z"/>
+</g>
+<g transform="rotate(51)">
+<path fill-rule="evenodd" d="M-17 -265H17L11 64H-11Z"/>
+</g>
+</g>
+
+</svg>
