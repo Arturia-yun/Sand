@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#eae6db">
+  <title>風林火山 · 武田军行列 | SAND</title>
+  <style>
+    * { box-sizing:border-box }
+    :root {
+      color-scheme:light;
+      --paper:#f7f4eb;
+      --ink:#252b31;
+      --mute:#525955;
+      --border:#4d46362e;
+      --accent:#8b642e;
+      --top:calc(clamp(23px,4vw,62px) + env(safe-area-inset-top));
+      --left:calc(clamp(21px,4vw,64px) + env(safe-area-inset-left));
+      --right:calc(clamp(21px,4vw,64px) + env(safe-area-inset-right));
+    }
+    body {
+      margin:0;
+      overflow:hidden;
+      background:radial-gradient(ellipse at 50% 43%,#fffdf6 0%,#eeebe2 55%,#ddd9ce 100%);
+      color:var(--ink);
+      font:14px/1.45 'Microsoft YaHei UI','PingFang SC',system-ui,sans-serif;
+      user-select:none;
+    }
+    #stage { display:block; position:fixed; inset:0; width:100%; height:100dvh; touch-action:none; cursor:grab }
+    #stage:active { cursor:grabbing }
+    header { position:fixed; top:var(--top); left:var(--left); pointer-events:none }
+    .caption { display:flex; align-items:center; gap:10px; color:var(--mute); font:600 10px/15px Arial,sans-serif; letter-spacing:.22em }
+    .caption b { color:var(--ink); font-size:11px }
+    .caption i { width:21px; height:1px; background:var(--accent); opacity:.7 }
+    h1 { margin:10px 0 6px; font:600 clamp(38px,4.8vw,74px)/1.08 'Yu Mincho','Songti SC','STSong','SimSun',serif; letter-spacing:.09em }
+    header p { margin:0; color:var(--mute); letter-spacing:.045em; font-size:13px }
+    header p span { margin-right:.65em; color:var(--ink); font-weight:600 }
+    .options { display:flex; gap:9px; position:fixed; top:var(--top); right:var(--right) }
+    .segmented { display:flex; align-items:center; gap:2px; padding:3px; border:1px solid var(--border); border-radius:24px; background:#fffaf1ac }
+    button {
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:6px;
+      height:38px;
+      padding:0 13px;
+      border:0;
+      border-radius:22px;
+      background:transparent;
+      color:var(--ink);
+      font:inherit;
+      white-space:nowrap;
+      cursor:pointer;
+      transition:background .18s,color .18s;
+    }
+    button:focus-visible { outline:2px solid #8c6128; outline-offset:2px }
+    button[aria-pressed="true"] { background:var(--ink); color:#fff }
+    button:disabled { cursor:default; opacity:.46 }
+    .segmented button { height:32px; font-size:13px }
+    .part { height:40px; padding:0 13px; border:1px solid var(--border); font-size:13px }
+    .part[aria-pressed="true"] { background:#fffaf1d9; color:var(--ink) }
+    .part[aria-pressed="false"] { background:#f5f1e8a8; color:var(--mute) }
+    .part[aria-pressed="false"] span { text-decoration:line-through }
+    svg { width:17px; height:17px; fill:none; stroke:currentColor; stroke-width:1.55; stroke-linecap:round; stroke-linejoin:round }
+    footer {
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      gap:7px;
+      position:fixed;
+      bottom:calc(clamp(13px,2.9vh,40px) + env(safe-area-inset-bottom));
+      left:50%;
+      transform:translateX(-50%);
+      width:max-content;
+      max-width:calc(100% - 16px - env(safe-area-inset-left) - env(safe-area-inset-right));
+      text-align:center;
+    }
+    nav { display:flex; align-items:center; padding:4px; gap:2px; border:1px solid #fffaf2e6; border-radius:25px; background:#fbf9f1f0; box-shadow:0 5px 18px #3f352128 }
+    nav button { padding:0 15px }
+    nav i { width:1px; height:17px; background:var(--border); margin:0 3px }
+    #reset { width:38px; padding:0 }
+    #view-note { margin:0; color:var(--ink); font-size:12px; line-height:1.35; padding:3px 9px; background:#f9f6edea; border-radius:12px }
+    #view-note:empty { display:none }
+    footer small { color:var(--mute); font-size:11px; line-height:1.3 }
+    .touch { display:none }
+    #status { position:fixed; top:48%; left:50%; transform:translate(-50%,-50%); max-width:80vw; padding:8px 12px; text-align:center; color:var(--mute); background:var(--paper); border-radius:10px }
+    #status:empty, #status[hidden] { display:none }
+    @media(hover:hover) {
+      button:not(:disabled):not([aria-pressed="true"]):hover { background:#29282013 }
+      .part:not(:disabled):hover { box-shadow:inset 0 0 0 1px #4d463641 }
+    }
+    @media(pointer:coarse) { .desktop { display:none } .touch { display:inline } }
+    @media(max-width:620px) {
+      :root {
+        --top:calc(17px + env(safe-area-inset-top));
+        --left:calc(17px + env(safe-area-inset-left));
+        --right:calc(17px + env(safe-area-inset-right));
+      }
+      .caption { font-size:9px; letter-spacing:.15em; gap:7px }
+      h1 { font-size:38px; margin:5px 0 3px }
+      header p { font-size:11px; letter-spacing:0 }
+      .options { top:calc(var(--top) + 87px); right:auto; left:var(--left); gap:7px }
+      .segmented button { height:30px }
+      .part { height:38px }
+      nav button { height:36px; padding:0 11px; font-size:13px }
+    }
+    @media(max-width:355px) {
+      nav { gap:0 }
+      nav button { padding:0 9px; font-size:12px }
+      #reset { width:32px }
+      #view-note { font-size:11px }
+    }
+    @media(max-height:550px) and (min-width:480px) {
+      header,.options { top:calc(12px + env(safe-area-inset-top)) }
+      .options { right:var(--right); left:auto }
+      .caption { display:none }
+      h1 { font-size:28px; margin:0 0 2px }
+      header p { font-size:10px }
+      footer { gap:4px; bottom:calc(7px + env(safe-area-inset-bottom)) }
+      footer small { display:none !important }
+      nav { padding:3px }
+      nav button { height:32px }
+    }
+    @media(prefers-reduced-motion:reduce) { button { transition:none } }
+  </style>
+</head>
+<body>
+  <canvas id="stage" aria-label="武田家風林火山行军棋子。可拖动旋转，使用滚轮或双指缩放。"></canvas>
+  <header>
+    <div class="caption"><b>SAND</b><i aria-hidden="true"></i>TAKEDA · SENGOKU</div>
+    <h1 lang="ja">風林火山</h1>
+    <p><span>武田军行列</span>参照雲峰寺藏「孫子の旗」</p>
+  </header>
+  <aside class="options" aria-label="显示选项">
+    <div class="segmented" role="group" aria-label="模型版本">
+      <button type="button" disabled data-model="full" aria-pressed="true">精细版</button>
+      <button type="button" disabled data-model="map" aria-pressed="false">地图版</button>
+    </div>
+    <button class="part" id="toggle-flag" type="button" disabled aria-pressed="true" title="显示或隐藏旗面" aria-label="显示旗面">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V3h15M8 3v14l5-2 5 2V3"/></svg><span>旗面</span>
+    </button>
+  </aside>
+  <footer>
+    <p id="view-note" aria-live="polite">一人扛旗，四人双手牵绳 · 行军情景复原</p>
+    <nav aria-label="查看角度">
+      <button type="button" disabled data-view="hero" aria-pressed="true">全景</button>
+      <button type="button" disabled data-view="flag" aria-pressed="false">旗文</button>
+      <button type="button" disabled data-view="ropes" aria-pressed="false">四绳</button>
+      <button type="button" disabled data-view="figures" aria-pressed="false">人物</button>
+      <i aria-hidden="true"></i>
+      <button type="button" disabled id="reset" title="重置视角和显示设置 (R)" aria-label="重置视角和显示设置">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4v6h6M3 10a9 9 0 1 1 .5 6"/></svg>
+      </button>
+    </nav>
+    <small class="desktop">拖动旋转　·　滚轮缩放　·　右键拖动平移</small>
+    <small class="touch">单指旋转　·　双指缩放或平移</small>
+  </footer>
+  <div id="status" role="status">正在载入三维棋子…</div>
+  <noscript>请开启 JavaScript 以查看三维模型。</noscript>
+  <script id="full" type="application/octet-stream">/* FULL_GLB */</script>
+  <script id="map" type="application/octet-stream">/* MAP_GLB */</script>
+  <!-- THREE_LICENSE -->
+  <script>/* VIEWER */</script>
+</body>
+</html>

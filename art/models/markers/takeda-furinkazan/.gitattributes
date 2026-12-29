@@ -1,0 +1,2 @@
+# The self-contained viewer embeds both full-detail models.
+inspect.html filter=lfs diff=lfs merge=lfs -text
