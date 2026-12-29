@@ -1,0 +1,478 @@
+{
+  "revision": "Natural tensioned guy ropes with both hand grips aligned to the pole anchors, full Yari Ashigaru marching figures",
+  "checks": {
+    "editable_scene": "Passed four complete figures, eight rope grips, foot placement and rope-body/cloth collision checks",
+    "preserved_geometry": "Central bearer, plinth, crest, flag and studio fingerprint unchanged",
+    "full_and_map_glb": "Both reimported with five figures, four ropes, flag texture and eight checked grips",
+    "viewer_models": "Both embedded GLBs decoded with Three.js GLTFLoader",
+    "source_assets": "Frozen reference retained. Source assets not written by this task. Updated trousers detected and incorporated from the refreshed source snapshot.",
+    "live_blender": "Dedicated preview refreshed through Blender MCP from the final GLB and visually checked. Existing unrelated scenes retained. Detailed editable master saved separately.",
+    "application_integration": "Map application code unchanged",
+    "browser_ui": "Passed current full and map model display, figure view and version switching. No captured browser console warnings or errors.",
+    "rope_paths": "Passed anchor-aligned grips, nearly straight tension spans, small gravity deflection, hanging free ends and no body/cloth collisions"
+  },
+  "source_sha256": "b2bef42bba17559a75e89f05cb9bed283a7714ed13ddf79c23f48da68a564f53",
+  "current_source_sha256_at_publish": "b2bef42bba17559a75e89f05cb9bed283a7714ed13ddf79c23f48da68a564f53",
+  "geometry": {
+    "errors": [],
+    "guides": [
+      {
+        "name": "01 | Forward guide",
+        "objects": 1580,
+        "scale": [
+          0.46299999952316284,
+          0.46299999952316284,
+          0.46299999952316284
+        ],
+        "hands": [
+          {
+            "side": "L",
+            "rope_skin_gap_mm": 0.008682864972797688,
+            "skin_center_distance_mm": 9.013297036290169,
+            "rope_radius_mm": 8.56549999117851
+          },
+          {
+            "side": "R",
+            "rope_skin_gap_mm": 0.06439566641347483,
+            "skin_center_distance_mm": 9.126228280365467,
+            "rope_radius_mm": 8.56549999117851
+          }
+        ],
+        "foot_floor": 0.11550000309944153,
+        "foot_radius": 1.0236878978831072
+      },
+      {
+        "name": "02 | Left flank guide",
+        "objects": 1580,
+        "scale": [
+          0.4429999887943268,
+          0.4429999887943268,
+          0.4429999887943268
+        ],
+        "hands": [
+          {
+            "side": "L",
+            "rope_skin_gap_mm": 0.0007545345397375058,
+            "skin_center_distance_mm": 8.623870089650154,
+            "rope_radius_mm": 8.195499792695045
+          },
+          {
+            "side": "R",
+            "rope_skin_gap_mm": 0.043613377783913165,
+            "skin_center_distance_mm": 8.732176385819912,
+            "rope_radius_mm": 8.195499792695045
+          }
+        ],
+        "foot_floor": 0.11550000309944153,
+        "foot_radius": 0.997151184553812
+      },
+      {
+        "name": "03 | Rear guide",
+        "objects": 1580,
+        "scale": [
+          0.4520000219345093,
+          0.4520000219345093,
+          0.4520000219345093
+        ],
+        "hands": [
+          {
+            "side": "L",
+            "rope_skin_gap_mm": 0.07231495692394674,
+            "skin_center_distance_mm": 8.799150586128235,
+            "rope_radius_mm": 8.362000405788422
+          },
+          {
+            "side": "R",
+            "rope_skin_gap_mm": 0.0008744836463847605,
+            "skin_center_distance_mm": 8.909525349736214,
+            "rope_radius_mm": 8.362000405788422
+          }
+        ],
+        "foot_floor": 0.11550000309944153,
+        "foot_radius": 0.9033619482821112
+      },
+      {
+        "name": "04 | Right flank guide",
+        "objects": 1580,
+        "scale": [
+          0.4569999873638153,
+          0.4569999873638153,
+          0.4569999873638153
+        ],
+        "hands": [
+          {
+            "side": "L",
+            "rope_skin_gap_mm": 0.05994319872115739,
+            "skin_center_distance_mm": 8.89648124575615,
+            "rope_radius_mm": 8.454499766230583
+          },
+          {
+            "side": "R",
+            "rope_skin_gap_mm": 0.0035946097796113463,
+            "skin_center_distance_mm": 9.00800246745348,
+            "rope_radius_mm": 8.454499766230583
+          }
+        ],
+        "foot_floor": 0.11550000309944153,
+        "foot_radius": 0.9367699404559195
+      }
+    ],
+    "preserved_geometry_sha256": "d130982f8f35df5c6c1ee6f19b3d3cff1c082d8a558c59798f916eb3c3cacc8f",
+    "source_sha256": "b2bef42bba17559a75e89f05cb9bed283a7714ed13ddf79c23f48da68a564f53",
+    "rope_paths": [
+      {
+        "rope": 1,
+        "span_length_m": 3.404096469462769,
+        "length_ratio": 1.000003391452568,
+        "maximum_perpendicular_bow_mm": 4.011535252305915,
+        "grip_axis_deviation_degrees": 0.0,
+        "maximum_sample_turn_degrees": 2.81355128706689
+      },
+      {
+        "rope": 2,
+        "span_length_m": 3.3953643463519403,
+        "length_ratio": 1.0000028117906408,
+        "maximum_perpendicular_bow_mm": 3.6282325044125034,
+        "grip_axis_deviation_degrees": 0.0,
+        "maximum_sample_turn_degrees": 2.5456823668763913
+      },
+      {
+        "rope": 3,
+        "span_length_m": 3.3021474115906315,
+        "length_ratio": 1.0000011122718453,
+        "maximum_perpendicular_bow_mm": 2.204290917690091,
+        "grip_axis_deviation_degrees": 0.0,
+        "maximum_sample_turn_degrees": 1.581400635443928
+      },
+      {
+        "rope": 4,
+        "span_length_m": 3.2730699141606943,
+        "length_ratio": 1.000001221939698,
+        "maximum_perpendicular_bow_mm": 2.2894527753123883,
+        "grip_axis_deviation_degrees": 0.0,
+        "maximum_sample_turn_degrees": 1.6564669757433068
+      }
+    ]
+  },
+  "roundtrip": [
+    {
+      "level": "map",
+      "guide": 1,
+      "hands": [
+        {
+          "hand": "grip center",
+          "rope_radius_mm": 8.14619567245245,
+          "skin_distance_mm": 9.126188233494759,
+          "expected_rope_radius_mm": 8.56549999117851
+        },
+        {
+          "hand": "lower grip center",
+          "rope_radius_mm": 8.145603351294994,
+          "skin_distance_mm": 9.013297036290169,
+          "expected_rope_radius_mm": 8.56549999117851
+        }
+      ]
+    },
+    {
+      "level": "map",
+      "guide": 3,
+      "hands": [
+        {
+          "hand": "grip center",
+          "rope_radius_mm": 7.952573709189892,
+          "skin_distance_mm": 8.799150586128235,
+          "expected_rope_radius_mm": 8.362000405788422
+        },
+        {
+          "hand": "lower grip center",
+          "rope_radius_mm": 7.952534593641758,
+          "skin_distance_mm": 8.909451775252819,
+          "expected_rope_radius_mm": 8.362000405788422
+        }
+      ]
+    },
+    {
+      "level": "map",
+      "guide": 2,
+      "hands": [
+        {
+          "hand": "grip center",
+          "rope_radius_mm": 7.794342935085297,
+          "skin_distance_mm": 8.732057176530361,
+          "expected_rope_radius_mm": 8.195499792695045
+        },
+        {
+          "hand": "lower grip center",
+          "rope_radius_mm": 7.793892174959183,
+          "skin_distance_mm": 8.6238794028759,
+          "expected_rope_radius_mm": 8.195499792695045
+        }
+      ]
+    },
+    {
+      "level": "map",
+      "guide": 4,
+      "hands": [
+        {
+          "hand": "grip center",
+          "rope_radius_mm": 8.040541782975197,
+          "skin_distance_mm": 8.89648124575615,
+          "expected_rope_radius_mm": 8.454499766230583
+        },
+        {
+          "hand": "lower grip center",
+          "rope_radius_mm": 8.040504530072212,
+          "skin_distance_mm": 9.007892571389675,
+          "expected_rope_radius_mm": 8.454499766230583
+        }
+      ]
+    },
+    {
+      "level": "full",
+      "guide": 2,
+      "hands": [
+        {
+          "hand": "grip center",
+          "rope_radius_mm": 5.14240050688386,
+          "skin_distance_mm": 8.732057176530361,
+          "expected_rope_radius_mm": 8.195499792695045
+        },
+        {
+          "hand": "lower grip center",
+          "rope_radius_mm": 5.014955066144466,
+          "skin_distance_mm": 8.6238794028759,
+          "expected_rope_radius_mm": 8.195499792695045
+        }
+      ]
+    },
+    {
+      "level": "full",
+      "guide": 4,
+      "hands": [
+        {
+          "hand": "grip center",
+          "rope_radius_mm": 5.283542908728123,
+          "skin_distance_mm": 8.89648124575615,
+          "expected_rope_radius_mm": 8.454499766230583
+        },
+        {
+          "hand": "lower grip center",
+          "rope_radius_mm": 5.394211038947105,
+          "skin_distance_mm": 9.007892571389675,
+          "expected_rope_radius_mm": 8.454499766230583
+        }
+      ]
+    },
+    {
+      "level": "full",
+      "guide": 3,
+      "hands": [
+        {
+          "hand": "grip center",
+          "rope_radius_mm": 5.152113735675812,
+          "skin_distance_mm": 8.799150586128235,
+          "expected_rope_radius_mm": 8.362000405788422
+        },
+        {
+          "hand": "lower grip center",
+          "rope_radius_mm": 5.193552002310753,
+          "skin_distance_mm": 8.909451775252819,
+          "expected_rope_radius_mm": 8.362000405788422
+        }
+      ]
+    },
+    {
+      "level": "full",
+      "guide": 1,
+      "hands": [
+        {
+          "hand": "grip center",
+          "rope_radius_mm": 5.392875522375107,
+          "skin_distance_mm": 9.126188233494759,
+          "expected_rope_radius_mm": 8.56549999117851
+        },
+        {
+          "hand": "lower grip center",
+          "rope_radius_mm": 5.383380688726902,
+          "skin_distance_mm": 9.013297036290169,
+          "expected_rope_radius_mm": 8.56549999117851
+        }
+      ]
+    }
+  ],
+  "exports": [
+    {
+      "path": "public/assets/models/markers/takeda-furinkazan.glb",
+      "triangles": 3590226,
+      "draw_calls": 26,
+      "bytes": 103906676
+    },
+    {
+      "path": "public/assets/models/markers/takeda-furinkazan-map.glb",
+      "triangles": 3499903,
+      "draw_calls": 19,
+      "bytes": 101903124
+    }
+  ],
+  "limitations": [
+    "Four guide meshes remain at full source detail in both exports. Map version performance with many simultaneous pieces has not been measured.",
+    "Offline viewer embeds both assets and is about 262.3 MiB.",
+    "Static display geometry. No animation rig or 3D-print validation."
+  ],
+  "files": [
+    {
+      "file": "art/models/markers/takeda-furinkazan/.gitattributes",
+      "sha256": "6d013d1859ae76ced494ab2c340f0de081ce51ee58a7ef98c2375bef7e0db3ea",
+      "bytes": 109
+    },
+    {
+      "file": "art/models/markers/takeda-furinkazan/.gitignore",
+      "sha256": "32dae3052f331ee34d628ef535709b301259a45df7c7522c4d35dcf49873f00b",
+      "bytes": 13
+    },
+    {
+      "file": "art/models/markers/takeda-furinkazan/articulate_yari.py",
+      "sha256": "eea61933592f45aaeca25b42be51b31031559ff424df0a8937ef63cda5156d3f",
+      "bytes": 7861
+    },
+    {
+      "file": "art/models/markers/takeda-furinkazan/build_marker.py",
+      "sha256": "a33885f48134e02fd29d64446b41951e40e321677eef8056f1456446b4adc3e4",
+      "bytes": 20509
+    },
+    {
+      "file": "art/models/markers/takeda-furinkazan/direct_yari.py",
+      "sha256": "f258f24bea852b3df57e6a2d0e48f48b13e904455fef435c95a9a531a47b084c",
+      "bytes": 7999
+    },
+    {
+      "file": "art/models/markers/takeda-furinkazan/export_takeda.py",
+      "sha256": "2e7585e15b048c9f719281ef2fb5ed19539a23295c702223019d643225a2e0e5",
+      "bytes": 17075
+    },
+    {
+      "file": "art/models/markers/takeda-furinkazan/figures.py",
+      "sha256": "dd8bf0558aed2a7aec8c165eb64146829f366728fc8fb52e46f71a186978d043",
+      "bytes": 37698
+    },
+    {
+      "file": "art/models/markers/takeda-furinkazan/flag_proxy.png",
+      "sha256": "2e8963578b87e382f3f30754fc307981d11111ad1fa071ab467149243db4f33c",
+      "bytes": 539782
+    },
+    {
+      "file": "art/models/markers/takeda-furinkazan/flag_texture.png",
+      "sha256": "1e188582bf76243fe99262023000e2992e22d16d059ba00f88487bde53e25d6b",
+      "bytes": 2176966
+    },
+    {
+      "file": "art/models/markers/takeda-furinkazan/inspect.html",
+      "sha256": "5540ecdf5dc08df67934e2d633d60e14b540e5149a0ba17ab697c07630d00a5d",
+      "bytes": 275082847
+    },
+    {
+      "file": "art/models/markers/takeda-furinkazan/make_texture.py",
+      "sha256": "8f209b83b63faed2036d5c5337bcb8e016e474164a750de7c4b162f7fb9fbfe1",
+      "bytes": 6425
+    },
+    {
+      "file": "art/models/markers/takeda-furinkazan/README.md",
+      "sha256": "bf73f3c9cc2c686745f2e93f43541c85e93589c1c5d193f48fe8b1ca48b54e55",
+      "bytes": 7938
+    },
+    {
+      "file": "art/models/markers/takeda-furinkazan/renders/base-detail.png",
+      "sha256": "f38bd28ed316cb6c6ceacc82ceb26339a6c9606718e08adbac43305ff0129c59",
+      "bytes": 642307
+    },
+    {
+      "file": "art/models/markers/takeda-furinkazan/renders/base-gold.png",
+      "sha256": "650a28c4b5c968da0a30396e7e5182536a68a72a98970381152d198b668a5eba",
+      "bytes": 1132332
+    },
+    {
+      "file": "art/models/markers/takeda-furinkazan/renders/guide-flank.png",
+      "sha256": "786f416c3c51fda9aac531423f4bc3ebaa9b8b59284f6d8d039740b4d0146edf",
+      "bytes": 1382045
+    },
+    {
+      "file": "art/models/markers/takeda-furinkazan/renders/guide-front.png",
+      "sha256": "49183dfc2f1d77caf54d67def803e8e3f46ce30e5ba3a310a9bc19e133233ef0",
+      "bytes": 1384329
+    },
+    {
+      "file": "art/models/markers/takeda-furinkazan/renders/hero.png",
+      "sha256": "d040afeeb68d070be9ad877b2b626089365083b10bf80636924eece2cbbc894c",
+      "bytes": 2460285
+    },
+    {
+      "file": "art/models/markers/takeda-furinkazan/renders/inscription.png",
+      "sha256": "d1c08820b6a6bee145c8b9b53ad3a46d132862d97f2228842c2d75472a4f2980",
+      "bytes": 1586024
+    },
+    {
+      "file": "art/models/markers/takeda-furinkazan/renders/marchers.png",
+      "sha256": "3c131fad879c50da336b8498c2e99de4605197fd68e940126c47e8eb37a56679",
+      "bytes": 1923283
+    },
+    {
+      "file": "art/models/markers/takeda-furinkazan/renders/pose-comparison.png",
+      "sha256": "bd155dbc95cb05fe7c4cfd84453a9cab30ba9237f78b906f0bef5c7be6ac3ffe",
+      "bytes": 1327138
+    },
+    {
+      "file": "art/models/markers/takeda-furinkazan/renders/rig-overview.png",
+      "sha256": "de73325439e18328fa1ac8d40bf4a54e71c6f1382ab160cebb52310b96dc6b7d",
+      "bytes": 2066304
+    },
+    {
+      "file": "art/models/markers/takeda-furinkazan/renders/rope-comparison.png",
+      "sha256": "7ed674f7323697464fe4013c0431f0743d7b7186028559dc0b22e97dad66ee16",
+      "bytes": 1198611
+    },
+    {
+      "file": "art/models/markers/takeda-furinkazan/takeda-furinkazan.blend",
+      "sha256": "2d876e35ebbecfe6c1c03b7659ed11dd5eeeec37d4a8b4fb959f6300f8cb6084",
+      "bytes": 15097522
+    },
+    {
+      "file": "art/models/markers/takeda-furinkazan/viewer/build.mjs",
+      "sha256": "21e3e3fcf8b560f0d8b045002c44d4b458067a27aaec62a730d267b15450a53f",
+      "bytes": 3290
+    },
+    {
+      "file": "art/models/markers/takeda-furinkazan/viewer/inspect.js",
+      "sha256": "f7d23264ee871b10f7f2a1047b168f931e8bb2f4de3254089bdca6b59a687522",
+      "bytes": 12488
+    },
+    {
+      "file": "art/models/markers/takeda-furinkazan/viewer/template.html",
+      "sha256": "3d0acf2043e7df0573bf99dd0b0bc8d43f5b6d47b2142131dc4ea4d2422009b7",
+      "bytes": 8194
+    },
+    {
+      "file": "public/assets/models/markers/takeda-furinkazan-map.glb",
+      "sha256": "1de0ed238ca130a2f81c11987caf25ecffa55532e6afbf68cb722ec460bc8701",
+      "bytes": 101903124
+    },
+    {
+      "file": "public/assets/models/markers/takeda-furinkazan.glb",
+      "sha256": "b8d1de6b2ad3d2982043d01f85a2d23650cf828b06a0f8a723e401862a14803d",
+      "bytes": 103906676
+    }
+  ],
+  "browser_validation": {
+    "checked_at_utc": "2026-12-29T09:46:11.296812+00:00",
+    "url": "http://127.0.0.1:8767/inspect.html",
+    "explicit_localhost_authorization": true,
+    "full_version_visible": true,
+    "map_version_visible": true,
+    "figure_view": "passed",
+    "version_switching": "passed",
+    "captured_warning_and_error_logs": []
+  },
+  "published_hash_verification": {
+    "verified_files": 28,
+    "all_match": true
+  }
+}
