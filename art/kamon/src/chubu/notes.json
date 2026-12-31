@@ -229,7 +229,28 @@
     "sources": [
       "https://www.city.toyama.toyama.jp/etc/muse/tayori/tayori07/tayori07.htm"
     ],
-    "credit": "传统纹样独立重绘"
+    "credit": "传统纹样独立重绘",
+    "clanJa": "前田",
+    "reviewed": "2026-12-31",
+    "base": "加贺·金泽城／上野·七日市阵屋",
+    "roles": [
+      "一门",
+      "藩主"
+    ],
+    "affiliations": [
+      "前田",
+      "七日市藩"
+    ],
+    "people": [
+      "前田利孝"
+    ],
+    "sourceNotes": {
+      "https://www.city.toyama.toyama.jp/etc/muse/tayori/tayori07/tayori07.htm": "富山市乡土博物馆《博物馆通讯》第 7 号，前田家纹一节并列加贺、富山、大圣寺与七日市四支的图样。"
+    },
+    "colorBasis": "game",
+    "sortOrder": 4000,
+    "evidence": "地方博物馆图录／近世定式",
+    "evidenceNote": "按加贺前田家归档。分支的定纹与宗家对照，未推定各代均使用同一花蕊样式。"
   },
   "maeda-kaga": {
     "clan": "前田",
@@ -242,7 +263,30 @@
     "sources": [
       "https://www.city.toyama.toyama.jp/etc/muse/tayori/tayori07/tayori07.htm"
     ],
-    "credit": "传统纹样独立重绘"
+    "credit": "传统纹样独立重绘",
+    "clanJa": "前田",
+    "reviewed": "2026-12-31",
+    "base": "金泽城",
+    "roles": [
+      "大名"
+    ],
+    "affiliations": [
+      "前田",
+      "织田",
+      "丰臣"
+    ],
+    "people": [
+      "前田利家",
+      "前田利长",
+      "前田利常"
+    ],
+    "sourceNotes": {
+      "https://www.city.toyama.toyama.jp/etc/muse/tayori/tayori07/tayori07.htm": "富山市乡土博物馆《博物馆通讯》第 7 号，前田家纹一节并列加贺、富山、大圣寺与七日市四支的图样。"
+    },
+    "colorBasis": "game",
+    "sortOrder": 4000,
+    "evidence": "地方博物馆图录／近世定式",
+    "evidenceNote": "按加贺前田家归档。分支的定纹与宗家对照，未推定各代均使用同一花蕊样式。"
   },
   "imagawa-hikiryo": {
     "clan": "今川",
@@ -394,7 +438,30 @@
     "credit": "传统纹样独立重绘",
     "ink": "#e6bb67",
     "field": "#1c1d23",
-    "colorNote": "参照传为上杉景胜所用甲胄护膝的金莳绘竹雀，以墨色衬底。"
+    "colorNote": "参照传为上杉景胜所用甲胄护膝的金莳绘竹雀，以墨色衬底。",
+    "clanJa": "上杉",
+    "reviewed": "2026-12-31",
+    "base": "春日山城",
+    "roles": [
+      "大名",
+      "关东管领"
+    ],
+    "affiliations": [
+      "上杉",
+      "长尾"
+    ],
+    "people": [
+      "上杉谦信（长尾景虎）",
+      "上杉景胜"
+    ],
+    "sortOrder": 1000,
+    "colorBasis": "reference",
+    "sourceNotes": {
+      "https://www.pref.yamagata.jp/cgi-bin/yamagata-takara/?id=1438&m=detail": "山形县文化财资料，参照护膝上的竹雀纹。",
+      "https://samidare.jp/u_jidaikan/lavo.php?ca=38&o=sd&p=list": "上杉时代馆的上杉家纹样解说。"
+    },
+    "evidence": "传世甲胄／纹样参考",
+    "evidenceNote": "参照传世品重绘，形制与配色说明见上。人物字段仅供家族检索。"
   },
   "uesugi-hinomaru": {
     "clan": "上杉",
@@ -418,7 +485,30 @@
     ],
     "field": "#192e51",
     "ink": "#cf3f2d",
-    "colorNote": "绀地据馆藏记录，朱色日轮参照上杉时代馆图示。"
+    "colorNote": "绀地据馆藏记录，朱色日轮参照上杉时代馆图示。",
+    "clanJa": "上杉",
+    "reviewed": "2026-12-31",
+    "base": "春日山城",
+    "roles": [
+      "大名",
+      "关东管领"
+    ],
+    "affiliations": [
+      "上杉",
+      "长尾"
+    ],
+    "people": [
+      "上杉谦信（长尾景虎）",
+      "上杉景胜"
+    ],
+    "sortOrder": 1000,
+    "colorBasis": "reference",
+    "sourceNotes": {
+      "https://khirin.rekihaku.ac.jp/pid/nmjh_rekimin_h/10647086.html": "日本国立历史民俗博物馆调查记录，参照旗幅和图案尺寸。",
+      "https://samidare.jp/u_jidaikan/note.php?lid=279969&p=log": "上杉家军旗的地方展示资料。"
+    },
+    "evidence": "传世军旗／馆藏调查",
+    "evidenceNote": "参照传世品重绘，形制与配色说明见上。人物字段仅供家族检索。"
   },
   "hojo-mu": {
     "clan": "后北条",

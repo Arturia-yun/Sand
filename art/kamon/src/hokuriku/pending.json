@@ -1,0 +1,79 @@
+[
+  {
+    "clan": "直江",
+    "province": "越后",
+    "reason": "《武家家伝》列有「三つ亀甲に三葉」肖像纹，上杉时代馆对肖像归属提出异议。暂不列为兼续家纹。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/naoe_k.html",
+      "https://samidare.jp/u_jidaikan/lavo?ca=38&o=sd&p=list"
+    ]
+  },
+  {
+    "clan": "平子（越后）",
+    "province": "越后",
+    "reason": "家族页明说圆轮三引两只据周防平子氏推测，未跨支沿用。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/tairako.html"
+    ]
+  },
+  {
+    "clan": "新发田",
+    "province": "越后",
+    "reason": "隅立四目结来自现代上杉祭旗面，未核到本家战国时使用此式的依据。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/e_sibata.html"
+    ]
+  },
+  {
+    "clan": "北条（越后）",
+    "province": "越后",
+    "reason": "图录指出祭典所用三鳞纹可能来自同姓混淆。只采用越后大江毛利系的一文字三星。",
+    "sources": [
+      "http://www2.harimaya.com/sengoku/html/kitajo.html"
+    ]
+  },
+  {
+    "province": "佐渡",
+    "clan": "羽茂、河原田、杂太本间",
+    "reason": "写本合称佐州本间，未将同一图样分拆成多个各有实物依据的家纹。",
+    "sources": [
+      "https://upload.wikimedia.org/wikipedia/commons/0/0d/NAJDA-218-0026_%E8%A6%8B%E8%81%9E%E8%AB%B8%E5%AE%B6%E7%B4%8B.pdf#page=17",
+      "https://www.digital.archives.go.jp/item/741821",
+      "http://www2.harimaya.com/sengoku/html/honma_k.html"
+    ]
+  },
+  {
+    "province": "能登",
+    "clan": "能登畠山的雪纹",
+    "reason": "金泽市立图书馆第 89 号答疑列有雪纹，尚未确定本支采用的画法。",
+    "sources": [
+      "https://www2.lib.kanazawa.ishikawa.jp/reference/r-jirei.htm"
+    ]
+  },
+  {
+    "province": "能登",
+    "clan": "温井、松波",
+    "reason": "尚缺可单独对应这两家的图纹证据，未沿用能登畠山氏家纹。",
+    "sources": []
+  },
+  {
+    "province": "若狭",
+    "clan": "若狭武藤",
+    "reason": "石山城的御城印可见纹章，仍缺少能将其归入武藤友益一系的证据。",
+    "sources": [
+      "https://wakasabay.jp/pdf/obamasen-castle-guide.pdf#page=1"
+    ]
+  },
+  {
+    "province": "加贺",
+    "clan": "七里、铃木、镝木",
+    "reason": "尚缺能明确归于加贺本地一向一揆武士支系的家纹。",
+    "sources": []
+  },
+  {
+    "province": "越前",
+    "clan": "真柄、前波、不破光治",
+    "reason": "尚缺明确对应越前家支的纹样依据。加贺不破家另按近世资料收录。",
+    "sources": []
+  }
+]

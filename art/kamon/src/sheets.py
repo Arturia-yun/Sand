@@ -33,7 +33,7 @@ def sheet(items, flags, fonts, filename=None, title=None, subtitle=None):
         left, top = x+(w-im.width)//2,y+36
         draw.rectangle((left-1,top-1,left+im.width,top+im.height), fill='#c6bcaa')
         page.paste(im, (left,top))
-        label = item['clan']+'家'
+        label = item['clan'] + ('' if item.get('entityType')=='group' else '家')
         if not flags:
             label = (item['province'] if filename else item['region'])+'  /  '+label
         draw.text((x+w//2,y+h-89),label,font=fitted_font(fonts['label'],label,w-24),fill='#903829',anchor='mm')
@@ -56,6 +56,10 @@ if __name__ == '__main__':
           'koshin.png', '甲信家纹', '甲斐与信浓  ·  国人、一门及家臣')
     sheet([a for a in items if a['region']=='关东' and a['kind']!='banner'],False,fonts,
           'kanto.png', '关东家纹', '关东八国  ·  大名、国人与家臣')
+    sheet([a for a in items if a['region']=='北陆' and a['kind']!='banner'],False,fonts,
+          'hokuriku.png', '北陆家纹', '北陆七国  ·  大名、国人与家臣')
+    sheet([a for a in items if a['region']=='北陆' and a['kind']=='banner'],True,fonts,
+          'hokuriku-flags.png', '北陆旗印', '传世旗帜与旗印示意')
     flags = []
     for a in items:
         if a['kind']=='banner':

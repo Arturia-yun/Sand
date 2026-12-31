@@ -1,0 +1,1120 @@
+{
+  "checked": "2026-12-31",
+  "scope": "本批新增条目。检查链接响应、页面标题及可核的页码或锚点。联网结果仅表示查阅当日的可用性，归属和年代见各条说明。",
+  "uniquePageCount": 115,
+  "sources": [
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/3_honzi.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/3_honzi.html",
+      "bytes": 15246,
+      "contentType": "text/html",
+      "title": "武家家伝＿山本寺氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/amakasu.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/amakasu.html",
+      "bytes": 14237,
+      "contentType": "text/html",
+      "title": "武家家伝＿甘粕氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/ayukawa.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/ayukawa.html",
+      "bytes": 7303,
+      "contentType": "text/html",
+      "title": "武家家伝＿鮎川氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/e_kawata.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/e_kawata.html",
+      "bytes": 9620,
+      "contentType": "text/html",
+      "title": "武家家伝＿河田氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/e_kuroka.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/e_kuroka.html",
+      "bytes": 26629,
+      "contentType": "text/html",
+      "title": "武家家伝＿越後黒川氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/e_nagao.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/e_nagao.html",
+      "bytes": 28141,
+      "contentType": "text/html",
+      "title": "武家家伝＿越後長尾氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/e_nakajo.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/e_nakajo.html",
+      "bytes": 40838,
+      "contentType": "text/html",
+      "title": "武家家伝＿越後中条氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/e_niitu.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/e_niitu.html",
+      "bytes": 7771,
+      "contentType": "text/html",
+      "title": "武家家伝＿新津氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/e_saito.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/e_saito.html",
+      "bytes": 13759,
+      "contentType": "text/html",
+      "title": "武家家伝＿越後斎藤氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/e_sibata.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/e_sibata.html",
+      "bytes": 30144,
+      "contentType": "text/html",
+      "title": "武家家伝＿新発田氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/e_sida.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/e_sida.html",
+      "bytes": 13462,
+      "contentType": "text/html",
+      "title": "武家家伝＿志駄氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/e_yasuda.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/e_yasuda.html",
+      "bytes": 29035,
+      "contentType": "text/html",
+      "title": "武家家伝＿安田氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/eti_kazi.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/eti_kazi.html",
+      "bytes": 16638,
+      "contentType": "text/html",
+      "title": "武家家伝＿加地氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/honjo_k.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/honjo_k.html",
+      "bytes": 38296,
+      "contentType": "text/html",
+      "title": "武家家伝＿本庄氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/honma_k.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/honma_k.html",
+      "bytes": 25223,
+      "contentType": "text/html",
+      "title": "武家家伝＿本間氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/irobe_k.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/irobe_k.html",
+      "bytes": 51359,
+      "contentType": "text/html",
+      "title": "武家家伝＿色部氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/jojo_k.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/jojo_k.html",
+      "bytes": 26524,
+      "contentType": "text/html",
+      "title": "武家家伝＿上条氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/kakizaki.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/kakizaki.html",
+      "bytes": 18246,
+      "contentType": "text/html",
+      "title": "武家家伝＿柿崎氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/kitajo.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/kitajo.html",
+      "bytes": 31681,
+      "contentType": "text/html",
+      "title": "武家家伝＿北条氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/kos_nagao.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/kos_nagao.html",
+      "bytes": 31819,
+      "contentType": "text/html",
+      "title": "武家家伝＿古志長尾氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/naoe_k.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/naoe_k.html",
+      "bytes": 30194,
+      "contentType": "text/html",
+      "title": "武家家伝＿直江氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/ogni_kz.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/ogni_kz.html",
+      "bytes": 8566,
+      "contentType": "text/html",
+      "title": "武家家伝＿小国氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/oida_k.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/oida_k.html",
+      "bytes": 11080,
+      "contentType": "text/html",
+      "title": "武家家伝＿大井田氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/okuma_k.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/okuma_k.html",
+      "bytes": 18681,
+      "contentType": "text/html",
+      "title": "武家家伝＿大熊氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/simo_kz.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/simo_kz.html",
+      "bytes": 8162,
+      "contentType": "text/html",
+      "title": "武家家伝＿下（関）氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/sui_hara.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/sui_hara.html",
+      "bytes": 11571,
+      "contentType": "text/html",
+      "title": "武家家伝＿大見杉原氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/takemata.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/takemata.html",
+      "bytes": 14114,
+      "contentType": "text/html",
+      "title": "武家家伝＿竹俣氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/togasi.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/togasi.html",
+      "bytes": 24135,
+      "contentType": "text/html",
+      "title": "武家家伝＿富樫氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/ue_nagao.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/ue_nagao.html",
+      "bytes": 26914,
+      "contentType": "text/html",
+      "title": "武家家伝＿上田長尾氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/usami.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/usami.html",
+      "bytes": 25690,
+      "contentType": "text/html",
+      "title": "武家家伝＿宇佐美氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/sengoku/html/yamayosi.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/sengoku/html/yamayosi.html",
+      "bytes": 17335,
+      "contentType": "text/html",
+      "title": "武家家伝＿山吉氏"
+    },
+    {
+      "url": "http://www2.harimaya.com/uesugi/k_kamon.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "http://www2.harimaya.com/uesugi/k_kamon.html",
+      "bytes": 10901,
+      "contentType": "text/html",
+      "title": "越後上杉氏-家紋-"
+    },
+    {
+      "url": "https://aoki1.web.fc2.com/kamon/tutakisetu.pdf#page=1",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "http://aoki1.web.fc2.com/kamon/tutakisetu.pdf",
+      "bytes": 92667,
+      "contentType": "application/pdf",
+      "pageCount": 2,
+      "fragmentFound": true
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Turumaru_Flags.jpg",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://commons.wikimedia.org/wiki/File:Turumaru_Flags.jpg",
+      "bytes": 90692,
+      "contentType": "text/html; charset=UTF-8",
+      "title": "File:Turumaru Flags.jpg - Wikimedia Commons"
+    },
+    {
+      "url": "https://culture-archives.city.nanto.toyama.jp/culture/bunkazai/bunkazai0166/",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://culture-archives.city.nanto.toyama.jp/culture/bunkazai/bunkazai0166/",
+      "bytes": 44421,
+      "contentType": "text/html; charset=UTF-8",
+      "title": "南砺市文化芸術アーカイブズ"
+    },
+    {
+      "url": "https://dl.ndl.go.jp/pid/1879543/1/534",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://dl.ndl.go.jp/pid/1879543/1/534",
+      "bytes": 4385,
+      "contentType": "text/html",
+      "title": "国立国会図書館デジタルコレクション"
+    },
+    {
+      "url": "https://dl.ndl.go.jp/pid/1879543/1/536",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://dl.ndl.go.jp/pid/1879543/1/536",
+      "bytes": 4385,
+      "contentType": "text/html",
+      "title": "国立国会図書館デジタルコレクション"
+    },
+    {
+      "url": "https://dl.ndl.go.jp/pid/1879543/1/544",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://dl.ndl.go.jp/pid/1879543/1/544",
+      "bytes": 4385,
+      "contentType": "text/html",
+      "title": "国立国会図書館デジタルコレクション"
+    },
+    {
+      "url": "https://folklore2017.com/kamon/kamon2/0027.htm",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://folklore2017.com/kamon/kamon2/0027.htm",
+      "bytes": 6323,
+      "contentType": "text/html",
+      "title": "大野家の家紋"
+    },
+    {
+      "url": "https://folklore2017.com/kamon/kamon2/0083.htm",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://folklore2017.com/kamon/kamon2/0083.htm",
+      "bytes": 3336,
+      "contentType": "text/html",
+      "title": "斯波家の家紋"
+    },
+    {
+      "url": "https://folklore2017.com/kamon/kamon2/0514.htm",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://folklore2017.com/kamon/kamon2/0514.htm",
+      "bytes": 4260,
+      "contentType": "text/html",
+      "title": "徳田家の家紋"
+    },
+    {
+      "url": "https://fukumitsu-kc.7104.info/data/fukumitsu-kc/item/letter-1605578312-1.pdf?1693660578=#page=2",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://fukumitsu-kc.7104.info/data/fukumitsu-kc/item/letter-1605578312-1.pdf?1693660578=",
+      "bytes": 1127662,
+      "contentType": "application/pdf",
+      "pageCount": 4,
+      "fragmentFound": true
+    },
+    {
+      "url": "https://hiroshimacastle.jp/rijo/wp-content/themes/rijo-castle/assets/pdf/magazine/shirouya71.pdf#page=2",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://hiroshimacastle.jp/rijo/wp-content/themes/rijo-castle/assets/pdf/magazine/shirouya71.pdf",
+      "bytes": 1289770,
+      "contentType": "application/pdf",
+      "pageCount": 4,
+      "fragmentFound": true
+    },
+    {
+      "url": "https://irohakamon.com/kamon/chou/agehachou.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://irohakamon.com/kamon/chou/agehachou.html",
+      "bytes": 80882,
+      "contentType": "text/html; charset=UTF-8",
+      "title": "揚羽蝶紋（あげはちょう）：家紋のいろは"
+    },
+    {
+      "url": "https://irohakamon.com/kamon/hi/kinoshitahiashi.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://irohakamon.com/kamon/hi/kinoshitahiashi.html",
+      "bytes": 58478,
+      "contentType": "text/html; charset=UTF-8",
+      "title": "木下日足紋（きのしたひあし）：家紋のいろは"
+    },
+    {
+      "url": "https://irohakamon.com/kamon/hoshi/watanabeboshi.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://irohakamon.com/kamon/hoshi/watanabeboshi.html",
+      "bytes": 94513,
+      "contentType": "text/html; charset=UTF-8",
+      "title": "渡辺星紋（わたなべぼし）：家紋のいろは"
+    },
+    {
+      "url": "https://irohakamon.com/kamon/meyui/nanatsuwarisumitateyotsume.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://irohakamon.com/kamon/meyui/nanatsuwarisumitateyotsume.html",
+      "bytes": 76578,
+      "contentType": "text/html; charset=UTF-8",
+      "title": "七つ割り四つ目紋（ななつわりよつめ）：家紋のいろは"
+    },
+    {
+      "url": "https://irohakamon.com/kamon/mokkou/rokkanimutsukarabana.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://irohakamon.com/kamon/mokkou/rokkanimutsukarabana.html",
+      "bytes": 112721,
+      "contentType": "text/html; charset=UTF-8",
+      "title": "六瓜に六つ唐花紋（ろっかにむつからはな）：家紋のいろは"
+    },
+    {
+      "url": "https://irohakamon.com/kamon/sasa/marunikyuumaizasa.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://irohakamon.com/kamon/sasa/marunikyuumaizasa.html",
+      "bytes": 91819,
+      "contentType": "text/html; charset=UTF-8",
+      "title": "丸に九枚笹紋（まるにきゅうまいざさ）：家紋のいろは"
+    },
+    {
+      "url": "https://irohakamon.com/kamon/shuro/shuro2.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://irohakamon.com/kamon/shuro/shuro2.html",
+      "bytes": 51122,
+      "contentType": "text/html; charset=UTF-8",
+      "title": "棕櫚（２）紋（しゅろ）：家紋のいろは"
+    },
+    {
+      "url": "https://irohakamon.com/kamon/sujikai/niwasujikai.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://irohakamon.com/kamon/sujikai/niwasujikai.html",
+      "bytes": 58542,
+      "contentType": "text/html; charset=UTF-8",
+      "title": "丹羽直違紋（にわすじかい）：家紋のいろは"
+    },
+    {
+      "url": "https://irohakamon.com/kamon/zeni/hasebezeni.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://irohakamon.com/kamon/zeni/hasebezeni.html",
+      "bytes": 58743,
+      "contentType": "text/html; charset=UTF-8",
+      "title": "長谷部銭紋（はせべぜに）：家紋のいろは"
+    },
+    {
+      "url": "https://irohakamon.com/sengoku/",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://irohakamon.com/sengoku/",
+      "bytes": 415165,
+      "contentType": "text/html; charset=UTF-8",
+      "title": "戦国武将家紋一覧（807名の戦国武将）：家紋いろは"
+    },
+    {
+      "url": "https://irohakamon.com/sengoku/kamon_shibatakatsuie.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://irohakamon.com/sengoku/kamon_shibatakatsuie.html",
+      "bytes": 43182,
+      "contentType": "text/html; charset=UTF-8",
+      "title": "柴田勝家が使用した家紋一覧（3種）：家紋のいろは"
+    },
+    {
+      "url": "https://ishikawa-rekihaku.jp/collection/detail.php?cd=GI00260",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://ishikawa-rekihaku.jp/collection/detail.php?cd=GI00260",
+      "bytes": 6487,
+      "contentType": "text/html; charset=UTF-8",
+      "title": "学芸員おすすめの所蔵品500 | 石川県立歴史博物館"
+    },
+    {
+      "url": "https://ishikawa-rekihaku.jp/pdf/2025/list_20250319.pdf#page=3",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://ishikawa-rekihaku.jp/pdf/2025/list_20250319.pdf",
+      "bytes": 982128,
+      "contentType": "application/pdf",
+      "pageCount": 6,
+      "fragmentFound": true
+    },
+    {
+      "url": "https://jlogos.com/docomosp/word.html?SUID=free&id=7321444",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://jlogos.com/docomosp/word.html?SUID=free&id=7321444",
+      "bytes": 11704,
+      "contentType": "text/html;charset=UTF-8",
+      "title": "解説ページ"
+    },
+    {
+      "url": "https://kamon-db.net/portfolio/hirayotsume",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://kamon-db.net/portfolio/hirayotsume",
+      "bytes": 20414,
+      "contentType": "text/html; charset=UTF-8",
+      "title": "平四つ目 – 家紋DB"
+    },
+    {
+      "url": "https://kamondb.com/object/276/",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://kamondb.com/object/276/",
+      "bytes": 188272,
+      "contentType": "text/html; charset=UTF-8",
+      "title": "糸巻｜いとまき | 日本の家紋"
+    },
+    {
+      "url": "https://kazemakase.jp/2024/04/noto12tokikuni/",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://kazemakase.jp/2024/04/noto12tokikuni/",
+      "bytes": 157509,
+      "contentType": "text/html; charset=UTF-8",
+      "title": "能登2011～24⑫日本史をかきかえた網野善彦の原点「時国家」（輪島市町野町） – 月刊 風まかせ"
+    },
+    {
+      "url": "https://khirin.rekihaku.ac.jp/pid/nmjh_rekimin_h/11747037.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://khirin.rekihaku.ac.jp/pid/nmjh_rekimin_h/11747037.html",
+      "bytes": 18562,
+      "contentType": "text/html",
+      "title": "khirin | 鶴丸の旗"
+    },
+    {
+      "url": "https://kojodan.jp/collection/gojyoin/item/6464/",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://kojodan.jp/collection/gojyoin/item/6464/",
+      "bytes": 83972,
+      "contentType": "text/html",
+      "title": "得田舘・舘開城 御城印 | 全国御城印コレクション - 攻城団"
+    },
+    {
+      "url": "https://nanao.sakura.ne.jp/person/cyo_tsugutura.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://nanao.sakura.ne.jp/person/cyo_tsugutura.html",
+      "bytes": 45898,
+      "contentType": "text/html",
+      "title": "長続連"
+    },
+    {
+      "url": "https://nanao.sakura.ne.jp/person/yusa_tsugumitsu.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://nanao.sakura.ne.jp/person/yusa_tsugumitsu.html",
+      "bytes": 31166,
+      "contentType": "text/html",
+      "title": "遊佐続光"
+    },
+    {
+      "url": "https://nanao.sakura.ne.jp/souran/souran2.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://nanao.sakura.ne.jp/souran/souran2.html",
+      "bytes": 26840,
+      "contentType": "text/html",
+      "title": "能登畠山家武将総覧２"
+    },
+    {
+      "url": "https://noto-renaissance.net/kamitokikunike/",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://noto-renaissance.net/kamitokikunike/",
+      "bytes": 204292,
+      "contentType": "text/html; charset=UTF-8",
+      "title": "【閉館】国指定重要文化財に指定されている「上時国家(かみときくにけ)」【輪島市】 | のとルネ"
+    },
+    {
+      "url": "https://online.bunka.go.jp/db/heritages/detail/171995",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://online.bunka.go.jp/db/heritages/detail/171995",
+      "bytes": 28097,
+      "contentType": "text/html; charset=utf-8",
+      "title": "文化遺産データベース"
+    },
+    {
+      "url": "https://shiryobeya.com/muromachi/kenmonshokamon.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://shiryobeya.com/muromachi/kenmonshokamon.html",
+      "bytes": 15435,
+      "contentType": "text/html",
+      "title": "見聞諸家紋 抜粋"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/NAJDA-218-0026_%E8%A6%8B%E8%81%9E%E8%AB%B8%E5%AE%B6%E7%B4%8B.pdf#page=10",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0d/NAJDA-218-0026_%E8%A6%8B%E8%81%9E%E8%AB%B8%E5%AE%B6%E7%B4%8B.pdf",
+      "bytes": 4157090,
+      "contentType": "application/pdf",
+      "pageCount": 26,
+      "fragmentFound": true,
+      "verification": "当日首次读取成功。重复请求收到 HTTP 429，页码使用已取得的同一份 26 页影印本核查。"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/NAJDA-218-0026_%E8%A6%8B%E8%81%9E%E8%AB%B8%E5%AE%B6%E7%B4%8B.pdf#page=11",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0d/NAJDA-218-0026_%E8%A6%8B%E8%81%9E%E8%AB%B8%E5%AE%B6%E7%B4%8B.pdf",
+      "bytes": 4157090,
+      "contentType": "application/pdf",
+      "pageCount": 26,
+      "fragmentFound": true,
+      "verification": "当日首次读取成功。重复请求收到 HTTP 429，页码使用已取得的同一份 26 页影印本核查。"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/NAJDA-218-0026_%E8%A6%8B%E8%81%9E%E8%AB%B8%E5%AE%B6%E7%B4%8B.pdf#page=12",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0d/NAJDA-218-0026_%E8%A6%8B%E8%81%9E%E8%AB%B8%E5%AE%B6%E7%B4%8B.pdf",
+      "bytes": 4157090,
+      "contentType": "application/pdf",
+      "pageCount": 26,
+      "fragmentFound": true,
+      "verification": "当日首次读取成功。重复请求收到 HTTP 429，页码使用已取得的同一份 26 页影印本核查。"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/NAJDA-218-0026_%E8%A6%8B%E8%81%9E%E8%AB%B8%E5%AE%B6%E7%B4%8B.pdf#page=14",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0d/NAJDA-218-0026_%E8%A6%8B%E8%81%9E%E8%AB%B8%E5%AE%B6%E7%B4%8B.pdf",
+      "bytes": 4157090,
+      "contentType": "application/pdf",
+      "pageCount": 26,
+      "fragmentFound": true,
+      "verification": "当日首次读取成功。重复请求收到 HTTP 429，页码使用已取得的同一份 26 页影印本核查。"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/NAJDA-218-0026_%E8%A6%8B%E8%81%9E%E8%AB%B8%E5%AE%B6%E7%B4%8B.pdf#page=17",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0d/NAJDA-218-0026_%E8%A6%8B%E8%81%9E%E8%AB%B8%E5%AE%B6%E7%B4%8B.pdf",
+      "bytes": 4157090,
+      "contentType": "application/pdf",
+      "pageCount": 26,
+      "fragmentFound": true,
+      "verification": "当日首次读取成功。重复请求收到 HTTP 429，页码使用已取得的同一份 26 页影印本核查。"
+    },
+    {
+      "url": "https://wakasabay.jp/pdf/obamasen-castle-guide.pdf#page=1",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://wakasabay.jp/pdf/obamasen-castle-guide.pdf",
+      "bytes": 4044629,
+      "contentType": "application/pdf",
+      "pageCount": 6,
+      "fragmentFound": true
+    },
+    {
+      "url": "https://www.37gi.com/%E5%AE%B6%E7%B4%8B%E3%81%82%E8%A1%8C/1120-%E4%BA%95%E6%A1%81%EF%BC%88%E3%81%84%E3%81%92%E3%81%9F%EF%BC%89.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://www.37gi.com/%E5%AE%B6%E7%B4%8B%E3%81%82%E8%A1%8C/1120-%E4%BA%95%E6%A1%81%EF%BC%88%E3%81%84%E3%81%92%E3%81%9F%EF%BC%89.html",
+      "bytes": 45713,
+      "contentType": "text/html; charset=utf-8",
+      "title": "井桁（いげた）"
+    },
+    {
+      "url": "https://www.asahi.co.jp/rekishi/2005-02-28/01.htm",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://www.asahi.co.jp/rekishi/2005-02-28/01.htm",
+      "bytes": 30133,
+      "contentType": "text/html",
+      "title": "月～金曜日 ２０時５４分～２１時００分"
+    },
+    {
+      "url": "https://www.boufler.com/Roots.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://www.boufler.com/Roots.html",
+      "bytes": 6156,
+      "contentType": "text/html",
+      "title": "本多敏良−Roots"
+    },
+    {
+      "url": "https://www.city.awara.lg.jp/mokuteki/cityinfo/kouhou/3400/p011024_d/fil/0.pdf#page=5",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://www.city.awara.lg.jp/mokuteki/cityinfo/kouhou/3400/p011024_d/fil/0.pdf",
+      "bytes": 8310674,
+      "contentType": "application/pdf",
+      "pageCount": 11,
+      "fragmentFound": true
+    },
+    {
+      "url": "https://www.city.awara.lg.jp/mokuteki/education/kyoudo/kyoudorekishishiryo/awarashinobunkazai/sisitei/siseki/p006188.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://www.city.awara.lg.jp/mokuteki/education/kyoudo/kyoudorekishishiryo/awarashinobunkazai/sisitei/siseki/p006188.html",
+      "bytes": 8722,
+      "contentType": "text/html",
+      "title": "金津城溝江館跡 | あわら市ホームページ"
+    },
+    {
+      "url": "https://www.city.komatsu.lg.jp/kanko_bunka/rekishi_bunkazai/6282.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://www.city.komatsu.lg.jp/kanko_bunka/rekishi_bunkazai/6282.html",
+      "bytes": 59190,
+      "contentType": "text/html",
+      "title": "前田家ゆかりの地／小松市ホームページ"
+    },
+    {
+      "url": "https://www.city.nagaoka.niigata.jp/kankou/rekishi/ijin/kanetsugu/",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://www.city.nagaoka.niigata.jp/kankou/rekishi/ijin/kanetsugu/",
+      "bytes": 42255,
+      "contentType": "text/html",
+      "title": "天地人 直江兼続"
+    },
+    {
+      "url": "https://www.city.nagaoka.niigata.jp/kankou/rekishi/ijin/kanetsugu/yoitasyuu.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://www.city.nagaoka.niigata.jp/kankou/rekishi/ijin/kanetsugu/yoitasyuu.html",
+      "bytes": 28903,
+      "contentType": "text/html",
+      "title": "直江兼続と与板衆"
+    },
+    {
+      "url": "https://www.city.namerikawa.toyama.jp/material/files/group/4/hokubutsukan_tenji.pdf",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://www.city.namerikawa.toyama.jp/material/files/group/4/hokubutsukan_tenji.pdf",
+      "bytes": 2073222,
+      "contentType": "application/pdf",
+      "pageCount": 2
+    },
+    {
+      "url": "https://www.city.toyama.toyama.jp/etc/maibun/toyamajyo/history/sengoku2.htm",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://www.city.toyama.toyama.jp/etc/maibun/toyamajyo/history/sengoku2.htm",
+      "bytes": 3677,
+      "contentType": "text/html",
+      "title": ""
+    },
+    {
+      "url": "https://www.city.toyama.toyama.jp/etc/maibun/yasuda/event/mini-tomosaka.pdf",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://www.city.toyama.toyama.jp/etc/maibun/yasuda/event/mini-tomosaka.pdf",
+      "bytes": 387995,
+      "contentType": "application/pdf",
+      "pageCount": 2
+    },
+    {
+      "url": "https://www.city.toyama.toyama.jp/etc/muse/tayori/tayori07/tayori07.htm",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://www.city.toyama.toyama.jp/etc/muse/tayori/tayori07/tayori07.htm",
+      "bytes": 16995,
+      "contentType": "text/html",
+      "title": "博物館だより"
+    },
+    {
+      "url": "https://www.city.uozu.toyama.jp/attach/EDIT/081/081842.pdf",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://www.city.uozu.toyama.jp/attach/EDIT/081/081842.pdf",
+      "bytes": 9918755,
+      "contentType": "application/pdf",
+      "pageCount": 1
+    },
+    {
+      "url": "https://www.digital.archives.go.jp/item/741821",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://www.digital.archives.go.jp/item/741821",
+      "bytes": 73775,
+      "contentType": "text/html;charset=UTF-8",
+      "title": "見聞諸家紋"
+    },
+    {
+      "url": "https://www.folklore2017.com/410.htm",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://www.folklore2017.com/410.htm",
+      "bytes": 6931,
+      "contentType": "text/html",
+      "title": "「土肥」の名字の由来"
+    },
+    {
+      "url": "https://www.fuku-e.com/lsc/upfile/pamphlet/0000/0072/72_1_file.pdf#page=2",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://www.fuku-e.com/lsc/upfile/pamphlet/0000/0072/72_1_file.pdf",
+      "bytes": 3208657,
+      "contentType": "application/pdf",
+      "pageCount": 2,
+      "fragmentFound": true
+    },
+    {
+      "url": "https://www.hodatsushimizu.jp/kanko/kanko/3/4/historic_site/1522.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://www.hodatsushimizu.jp/kanko/kanko/3/4/historic_site/1522.html",
+      "bytes": 34845,
+      "contentType": "text/html",
+      "title": "末森城跡【県指定文化財】／宝達志水町"
+    },
+    {
+      "url": "https://www.hodatsushimizu.jp/soshiki/bunkazaishitsu/8159.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://www.hodatsushimizu.jp/soshiki/bunkazaishitsu/8159.html",
+      "bytes": 48246,
+      "contentType": "text/html",
+      "title": "御城印等の頒布について／宝達志水町"
+    },
+    {
+      "url": "https://www.kakeisi.com/han/han_fukui.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://www.kakeisi.com/han/han_fukui.html",
+      "bytes": 39573,
+      "contentType": "text/html",
+      "title": "福井藩家臣のご先祖調べ ～家系図作成からご先祖探しの専門サイト"
+    },
+    {
+      "url": "https://www.kanazawa-kankoukyoukai.or.jp/feature/kagahan-yukari/article/kaga-yashiki.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://www.kanazawa-kankoukyoukai.or.jp/feature/kagahan-yukari/article/kaga-yashiki.html",
+      "bytes": 50583,
+      "contentType": "text/html; charset=UTF-8",
+      "title": "加賀八家 屋敷跡をめぐる - 加賀藩ゆかりの地をめぐる"
+    },
+    {
+      "url": "https://www.kyoto-arc.or.jp/news/leaflet/448.pdf#page=2",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://www.kyoto-arc.or.jp/news/leaflet/448.pdf",
+      "bytes": 1115415,
+      "contentType": "application/pdf",
+      "pageCount": 2,
+      "fragmentFound": true
+    },
+    {
+      "url": "https://www.library-archives.pref.fukui.lg.jp/fukui/07/kenshi/T2/T2-3-01-01-03-05.htm",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://www.library-archives.pref.fukui.lg.jp/fukui/07/kenshi/T2/T2-3-01-01-03-05.htm",
+      "bytes": 3529,
+      "contentType": "text/html",
+      "title": "『福井県史』通史編2 中世"
+    },
+    {
+      "url": "https://www.library-archives.pref.fukui.lg.jp/fukui/07/kenshi/T2/T2-3-01-03-02-08.htm",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://www.library-archives.pref.fukui.lg.jp/fukui/07/kenshi/T2/T2-3-01-03-02-08.htm",
+      "bytes": 1655,
+      "contentType": "text/html",
+      "title": "『福井県史』通史編2 中世"
+    },
+    {
+      "url": "https://www.library-archives.pref.fukui.lg.jp/fukui/07/kenshi/T3/T3-5-01-05-01-01.htm",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://www.library-archives.pref.fukui.lg.jp/fukui/07/kenshi/T3/T3-5-01-05-01-01.htm",
+      "bytes": 4669,
+      "contentType": "text/html",
+      "title": "『福井県史』通史編3 近世一"
+    },
+    {
+      "url": "https://www.library-archives.pref.fukui.lg.jp/fukui/07/nenpyo/rekishi/chrn25.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://www.library-archives.pref.fukui.lg.jp/fukui/07/nenpyo/rekishi/chrn25.html",
+      "bytes": 65403,
+      "contentType": "text/html",
+      "title": "福井県史年表（1581年～1600年）"
+    },
+    {
+      "url": "https://www.library-archives.pref.fukui.lg.jp/tosyo/file/614745.pdf#page=1",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://www.library-archives.pref.fukui.lg.jp/tosyo/file/614745.pdf",
+      "bytes": 884565,
+      "contentType": "application/pdf",
+      "pageCount": 7,
+      "fragmentFound": true
+    },
+    {
+      "url": "https://www.myouji.org/MFDocuments2/hatakeyama.htm",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://www.myouji.org/MFDocuments2/hatakeyama.htm",
+      "bytes": 110947,
+      "contentType": "text/html",
+      "title": "hatakeyama"
+    },
+    {
+      "url": "https://www.myouji.org/MFDocuments2/jinpo.htm",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://www.myouji.org/MFDocuments2/jinpo.htm",
+      "bytes": 23255,
+      "contentType": "text/html",
+      "title": "jinpo"
+    },
+    {
+      "url": "https://www.myouji.org/MFDocuments2/kai.htm",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://www.myouji.org/MFDocuments2/kai.htm",
+      "bytes": 10670,
+      "contentType": "text/html",
+      "title": "kai"
+    },
+    {
+      "url": "https://www.myouji.org/MFDocuments2/kawada.htm",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://www.myouji.org/MFDocuments2/kawada.htm",
+      "bytes": 19471,
+      "contentType": "text/html",
+      "title": "kawada"
+    },
+    {
+      "url": "https://www.myouji.org/MFDocuments2/mii.htm",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://www.myouji.org/MFDocuments2/mii.htm",
+      "bytes": 15583,
+      "contentType": "text/html",
+      "title": "mii"
+    },
+    {
+      "url": "https://www.myouji.org/MFDocuments2/ninagawa.htm",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://www.myouji.org/MFDocuments2/ninagawa.htm",
+      "bytes": 13111,
+      "contentType": "text/html",
+      "title": "ninagawa"
+    },
+    {
+      "url": "https://www.myouji.org/MFDocuments2/oda2.htm",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://www.myouji.org/MFDocuments2/oda2.htm",
+      "bytes": 23460,
+      "contentType": "text/html",
+      "title": "oda2"
+    },
+    {
+      "url": "https://www.myouji.org/MFDocuments2/terashima.htm",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://www.myouji.org/MFDocuments2/terashima.htm",
+      "bytes": 18863,
+      "contentType": "text/html",
+      "title": "寺 島"
+    },
+    {
+      "url": "https://www.njg.co.jp/column/column-42612/",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://www.njg.co.jp/column/column-42612/",
+      "bytes": 91342,
+      "contentType": "text/html; charset=UTF-8",
+      "title": "能登の旧家岡部家 – 日本実業出版社"
+    },
+    {
+      "url": "https://www.njg.co.jp/column/column-42621/",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://www.njg.co.jp/column/column-42621/",
+      "bytes": 91308,
+      "contentType": "text/html; charset=UTF-8",
+      "title": "十村役をつとめた豪農喜多家 – 日本実業出版社"
+    },
+    {
+      "url": "https://www.onocastle.net/about/",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://www.onocastle.net/about/",
+      "bytes": 38492,
+      "contentType": "text/html",
+      "title": "大野城について | 天空の城 越前大野城"
+    },
+    {
+      "url": "https://www.pref.ishikawa.lg.jp/kyoiku/bunkazai/rekishishiryou/k-14.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://www.pref.ishikawa.lg.jp/kyoiku/bunkazai/rekishishiryou/k-14.html",
+      "bytes": 25827,
+      "contentType": "text/html",
+      "title": "中山家関係資料・本多政重・政長関係資料 附 火事装束 | 石川県"
+    },
+    {
+      "url": "https://www.pref.ishikawa.lg.jp/kyoiku/seisaku/kaigi/h19/18/18-4-5.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://www.pref.ishikawa.lg.jp/kyoiku/seisaku/kaigi/h19/18/18-4-5.html",
+      "bytes": 23281,
+      "contentType": "text/html",
+      "title": "上時国家文書 | 石川県"
+    },
+    {
+      "url": "https://www.pref.toyama.jp/documents/14551/152.pdf#page=5",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://www.pref.toyama.jp/documents/14551/152.pdf",
+      "bytes": 3256467,
+      "contentType": "application/pdf",
+      "pageCount": 8,
+      "fragmentFound": true
+    },
+    {
+      "url": "https://www.tangonotimei.com/wakasa/takahama/takahamajyo.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://www.tangonotimei.com/wakasa/takahama/takahamajyo.html",
+      "bytes": 102768,
+      "contentType": "text/html",
+      "title": "若狭高浜城(福井県大飯郡高浜町事代）"
+    },
+    {
+      "url": "https://www.town.fukui-mihama.lg.jp/uploaded/attachment/1897.pdf#page=3",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://www.town.fukui-mihama.lg.jp/uploaded/attachment/1897.pdf",
+      "bytes": 3701817,
+      "contentType": "application/pdf",
+      "pageCount": 4,
+      "fragmentFound": true
+    },
+    {
+      "url": "https://www.town.fukui-wakasa.lg.jp/soshiki/kankoumatizukurika/gyomuannai/1/3/3220.html",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://www.town.fukui-wakasa.lg.jp/soshiki/kankoumatizukurika/gyomuannai/1/3/3220.html",
+      "bytes": 49537,
+      "contentType": "text/html",
+      "title": "熊川宿 沼田氏ゆかりの地／若狭町"
+    },
+    {
+      "url": "https://www2.lib.kanazawa.ishikawa.jp/reference/kumiwake.pdf#page=6",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://www2.lib.kanazawa.ishikawa.jp/reference/kumiwake.pdf",
+      "bytes": 24875400,
+      "contentType": "application/pdf",
+      "pageCount": 115,
+      "fragmentFound": true
+    },
+    {
+      "url": "https://www2.lib.kanazawa.ishikawa.jp/reference/kumiwake.pdf#page=7",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://www2.lib.kanazawa.ishikawa.jp/reference/kumiwake.pdf",
+      "bytes": 24875400,
+      "contentType": "application/pdf",
+      "pageCount": 115,
+      "fragmentFound": true
+    },
+    {
+      "url": "https://www2.lib.kanazawa.ishikawa.jp/reference/kumiwake.pdf#page=8",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://www2.lib.kanazawa.ishikawa.jp/reference/kumiwake.pdf",
+      "bytes": 24875400,
+      "contentType": "application/pdf",
+      "pageCount": 115,
+      "fragmentFound": true
+    },
+    {
+      "url": "https://www2.lib.kanazawa.ishikawa.jp/reference/r-jirei.htm",
+      "checked": "2026-12-31",
+      "status": 200,
+      "finalUrl": "https://www2.lib.kanazawa.ishikawa.jp/reference/r-jirei.htm",
+      "bytes": 5093,
+      "contentType": "text/html; charset=UTF-8",
+      "title": "レファレンス事例"
+    }
+  ]
+}

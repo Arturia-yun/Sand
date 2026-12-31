@@ -18,6 +18,18 @@ SRC = Path(__file__).resolve().parent
 ROOT = SRC.parent
 REGIONS = '东北 关东 甲信 北陆 东海 近畿 中国地方 四国 九州'.split()
 KINDS = ['main', 'variant', 'banner']
+TOPICS = [('甲信', 'koshin'), ('关东', 'kanto'), ('北陆', 'hokuriku')]
+
+
+def label(item):
+    return item['clan'] + ('' if item.get('entityType') == 'group' else '家')
+
+
+def summary(items):
+    families = {a['clan'] for a in items if a.get('entityType') != 'group'}
+    groups = {a['clan'] for a in items if a.get('entityType') == 'group'}
+    return f'{len(items)} designs, {len(families)} families, {len(groups)} groups'
+
 # Game palettes apply only where the record has no documented or suggested colors.
 FIELDS = {
     '伊达': '233a47', '最上': '534262', '南部': '284b55', '后北条': '213958',
@@ -82,9 +94,21 @@ def tinted(alpha, ink, field=None):
     return out
 
 
+def display_image(alpha, item):
+    image = tinted(alpha, item['ink'], item['field'])
+    if 'upperInk' in item:
+        # The Mizoe banner uses vermilion waves over a separate black crest.
+        assert item['kind'] == 'banner' and 0 < item['upperLimit'] < 1
+        end = round(alpha.height * item['upperLimit'])
+        assert alpha.crop((0, end-1, alpha.width, end+1)).getbbox() is None
+        box = (0, 0, alpha.width, end)
+        image.paste(item['upperInk'], box, alpha.crop(box))
+    return image
+
+
 def export(item):
     key = item['id']
-    folder = ROOT / f"{REGIONS.index(item['region'])+1:02d}-{item['region']}" / (item['clan']+'家')
+    folder = ROOT / f"{REGIONS.index(item['region'])+1:02d}-{item['region']}" / label(item)
     folder.mkdir(parents=True, exist_ok=True)
     src = ROOT / item['source']
     original = key == 'takeda-furinkazan'
@@ -118,7 +142,7 @@ def export(item):
             # A standalone copy already has the original textured flag in the family folder.
             item['color'] = (folder / f'{key}.color.png').relative_to(ROOT).as_posix()
     else:
-        write('color', 'color', tinted(layout, item['ink'], item['field']))
+        write('color', 'color', display_image(layout, item))
     return item
 
 
@@ -140,7 +164,7 @@ def validate(item):
         if k == 'black':
             assert abs(x0+x1-1024) <= 3 and abs(y0+y1-1024) <= 3
         if black.size == color.size and item['id'] != 'takeda-furinkazan':
-            rgb = tinted(a, item['ink'], item['field'])
+            rgb = display_image(a, item)
             assert ImageChops.difference(rgb, color.convert('RGB')).getbbox() is None
 
 
@@ -152,11 +176,17 @@ def main():
         items = list(pool.map(export, items))
         list(pool.map(validate, items))
     # Give each sprite its own gutter, including fully transparent white pixels.
-    rows = (len(items)+7)//8
+    # Preserve existing pixel coordinates. Extend to the right in 8-column
+    # strips after 256 cells, keeping height within 8192 pixels.
+    packed = sorted(items, key=lambda a: a['source'].startswith('src/hokuriku/'))
+    strips = (len(packed)+255)//256
+    atlas_width = 2048 << (strips-1).bit_length()
+    rows = min(32, (len(packed)+7)//8)
     atlas_height = 1 << (max(2048, rows*256)-1).bit_length()
-    atlas = Image.new('L', (2048, atlas_height))
-    for index, item in enumerate(items):
-        xy = (index%8 * 256, index//8 * 256)
+    atlas = Image.new('L', (atlas_width, atlas_height))
+    for index, item in enumerate(packed):
+        strip, cell = divmod(index, 256)
+        xy = (strip*2048 + cell%8 * 256, cell//8 * 256)
         alpha = Image.open(ROOT/item['white']).getchannel('A')
         atlas.paste(alpha.resize((256,256), Image.Resampling.LANCZOS), xy)
         item['atlasRect'] = [*xy, 256, 256]
@@ -172,13 +202,13 @@ def main():
             item['flagData'] = 'data:image/png;base64,' + b64encode(png).decode('ascii')
     data = json.dumps(items, ensure_ascii=False, separators=(',', ':'))
     (ROOT/'catalog.js').write_text('window.KAMON='+data+';\n', encoding='utf8')
-    for region, stem in [('甲信','koshin'), ('关东','kanto')]:
+    for region, stem in TOPICS:
         subset = [a for a in items if a['region'] == region]
         for item in subset:
             item.pop('maskData', None)
             item.pop('flagData', None)
         (ROOT/(stem+'.json')).write_text(json.dumps(subset, ensure_ascii=False, indent=2)+'\n', encoding='utf8')
-    print(len(items), 'designs,', len({a['clan'] for a in items}), 'families,', Counter(a['kind'] for a in items))
+    print(summary(items), Counter(a['kind'] for a in items))
 
 
 if __name__ == '__main__':

@@ -21,7 +21,30 @@
     "zh": "毘沙门天旗",
     "kind": "banner",
     "credit": "参照旗印资料独立重绘",
-    "colorNote": "按白地墨书复原。色值及落笔位置为近似值。"
+    "colorNote": "按白地墨书复原。色值及落笔位置为近似值。",
+    "clanJa": "上杉",
+    "reviewed": "2026-12-31",
+    "base": "春日山城",
+    "roles": [
+      "大名",
+      "关东管领"
+    ],
+    "affiliations": [
+      "上杉",
+      "长尾"
+    ],
+    "people": [
+      "上杉谦信（长尾景虎）",
+      "上杉景胜"
+    ],
+    "sortOrder": 1000,
+    "colorBasis": "reference",
+    "sourceNotes": {
+      "https://khirin.rekihaku.ac.jp/pid/nmjh_rekimin_h/10647084.html": "日本国立历史民俗博物馆调查记录，参照旗幅和图案尺寸。",
+      "https://joetsukankonavi.jp/spot/theme.php?id=1": "上杉家军旗的地方展示资料。"
+    },
+    "evidence": "传世军旗／馆藏调查",
+    "evidenceNote": "参照传世品重绘，形制与配色说明见上。人物字段仅供家族检索。"
   },
   "uesugi-ryu": {
     "name": "懸り乱れ龍の旗",
@@ -45,7 +68,30 @@
     "zh": "悬乱龙旗",
     "kind": "banner",
     "credit": "参照旗印资料独立重绘",
-    "colorNote": "按白地墨书复原。色值及落笔位置为近似值。"
+    "colorNote": "按白地墨书复原。色值及落笔位置为近似值。",
+    "clanJa": "上杉",
+    "reviewed": "2026-12-31",
+    "base": "春日山城",
+    "roles": [
+      "大名",
+      "关东管领"
+    ],
+    "affiliations": [
+      "上杉",
+      "长尾"
+    ],
+    "people": [
+      "上杉谦信（长尾景虎）",
+      "上杉景胜"
+    ],
+    "sortOrder": 1000,
+    "colorBasis": "reference",
+    "sourceNotes": {
+      "https://khirin.rekihaku.ac.jp/en/pid/nmjh_rekimin_h/10647085.html": "日本国立历史民俗博物馆调查记录，参照旗幅和图案尺寸。",
+      "https://joetsukankonavi.jp/spot/theme.php?id=1": "上杉家军旗的地方展示资料。"
+    },
+    "evidence": "传世军旗／馆藏调查",
+    "evidenceNote": "参照传世品重绘，形制与配色说明见上。人物字段仅供家族检索。"
   },
   "takeda-mukade": {
     "name": "百足の旗（使番）",

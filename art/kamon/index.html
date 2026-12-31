@@ -78,7 +78,7 @@
   .mono .tile img { background: #f5f1e7; padding: 6px }
   .tile .info { display: flex; justify-content: space-between; align-items: center; padding: 10px 5px 4px;
     color: var(--muted); width: 100%; font-size: 12px }
-  .kind { color: #64675d; font-size: 11px; letter-spacing: .08em; border: 1px solid #cec9bc; padding: 0 4px; border-radius: 2px }
+  .kind { color: #64675d; font-size: 11px; letter-spacing: .08em; border: 1px solid #cec9bc; padding: 0 4px; border-radius: 2px; white-space: nowrap }
   [data-kind=banner] .kind { color: var(--red); border-color: #d5a593 }
   .tile strong { padding: 1px 5px 5px; font: bold 17px/1.32 var(--serif); overflow-wrap: anywhere }
   .tile-context { padding: 0 5px 6px; color: var(--muted); font-size: 11px; overflow-wrap: anywhere }
@@ -210,7 +210,7 @@
   <section id="library" aria-label="纹样列表">
     <div class="filters">
       <div class="tabs" id="types" role="group" aria-label="类别"></div>
-      <select id="clan" aria-label="按家族筛选"></select>
+      <select id="clan" aria-label="按家族或团体筛选"></select>
       <select id="province" aria-label="按旧国筛选"></select>
       <select id="role" aria-label="按身份筛选"></select>
       <span id="matches" aria-live="polite"></span>
@@ -240,6 +240,10 @@
       <button id="export" disabled>导出透明 PNG</button>
       <label><input type="checkbox" id="solid">保留底色</label>
     </div>
+    <div class="palette" id="accent" hidden style="margin-top: 12px">
+      <div class="swatch"><label for="upper">旗面上纹</label><input id="upper" type="color"><input id="upper-hex" class="hex" aria-label="旗面上纹十六进制值" maxlength="7" spellcheck="false"></div>
+      <button id="unify" class="muted-button">与主纹同色</button>
+    </div>
     <div class="section">
       <h3>下载素材<span id="size"></span></h3><div id="files"></div>
     </div>
@@ -267,7 +271,19 @@
   const kind = {main:'主纹', variant:'别纹', banner:'旗印'};
   const mobile = matchMedia('(max-width:850px)');
   const unique = values => [...new Set(values)];
+  const groups = new Set(all.filter(a => a.entityType === 'group').map(a => a.clan));
+  const displayName = clan => groups.has(clan) ? clan : clan + '家';
+  function counts(items) {
+    const clans = unique(items.map(a => a.clan));
+    const groupCount = clans.filter(c => groups.has(c)).length;
+    const families = clans.length - groupCount;
+    return [families && families + ' 家族', groupCount && groupCount + ' 团体', items.length + ' 款'].filter(Boolean).join('　');
+  }
   const regions = unique(all.map(item => item.region));
+  const variants = {謙:'谦',続:'续',勝:'胜',長:'长',義:'义',為:'为',倉:'仓',発:'发',連:'连',綱:'纲',
+    當:'当',総:'总',溝:'沟',斎:'斋',実:'实',堅:'坚',頼:'赖',継:'继',黒:'黑',岡:'冈',広:'广',
+    遊:'游',豊:'丰',織:'织',徳:'德',経:'经',賢:'贤',時:'时',間:'间',鶴:'鹤',専:'专',護:'护',
+    維:'维',蔵:'藏',輝:'辉',従:'从',満:'满',顕:'显',見:'见',慶:'庆',楽:'乐'};
   const normalize = value => value.normalize('NFKC').toLowerCase().trim()
     .replace(/[毗比]沙/g,'毘沙').replace(/門/g,'门').replace(/龍/g,'龙').replace(/紋/g,'纹')
     .replace(/信濃|信州/g,'信浓').replace(/甲州/g,'甲斐').replace(/国人[众眾衆]/g,'国人')
@@ -275,18 +291,23 @@
     .replace(/上総/g,'上总').replace(/下総/g,'下总').replace(/常陸|常州/g,'常陆')
     .replace(/上州/g,'上野').replace(/野州/g,'下野').replace(/蘆野/g,'芦野')
     .replace(/那須/g,'那须').replace(/大関/g,'大关').replace(/佐竹家中/g,'佐竹 家臣')
-    .replace(/北条家中|北條家中/g,'后北条 家臣').replace(/後北条|北條/g,'后北条');
+    .replace(/北条家中|北條家中/g,'后北条 家臣').replace(/後北条|北條/g,'后北条')
+    .replace(/北陸道?|北陆道/g,'北陆').replace(/越後/g,'越后').replace(/加賀|賀州/g,'加贺')
+    .replace(/佐州/g,'佐渡').replace(/能州/g,'能登').replace(/若州/g,'若狭')
+    .replace(/揚北[衆眾众]|扬北[衆眾]/g,'扬北众').replace(/佐々/g,'佐佐')
+    .replace(/[\u3400-\u9fff]/g, char => variants[char] || char)
+    .replace(/(上杉|朝仓|能登畠山|前田|长尾|若狭武田|织田|丰臣|斯波)家中/g,'$1 家臣');
   const aliases = {'uesugi-bi':'比沙门天旗 毘旗 毗旗', 'takeda-mukade':'百足の旗 蜈蚣旗',
     'hojo-tsunanari-hachiman':'地黄八幡 黄八幡 北条纲成 北条綱成'};
   const japanese = {伊达:'伊達',后北条:'後北条',宇都宫:'宇都宮',千叶:'千葉',织田:'織田',德川:'徳川',丰臣:'豊臣',
     长宗我部:'長宗我部',能岛村上:'能島村上',岛津:'島津',龙造寺:'龍造寺'};
-  const terms = new Map(all.map(item => [item, normalize([item.region, item.clan+'家', item.province,
-    (item.clanJa || japanese[item.clan] || item.clan)+'家',item.zh, item.name, item.id, item.note,
+  const terms = new Map(all.map(item => [item, normalize([item.region, displayName(item.clan), item.province,
+    (item.clanJa || japanese[item.clan] || item.clan)+(groups.has(item.clan)?'':'家'),item.zh, item.name, item.id, item.note,
     item.base, ...(item.people || []), ...(item.roles || []), ...(item.affiliations || []),
     item.evidence, kind[item.kind], aliases[item.id]].join(' '))]));
   let current = all.find(item => item.id === 'takeda-mukade') || all[0];
   let activeTile, mask, flagMask;
-  $('totals').textContent = regions.length + ' 地区　' + unique(all.map(item => item.clan)).length + ' 家族　' + all.length + ' 款';
+  $('totals').textContent = regions.length + ' 地区　' + counts(all);
 
   function make(tag, text, cls) {
     const element = document.createElement(tag);
@@ -320,19 +341,21 @@
   function changeRegion() {
     const available = all.filter(a => !region.value || a.region === region.value);
     const clans = unique(available.map(a => a.clan));
-    $('clan').replaceChildren(new Option('全部家族',''), ...clans.map(c => new Option(c+'家',c)));
+    $('clan').replaceChildren(new Option(clans.some(c=>groups.has(c))?'家族与团体':'全部家族',''), ...clans.map(c => new Option(displayName(c),c)));
     $('province').replaceChildren(new Option('全部旧国',''), ...unique(available.map(a => a.province)).map(p => new Option(p,p)));
     $('role').replaceChildren(new Option('全部身份',''), ...unique(available.flatMap(a => a.roles || [])).map(r => new Option(r,r)));
     render();
   }
 
   function render() {
-    const words = normalize($('query').value).split(/\s+/);
+    const query = normalize($('query').value);
+    const words = query.split(/\s+/);
+    const exactId = all.some(a => a.id === query);
     const list = all.filter(a => (!region.value || a.region === region.value) &&
       (!type.value || type.value === a.kind) && (!$('clan').value || $('clan').value === a.clan) &&
       (!$('province').value || $('province').value === a.province) &&
       (!$('role').value || (a.roles || []).includes($('role').value)) &&
-      words.every(word => terms.get(a).includes(word)));
+      (exactId ? a.id === query : words.every(word => terms.get(a).includes(word))));
     $('matches').textContent = list.length + ' 款';
     $('empty').hidden = !!list.length;
     $('groups').classList.toggle('mono', style.value === 'black');
@@ -343,7 +366,7 @@
       const items = list.filter(a => a.region === area);
       if (!items.length) continue;
       const title = make('h2', area, 'group-title');
-      title.append(make('small', unique(items.map(a => a.clan)).length + ' 家族　' + items.length + ' 款'));
+      title.append(make('small', counts(items)));
       const grid = make('div', '', 'gallery');
       for (const item of items) {
         const tile = make('button', '', 'tile');
@@ -359,7 +382,7 @@
         };
         const image = new Image();
         image.alt = ''; image.loading = 'lazy'; image.src = item[style.value];
-        const info = make('span',item.clan+'家','info');
+        const info = make('span',displayName(item.clan),'info');
         info.append(make('span',kind[item.kind],'kind'));
         tile.append(image,info,make('strong',item.zh));
         if (item.roles?.length) tile.append(make('span', item.province+' · '+item.roles.join(' / '),'tile-context'));
@@ -392,7 +415,7 @@
   function show(item) {
     current = item;
     $('location').textContent = [item.region, item.province, kind[item.kind]].filter(Boolean).join('　/　');
-    $('title').textContent = item.clan + '家 · ' + item.zh;
+    $('title').textContent = displayName(item.clan) + ' · ' + item.zh;
     $('kana').textContent = item.name === item.zh ? '' : item.name;
     $('inspect').textContent = '试色与下载　' + $('title').textContent + '　↑';
     $('original').href = $('sample').src = item.color;
@@ -453,12 +476,14 @@
     reset();
   }
   function reset() {
-    $('ink').value = current.ink; $('field').value = current.field; recolor();
+    $('ink').value = current.ink; $('field').value = current.field;
+    $('upper').value = current.upperInk || current.ink; recolor();
   }
   function outputMask() { return $('layout').value === 'flag' ? flagMask : mask; }
   function updateSize() {
     const image = outputMask();
     const flag = $('layout').value === 'flag';
+    $('accent').hidden = !flag || !current.upperInk;
     $('piece').hidden = flag;
     $('flag-preview').hidden = !flag;
     $('preview-label').textContent = flag ? '旗面试色' : '棋子试色';
@@ -476,6 +501,11 @@
     ctx.globalCompositeOperation = 'source-in';
     ctx.fillStyle = $('ink').value;
     ctx.fillRect(0,0,canvas.width,canvas.height);
+    if (current.upperInk && source === flagMask) {
+      ctx.globalCompositeOperation = 'source-atop';
+      ctx.fillStyle = $('upper').value;
+      ctx.fillRect(0,0,canvas.width,Math.round(canvas.height * current.upperLimit));
+    }
     if (field) {
       ctx.globalCompositeOperation = 'destination-over';
       ctx.fillStyle = field;
@@ -486,6 +516,7 @@
   function recolor() {
     $('ink-hex').value = $('ink').value.toUpperCase();
     $('field-hex').value = $('field').value.toUpperCase();
+    $('upper-hex').value = $('upper').value.toUpperCase();
     $('token').style.setProperty('--field',$('field').value);
     draw($('token'));
     if (!$('flag-preview').hidden) {
@@ -495,7 +526,8 @@
       draw(canvas, $('field').value, flagMask);
     }
   }
-  for (const id of ['ink','field']) {
+  $('unify').onclick = () => { $('upper').value = $('ink').value; recolor(); };
+  for (const id of ['ink','field','upper']) {
     $(id).oninput = recolor;
     const hex = $(id+'-hex');
     hex.onfocus = () => hex.select();
@@ -516,6 +548,7 @@
     const source = outputMask();
     canvas.width = source.naturalWidth; canvas.height = source.naturalHeight;
     const name = [current.id, $('layout').value, $('ink').value.slice(1)];
+    if (!$('accent').hidden) name.push($('upper').value.slice(1));
     if ($('solid').checked) name.push($('field').value.slice(1));
     draw(canvas, $('solid').checked && $('field').value, source);
     canvas.toBlob(blob => {

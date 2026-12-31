@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-500 -500 1000 1000">
+<title>本间（佐渡） · 十六目結（佐州本間）</title>
+<g transform="rotate(45)">
+<path transform="translate(-255 -255)" fill-rule="evenodd" d="M-72-72 H72 V72 H-72Z M-17-17 V17 H17 V-17Z"/>
+<path transform="translate(-85 -255)" fill-rule="evenodd" d="M-72-72 H72 V72 H-72Z M-17-17 V17 H17 V-17Z"/>
+<path transform="translate(85 -255)" fill-rule="evenodd" d="M-72-72 H72 V72 H-72Z M-17-17 V17 H17 V-17Z"/>
+<path transform="translate(255 -255)" fill-rule="evenodd" d="M-72-72 H72 V72 H-72Z M-17-17 V17 H17 V-17Z"/>
+<path transform="translate(-255 -85)" fill-rule="evenodd" d="M-72-72 H72 V72 H-72Z M-17-17 V17 H17 V-17Z"/>
+<path transform="translate(-85 -85)" fill-rule="evenodd" d="M-72-72 H72 V72 H-72Z M-17-17 V17 H17 V-17Z"/>
+<path transform="translate(85 -85)" fill-rule="evenodd" d="M-72-72 H72 V72 H-72Z M-17-17 V17 H17 V-17Z"/>
+<path transform="translate(255 -85)" fill-rule="evenodd" d="M-72-72 H72 V72 H-72Z M-17-17 V17 H17 V-17Z"/>
+<path transform="translate(-255 85)" fill-rule="evenodd" d="M-72-72 H72 V72 H-72Z M-17-17 V17 H17 V-17Z"/>
+<path transform="translate(-85 85)" fill-rule="evenodd" d="M-72-72 H72 V72 H-72Z M-17-17 V17 H17 V-17Z"/>
+<path transform="translate(85 85)" fill-rule="evenodd" d="M-72-72 H72 V72 H-72Z M-17-17 V17 H17 V-17Z"/>
+<path transform="translate(255 85)" fill-rule="evenodd" d="M-72-72 H72 V72 H-72Z M-17-17 V17 H17 V-17Z"/>
+<path transform="translate(-255 255)" fill-rule="evenodd" d="M-72-72 H72 V72 H-72Z M-17-17 V17 H17 V-17Z"/>
+<path transform="translate(-85 255)" fill-rule="evenodd" d="M-72-72 H72 V72 H-72Z M-17-17 V17 H17 V-17Z"/>
+<path transform="translate(85 255)" fill-rule="evenodd" d="M-72-72 H72 V72 H-72Z M-17-17 V17 H17 V-17Z"/>
+<path transform="translate(255 255)" fill-rule="evenodd" d="M-72-72 H72 V72 H-72Z M-17-17 V17 H17 V-17Z"/>
+</g>
+</svg>
