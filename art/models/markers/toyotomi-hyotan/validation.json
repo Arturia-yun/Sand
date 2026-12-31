@@ -1,0 +1,76 @@
+{
+  "blender": "4.5.3 LTS",
+  "master": {
+    "size_bytes": 9891037,
+    "sha256": "e74786d207470fd1cdcce7feac55afaa4db810f78d464698ca7604ff436875a2",
+    "objects": 383,
+    "packed_images": 5,
+    "ribbons": 24,
+    "intersecting_ribbon_pairs": 0,
+    "connected_components": 1,
+    "closed_inlays": [
+      "Kiri | gilt lacquer on top",
+      "Kiri | gold front inlay"
+    ]
+  },
+  "viewer": {
+    "size_bytes": 23381651,
+    "sha256": "eb369e23d6a16bc616aac0c4b7c41e939a10e80e891f5844ba9a6e0719cfe8b3"
+  },
+  "full": {
+    "size_bytes": 16281264,
+    "sha256": "62fe86153dc9d72bfe7b2ce3ec809bffcb83d0fdc6f4ff72945e61112ff84851",
+    "nodes": [
+      "Plinth",
+      "Staff",
+      "Gourd",
+      "Ribbons"
+    ],
+    "triangles": 319460,
+    "primitives": 16,
+    "images": 5,
+    "roundtrip_blender_xyz_metres": [
+      [
+        -0.72,
+        0.72
+      ],
+      [
+        -0.72,
+        0.72
+      ],
+      [
+        0.0,
+        4.330014
+      ]
+    ],
+    "viewer_payload_matches": true
+  },
+  "map": {
+    "size_bytes": 606984,
+    "sha256": "9d757b54d42b830ccf158cb5b94e9cb296a9b79a89c9148613332a3732dfa0f7",
+    "nodes": [
+      "Plinth",
+      "Staff",
+      "Gourd",
+      "Ribbons"
+    ],
+    "triangles": 13914,
+    "primitives": 10,
+    "images": 5,
+    "roundtrip_blender_xyz_metres": [
+      [
+        -0.72,
+        0.72
+      ],
+      [
+        -0.72,
+        0.72
+      ],
+      [
+        0.0,
+        4.33
+      ]
+    ],
+    "viewer_payload_matches": true
+  }
+}

@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#10191f">
+  <title>金瓢箪马印 · 丰臣秀吉</title>
+  <style>
+    * { box-sizing:border-box }
+    :root {
+      color-scheme:dark;
+      --ink:#faf6ec;
+      --gold:#e6c68b;
+      --dim:#b6bfc2;
+      --line:#e2cea93b;
+      --bar:#0e181eeb;
+      --tint:#e9c8901e;
+      --active:#ead0a1;
+      --on-active:#25201a;
+      --glow:#58676a;
+      --middle:#2d3c42;
+      --edge:#0b141b;
+      --margin:clamp(20px,4.2vw,76px);
+      --top:calc(clamp(20px,5vh,62px) + env(safe-area-inset-top));
+      --bottom:calc(clamp(20px,4vh,48px) + env(safe-area-inset-bottom));
+    }
+    body.light {
+      color-scheme:light;
+      --ink:#232524;
+      --gold:#704717;
+      --dim:#414848;
+      --line:#53412833;
+      --bar:#fffcf1ec;
+      --tint:#76501a16;
+      --active:#32383a;
+      --on-active:#fffbf3;
+      --glow:#fcf6e7;
+      --middle:#dfdbcc;
+      --edge:#b9b9ae;
+    }
+    body {
+      margin:0;
+      overflow:hidden;
+      min-height:100vh;
+      min-height:100dvh;
+      background:radial-gradient(ellipse 60% 78% at 50% 50%,var(--glow) 0,var(--middle) 51%,var(--edge) 100%);
+      color:var(--ink);
+      font:14px/1.45 'PingFang SC','Microsoft YaHei UI',system-ui,sans-serif;
+      user-select:none;
+      -webkit-user-select:none;
+      -webkit-tap-highlight-color:transparent;
+    }
+    body::before {
+      content:'';
+      position:fixed;
+      inset:0;
+      opacity:.06;
+      pointer-events:none;
+      background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E");
+    }
+    #stage { display:block; position:fixed; inset:0; width:100%; height:100%; outline:none; touch-action:none; cursor:grab }
+    #stage:active { cursor:grabbing }
+    header { position:fixed; top:var(--top); left:calc(var(--margin) + env(safe-area-inset-left)); pointer-events:none }
+    .owner { display:flex; align-items:center; gap:12px; color:var(--gold); font-size:16px; letter-spacing:.28em }
+    .owner svg { display:block; width:37px; height:37px }
+    h1 { margin:.22em 0 0 -.045em; font:500 clamp(38px,4.2vw,68px)/1.28 'Noto Serif SC','Songti SC','STSong','SimSun',serif; letter-spacing:.09em }
+    button {
+      display:flex;
+      flex:none;
+      justify-content:center;
+      align-items:center;
+      gap:7px;
+      padding:0 16px;
+      border-radius:6px;
+      height:40px;
+      border:0;
+      color:var(--ink);
+      background:transparent;
+      font:inherit;
+      white-space:nowrap;
+      cursor:pointer;
+      transition:color .16s,background .16s;
+    }
+    button svg { width:19px; height:19px; stroke:currentColor; stroke-width:1.55; stroke-linecap:round; stroke-linejoin:round; fill:none }
+    button:focus-visible { outline:2px solid var(--gold); outline-offset:2px }
+    button:disabled { opacity:.6; cursor:default }
+    aside, nav, .levels { display:flex; align-items:center }
+    aside { position:fixed; right:calc(var(--margin) + env(safe-area-inset-right)); top:var(--top); gap:12px }
+    nav, .levels, #theme { border:1px solid var(--line); background:var(--bar); box-shadow:0 4px 22px #070c101f }
+    nav, .levels { padding:4px; border-radius:10px; gap:2px }
+    .levels button { font-size:13px; height:34px; padding:0 15px }
+    .levels [aria-pressed=true] { background:var(--active); color:var(--on-active); font-weight:600 }
+    #theme, #reset { width:42px; padding:0 }
+    #theme { width:44px; height:44px; border-radius:10px }
+    .moon, .light .sun { display:none }
+    .light .moon { display:block }
+    footer { position:fixed; bottom:var(--bottom); left:50%; transform:translateX(-50%); width:max-content; text-align:center; pointer-events:none }
+    nav { pointer-events:auto }
+    nav [aria-pressed=true] { background:var(--tint); color:var(--gold) }
+    nav i { width:1px; height:18px; margin-inline:5px; background:var(--line) }
+    .help { display:block; margin:12px 0 0; color:var(--dim); font-size:12px; letter-spacing:.07em }
+    .touch { display:none }
+    #status {
+      position:fixed; bottom:48%; left:50%; transform:translate(-50%,50%);
+      padding:9px 15px; background:var(--bar); text-align:center; border-radius:7px;
+      width:max-content; max-width:85vw; font-size:13px;
+    }
+    #poster img { position:fixed; inset:0 0 auto; width:100%; height:calc(100% - var(--bottom) - 42px); object-fit:contain }
+    .static #status { bottom:var(--bottom); transform:translate(-50%,0); max-width:94vw }
+    .static { background:#07131d; --ink:#faf6ec; --gold:#e6c68b; --bar:#101e28 }
+    .static aside { display:none }
+    @media(max-width:900px) {
+      .static #poster img { top:calc(var(--top) + 81px); height:calc(100% - var(--top) - var(--bottom) - 153px) }
+      .static header { width:100%; left:0; display:flex; flex-flow:column; align-items:center }
+      .static #status { font-size:12px }
+    }
+    .static nav, .static .help, .static .levels { display:none }
+    @media(hover:hover) { button:not(:disabled):not([aria-pressed=true]):hover, #theme:not(:disabled):hover { color:var(--gold); background:var(--tint) } }
+    @media(pointer:coarse) { .desktop { display:none } .touch { display:block } }
+    @media(min-width:1060px) and (min-height:600px) {
+      footer { position:static; transform:none }
+      nav { position:fixed; bottom:var(--bottom); left:50%; transform:translateX(-50%) }
+      .help { position:fixed; bottom:calc(var(--bottom) + 16px); left:calc(var(--margin) + env(safe-area-inset-left)); margin:0 }
+    }
+    @media(max-width:800px) {
+      :root { --margin:clamp(14px,4.8vw,32px); --top:calc(21px + env(safe-area-inset-top)); --bottom:calc(16px + env(safe-area-inset-bottom)) }
+      h1 { font-size:clamp(22px,6.45vw,36px); margin-top:.32em; letter-spacing:.055em }
+      .owner { font-size:13px; gap:8px; letter-spacing:.22em }
+      .owner svg { width:26px; height:26px }
+      aside { gap:7px }
+      .levels { padding:3px; border-radius:9px }
+      .levels button { padding:0 10px; height:32px; font-size:12px }
+      #theme { height:40px; width:40px; border-radius:9px }
+      nav button { font-size:13px; padding-inline:clamp(8px,2vw,15px); gap:5px }
+      nav i { margin-inline:2px }
+      button svg { width:17px; height:17px }
+      .help { font-size:11px; letter-spacing:0 }
+    }
+    @media(max-width:380px) {
+      .levels button { padding:0 8px }
+      .owner { font-size:12px; gap:6px }
+      aside { gap:5px }
+      nav { gap:0 }
+      nav button { padding-inline:8px }
+      #reset { width:36px }
+      .view-icon { display:none }
+    }
+    @media(max-height:560px) {
+      :root { --top:calc(12px + env(safe-area-inset-top)); --bottom:calc(10px + env(safe-area-inset-bottom)); --margin:16px }
+      h1 { font-size:25px; margin-top:4px }
+      .owner { font-size:12px; gap:7px }
+      .owner svg { width:23px; height:23px }
+      .help { display:none }
+      .levels,nav { padding:3px }
+      .levels button, nav button { height:32px; font-size:12px; padding-inline:10px }
+      #theme { width:40px; height:40px }
+    }
+    @media(prefers-reduced-motion:reduce) { button { transition:none } }
+  </style>
+</head>
+<body>
+  <canvas id="stage" aria-label="金瓢箪马印三维模型。拖动旋转，滚轮缩放，右键拖动平移。按数字键 1 到 4 切换视角，按 R 复位。"></canvas>
+  <div id="poster" hidden><!-- POSTER --></div>
+  <header>
+    <div class="owner"><!-- CREST -->丰臣秀吉</div>
+    <h1>金瓢箪马印</h1>
+  </header>
+  <aside aria-label="显示设置">
+    <div class="levels" role="group" aria-label="模型版本">
+      <button type="button" data-model="full" aria-pressed="true" disabled>精细版</button>
+      <button type="button" data-model="map" aria-pressed="false" disabled>地图版</button>
+    </div>
+    <button type="button" id="theme" title="切换背景明暗 (L)" aria-label="浅色背景" aria-pressed="false">
+      <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+      <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 3a9 9 0 1 0 11 11A8 8 0 0 1 10 3Z"/></svg>
+    </button>
+  </aside>
+  <footer>
+    <nav aria-label="切换视角">
+      <button type="button" data-view="whole" title="整体 (1)" aria-pressed="true" disabled>
+        <svg class="view-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 21 7v10l-9 5-9-5V7Zm0 20V12l9-5M3 7l9 5"/></svg>整体
+      </button>
+      <button type="button" data-view="head" title="马印 (2)" aria-pressed="false" disabled>
+        <svg class="view-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c6.5 0 8.6 6.5 4.5 10-1.2 1-1.4 1.6-.5 3 1.7 2.7-.5 5.3-4 5.3S6.3 17.7 8 15c.9-1.4.7-2-.5-3C3.4 8.5 5.5 2 12 2Zm0 18.3V22M9 13h6"/></svg>马印
+      </button>
+      <button type="button" data-view="base" title="底座 (3)" aria-pressed="false" disabled>
+        <svg class="view-icon" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="11.5" rx="9.4" ry="3.8"/><path d="M2.6 11.5v4.3c0 5.2 18.8 5.2 18.8 0v-4.3M10.5 4v6.8c0 1.2 3 1.2 3 0V4"/></svg>底座
+      </button>
+      <button type="button" data-view="above" title="俯视 (4)" aria-pressed="false" disabled>
+        <svg class="view-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m2 14 10-4 10 4-10 4Zm0 4 10 4 10-4M12 2v5m-3-3 3 3 3-3"/></svg>俯视
+      </button>
+      <i aria-hidden="true"></i>
+      <button type="button" id="reset" title="恢复初始视角和版本 (R)" aria-label="恢复初始视角和版本" disabled>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 4.5v6h6m-6 0a8.55 8.55 0 1 1 1.7 7"/></svg>
+      </button>
+    </nav>
+    <small class="help desktop">拖动旋转　·　滚轮缩放　·　右键平移</small>
+    <small class="help touch">单指旋转　·　双指缩放或平移</small>
+  </footer>
+  <div id="status" role="status">正在载入马印…</div>
+  <noscript>请启用 JavaScript 查看三维模型。</noscript>
+  <script id="full" type="application/octet-stream">/* FULL_GLB */</script>
+  <script id="map" type="application/octet-stream">/* MAP_GLB */</script>
+  <!-- THREE_LICENSE -->
+  <script>/* VIEWER */</script>
+</body>
+</html>
