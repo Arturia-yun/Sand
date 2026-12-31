@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#d8d5ca">
+  <title>织田信长 · 金唐伞马印 | SAND</title>
+  <style>
+    * { box-sizing:border-box }
+    :root {
+      color-scheme:light;
+      --ink:#242728;
+      --line:#41372e34;
+      --accent:#913829;
+      --edge:clamp(24px,3.3vw,60px);
+      --top:calc(var(--edge) + env(safe-area-inset-top));
+    }
+    body {
+      margin:0;
+      min-height:100vh;
+      min-height:100dvh;
+      overflow:hidden;
+      background:radial-gradient(ellipse at 50% 64%,#ebe7dc 0%,#d5d5cc 49%,#b8bfbe 100%);
+      color:var(--ink);
+      font:14px/1.45 'Microsoft YaHei UI','PingFang SC',system-ui,sans-serif;
+      user-select:none;
+    }
+    #stage { display:block; position:fixed; inset:0; width:100%; height:100%; touch-action:none; cursor:grab }
+    #stage:active { cursor:grabbing }
+    header, aside { display:flex; align-items:center; position:fixed; top:var(--top) }
+    header { left:calc(var(--edge) + env(safe-area-inset-left)); gap:16px; pointer-events:none }
+    header svg { width:clamp(49px,4.4vw,77px); color:var(--accent) }
+    h1 { margin:0; font:600 clamp(31px,2.86vw,51px)/1.12 'Songti SC','STSong','SimSun',serif; letter-spacing:.065em }
+    header p { display:flex; align-items:center; gap:10px; margin:7px 0 0 2px; font-size:13px; letter-spacing:.16em }
+    header p span { color:#484b48; font:500 10px/1.3 Arial,sans-serif; letter-spacing:.18em }
+    header p i, nav i { display:block; width:1px; height:11px; background:var(--line) }
+    aside { right:calc(var(--edge) + env(safe-area-inset-right)); gap:10px }
+    .tray { display:flex; align-items:center; gap:2px; padding:4px; background:#faf8f1e8; border:1px solid #fffafa8e; border-radius:9px; box-shadow:0 2px 6px #2117040c,0 10px 26px #21170409 }
+    button {
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:7px;
+      height:36px;
+      padding:0 14px;
+      border:0;
+      border-radius:6px;
+      background:transparent;
+      color:inherit;
+      font:inherit;
+      white-space:nowrap;
+      cursor:pointer;
+      touch-action:manipulation;
+      transition:background .16s,color .16s;
+    }
+    button:focus-visible { outline:2px solid var(--accent); outline-offset:1px }
+    button[aria-pressed=true] { background:var(--ink); color:#fffdf4 }
+    button:disabled { cursor:default; opacity:.46 }
+    button svg { width:18px; height:18px; fill:none; stroke:currentColor; stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round }
+    aside button { height:32px; font-size:13px; padding:0 12px }
+    #mount { height:42px; padding:0 14px; gap:7px; color:var(--ink); background:#faf8f1e8 }
+    #mount[aria-pressed=true] .strike { display:none }
+    #mount[aria-pressed=false] { color:#454744; background:#faf8f197 }
+    #mount[aria-pressed=false] span { text-decoration:line-through }
+    footer {
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      gap:11px;
+      position:fixed;
+      bottom:calc(clamp(16px,3.4vh,48px) + env(safe-area-inset-bottom));
+      left:50%;
+      transform:translateX(-50%);
+      width:max-content;
+      max-width:calc(100% - 10px - env(safe-area-inset-left) - env(safe-area-inset-right));
+    }
+    nav i { margin:0 4px; height:19px }
+    #reset { width:38px; padding:0 }
+    footer small { color:#494d49; font-size:12px; line-height:1.45; pointer-events:none; background:#eeeae0ed; padding:3px 10px; border-radius:5px }
+    .touch { display:none }
+    #status, noscript { position:fixed; top:48%; left:50%; transform:translate(-50%,-50%); margin:0; padding:9px 14px; text-align:center; background:#faf8f1ed; border-radius:7px }
+    @media(hover:hover) {
+      button:enabled:not([aria-pressed=true]):hover { background:#27242312 }
+      #mount:enabled:hover { background:#fffdf8 }
+    }
+    @media(pointer:coarse) { .desktop { display:none } .touch { display:block } }
+    @media(max-width:920px) {
+      :root { --edge:22px }
+      header { gap:11px }
+      header svg { width:43px }
+      h1 { font-size:29px }
+      header p { font-size:11px; margin-top:4px; gap:8px }
+      header p span { font-size:9px; letter-spacing:.12em }
+      nav button { padding:0 10px; font-size:13px; gap:5px }
+    }
+    @media(max-width:620px), (max-height:550px) {
+      :root { --edge:15px }
+      aside { gap:7px }
+      header { gap:9px }
+      header svg { width:37px }
+      h1 { font-size:24px }
+      header p { font-size:11px; margin:3px 0 0 1px; gap:6px; letter-spacing:.06em }
+      header p span { font-size:8px; letter-spacing:.06em }
+      aside button { height:31px; font-size:12px; padding:0 10px }
+      #mount { height:41px; font-size:12px; padding:0 11px }
+      nav button { height:34px; font-size:13px; padding:0 clamp(7px,2.4vw,12px) }
+      nav button[data-view] svg { display:none }
+      nav i { margin:0 2px }
+      #reset { width:34px }
+      footer { gap:8px; bottom:calc(13px + env(safe-area-inset-bottom)) }
+      footer small { font-size:11px }
+    }
+    @media(max-width:468px) {
+      :root { --edge:clamp(12px,4vw,18px) }
+      header { gap:9px }
+      header svg { width:clamp(37px,10.4vw,47px) }
+      h1 { font-size:clamp(23px,6.3vw,29px) }
+      aside { flex-direction:column; align-items:flex-end; gap:6px }
+      aside button { height:30px; padding:0 9px }
+      #mount { height:34px; padding:0 11px }
+    }
+    @media(max-width:355px) {
+      :root { --edge:10px }
+      nav button { padding:0 7px; font-size:12px }
+      header { gap:6px }
+      h1 { font-size:21px }
+      aside button { padding:0 7px }
+    }
+    @media(max-height:550px) {
+      :root { --edge:12px }
+      footer { bottom:calc(8px + env(safe-area-inset-bottom)) }
+      footer small { display:none !important }
+      nav.tray { padding:3px }
+      nav button { height:31px }
+    }
+    @media(prefers-reduced-motion:reduce) { button { transition:none } }
+  </style>
+</head>
+<body>
+  <canvas id="stage" aria-label="织田信长金唐伞马印三维模型。拖动旋转，滚轮或双指缩放，右键或双指拖动平移。"></canvas>
+  <header>
+    <!-- CREST -->
+    <div><h1>金唐伞马印</h1><p>织田信长<i aria-hidden="true"></i><span lang="en">ODA NOBUNAGA</span></p></div>
+  </header>
+  <aside aria-label="显示选项">
+    <div class="tray" role="group" aria-label="模型版本">
+      <button type="button" disabled data-model="full" aria-pressed="true">精细版</button>
+      <button type="button" disabled data-model="map" aria-pressed="false">地图版</button>
+    </div>
+    <button class="tray" id="mount" type="button" disabled aria-pressed="true" title="显示或隐藏底座 (B)" aria-label="显示底座">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12Q12 -2 22 12Q12 26 2 12Z"/><circle cx="12" cy="12" r="3"/><path class="strike" d="M3 3L21 21"/></svg><span>底座</span>
+    </button>
+  </aside>
+  <footer>
+    <nav class="tray" aria-label="查看角度">
+      <button type="button" disabled data-view="hero" aria-pressed="true" title="完整马印 (1)">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V4H8M16 4H21V9M21 15V20H16M8 20H3V15"/></svg>全景
+      </button>
+      <button type="button" disabled data-view="crown" aria-pressed="false" title="金唐伞近观 (2)">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.6"/><path d="M7 10H13M10 7V13M15 15L21 21"/></svg>近观
+      </button>
+      <button type="button" disabled data-view="inside" aria-pressed="false" title="仰视伞内 (3)">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4M7 9L12 4L17 9M3 16Q12 23 21 16"/></svg>仰视
+      </button>
+      <button type="button" disabled data-view="top" aria-pressed="false" title="俯视伞面 (4)">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4V20M7 15L12 20L17 15M3 8Q12 1 21 8"/></svg>俯视
+      </button>
+      <button type="button" disabled data-view="base" aria-pressed="false" title="底座近观 (5)">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="9" rx="9" ry="3.75"/><path d="M3 9V15A9 3.75 0 0 0 21 15V9"/></svg>底座
+      </button>
+      <i aria-hidden="true"></i>
+      <button type="button" disabled id="reset" title="复位 (R)" aria-label="复位">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4V10H9M3 10A9 9 0 1 1 4 17"/></svg>
+      </button>
+    </nav>
+    <small class="desktop">拖动旋转　·　滚轮缩放　·　右键拖动平移</small>
+    <small class="touch">单指旋转　·　双指缩放或平移</small>
+  </footer>
+  <p id="status" role="status">正在载入马印…</p>
+  <noscript>请开启 JavaScript 查看三维模型。</noscript>
+  <script id="full" type="application/octet-stream">/* FULL_GLB */</script>
+  <script id="map" type="application/octet-stream">/* MAP_GLB */</script>
+  <!-- THREE_LICENSE -->
+  <script>/* VIEWER */</script>
+</body>
+</html>
