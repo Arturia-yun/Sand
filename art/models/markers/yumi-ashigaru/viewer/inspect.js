@@ -105,7 +105,9 @@ async function start() {
   }
   const models = await Promise.all(variants.map(load));
 
-  let view = 'hero', tween = null, raf = null;
+  const knownView = id => presets.some(b => b.dataset.view === id);
+  const initial = location.hash.slice(1);
+  let view = knownView(initial) ? initial : 'hero', tween = null, raf = null;
   const update = () => { if (!raf) raf = requestAnimationFrame(draw); };
   let current, showBase = true;
   function setBase(visible) {
@@ -139,7 +141,7 @@ async function start() {
   function fit(id) {
     const w = canvas.clientWidth, h = canvas.clientHeight;
     const narrow = w / h < .96;
-    const angles = { hero:[13,6], draw:[narrow ? 32 : 22,4], back:[156,11], table:[16,49], face:[narrow ? 42 : 53,0], shin:[narrow ? 37 : 10,9] };
+    const angles = { hero:[13,6], draw:[narrow ? 32 : 22,4], back:[156,11], table:[16,49], face:[narrow ? 42 : 53,0], shin:[narrow ? 37 : 10,9], trousers:[8,7], neck:[139,4] };
     const [yaw, altitude] = angles[id].map(THREE.MathUtils.degToRad);
     const direction = new V().setFromSphericalCoords(1, Math.PI/2-altitude, yaw);
     const right = new V(Math.cos(yaw),0,-Math.sin(yaw));
@@ -147,7 +149,11 @@ async function start() {
     const target = new V(0,1.08,0);
     let spanX = narrow ? .49 : .77, spanY = .46;
     if (id === 'face') target.set(.018,1.489,.079);
-    else if (id === 'shin') {
+    else if (id === 'trousers') {
+      target.set(.005,.563,.006); spanX=.928; spanY=.64;
+    } else if (id === 'neck') {
+      target.set(-.006,1.456,.066); spanX=.396; spanY=.358;
+    } else if (id === 'shin') {
       // Portrait orientation isolates the left shin to retain useful scale.
       if (narrow) target.set(.291,.292,.021);
       else target.set(.008,.308,.004);
@@ -172,7 +178,7 @@ async function start() {
       target.addScaledVector(right,(r+l)/2).addScaledVector(up,(t+b)/2);
     }
     const bottom = h - el('footer').getBoundingClientRect().top + (h<500 ? 8 : 18);
-    const top = (narrow || w<730 || id === 'draw' || id === 'shin') ? el('header').getBoundingClientRect().bottom + 12 : h*.055;
+    const top = (narrow || w<730 || ['draw','shin','trousers','neck'].includes(id)) ? el('header').getBoundingClientRect().bottom + 12 : h*.055;
     const zoom = Math.min(.91*w/spanX, Math.max(.42*h,h-top-bottom)/spanY)/h;
     target.addScaledVector(up,(top-bottom)/(2*h*zoom));
     return { yaw, altitude, target, zoom };
@@ -186,7 +192,7 @@ async function start() {
   }
   function select(id) {
     view = id;
-    if (id) document.body.classList.toggle('closeup', ['face','draw','shin'].includes(id));
+    if (id) document.body.classList.toggle('closeup', ['face','draw','shin','trousers','neck'].includes(id));
     for (const button of presets) button.setAttribute('aria-pressed', String(button.dataset.view === id));
   }
   function choose(id, animate = true) {
@@ -243,7 +249,11 @@ async function start() {
     if (key === 'r') reset.click();
     if (key === 'b') plinth.click();
     if (key === 'm') switchModel(current === models[0] ? models[1] : models[0]);
-    if (/^[1-6]$/.test(event.key)) presets[Number(event.key)-1].click();
+    if (/^[1-8]$/.test(event.key)) presets[Number(event.key)-1].click();
+  });
+  window.addEventListener('hashchange', () => {
+    const id = location.hash.slice(1);
+    if (knownView(id)) choose(id);
   });
   window.addEventListener('resize', resize);
   canvas.addEventListener('webglcontextrestored', () => { renderer.shadowMap.needsUpdate = true; update(); });

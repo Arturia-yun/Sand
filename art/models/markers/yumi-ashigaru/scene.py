@@ -1,5 +1,7 @@
 """Shared model assembly, lighting, and cameras for the editable study."""
 from kit import *
+import sys
+from pathlib import Path
 import kit, upper, archery, stance, portrait_yumi, cuirass, quiver, fittings, trousers, kabuto
 
 def surface_finish():
@@ -93,11 +95,14 @@ def build_figure():
     group('01 · Suneate, kyahan and waraji',person); stance.build()
     group('02 · Dō, obi and kusazuri',person); cuirass.build()
     trousers.fit_under_armour()
-    if 'settle' not in __import__('sys').argv:trousers.settle_from_cache()
-    if 'settle' not in __import__('sys').argv:trousers.finish_fit()
+    if 'settle' not in sys.argv:
+        sys.path.insert(1, str(Path(__file__).resolve().parent.parent))
+        from fitted_hakama import tailor
+        trousers.settle_from_cache()
+        tailor('yumi')
     group('03 · Kosode and kote',person); upper.arms()
     group('04 · Tenouchi and yugake',person); upper.push_hand(); upper.draw_hand()
-    group('05 · Archer',person); upper.neck()
+    group('05 · Archer',person)
     j=len(objects); portrait_yumi.build()
     for ob in objects[j:]:ob.data.transform(upper.HEAD)
     group('06 · Kabuto',person); kabuto.build()
@@ -179,6 +184,8 @@ views={
  'head-front':(73,2,1350,1440,(-.015,-.055,1.493),.465),
  'head-side':(-17,3,1350,1440,(-.015,-.055,1.493),.465),
  'head-back':(-107,6,1350,1440,(-.015,-.055,1.493),.465),
+ 'neck-side':(139,4,1536,1215,(-.006,-.066,1.44),.424),
+ 'neck-back':(-122,16,1536,1215,(-.006,-.066,1.44),.39),
 }
 def set_view(key):
     az,alt,w,h,target,scale=views[key]; az,alt=map(radians,(az,alt))

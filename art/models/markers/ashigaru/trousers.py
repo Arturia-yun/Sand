@@ -87,7 +87,7 @@ def build_leg(tag, ankle, knee, hip, side):
     thickness.offset=-1
     ob['garment'] = 'loose work hakama'
     ob['fabric_thickness_m'] = .00035
-    ob['revision'] = 4
+    ob['revision'] = 5
     # Subtle stitched side seam, kept close enough to follow the actual cloth.
     angle = side*1.62
     ps = [point(z,angle) for z in heights[4:-4]]
@@ -95,7 +95,7 @@ def build_leg(tag, ankle, knee, hip, side):
     return ob
 
 
-def fit_under_armour(post=False):
+def fit_under_armour():
     """Shape the concealed seat to a smooth envelope inside the skirt.
 
     This broad envelope has continuously varying tangents. It deliberately
@@ -105,22 +105,13 @@ def fit_under_armour(post=False):
     envelope=[(.54,.49,.60,.43),(.61,.37,.46,.32),(.68,.284,.348,.235),
               (.75,.245,.265,.190),(.82,.207,.193,.155),
               (.89,.174,.138,.124),(.946,.150,.112,.107)]
-    if post:
-        envelope=[(.54,.49,.60,.43),(.61,.315,.46,.245),(.68,.250,.348,.180),
-                  (.75,.232,.265,.164),(.82,.207,.193,.150),
-                  (.89,.174,.138,.124),(.946,.150,.112,.107)]
     center=V((-.007,-.023,0))
     for ob in bpy.context.scene.objects:
         if not ('gathered work trousers' in ob.name or 'trouser seam' in ob.name):continue
         for v in ob.data.vertices:
             p=v.co
             if p.z<envelope[0][0]:continue
-            active=envelope
-            if post and ob.name.startswith('L'):
-                active=[(.54,.49,.60,.43),(.61,.37,.46,.32),(.68,.284,.348,.235),
-                        (.75,.245,.265,.190),(.82,.207,.193,.155),
-                        (.89,.174,.138,.124),(.946,.150,.112,.107)]
-            w,front,back=smooth_rows(active,p.z)
+            w,front,back=smooth_rows(envelope,p.z)
             delta=V((p.x-center.x,p.y-center.y,0))
             dist=delta.length
             if not dist:continue
@@ -132,34 +123,6 @@ def fit_under_armour(post=False):
                 p.x=center.x+delta.x*fitted/dist
                 p.y=center.y+delta.y*fitted/dist
         ob.data.update()
-        if post and ob.name.startswith('R') and 'gathered work trousers' in ob.name:
-            import numpy as np
-            xyz=np.array([v.co[:] for v in ob.data.vertices],dtype=np.float64)
-            weight=np.clip((xyz[:,2]-.565)/.045,0,1)*np.clip((.858-xyz[:,2])/.050,0,1)
-            weight*=np.clip((xyz[:,1]-.015)/.050,0,1)
-            a=np.array([e.vertices[0] for e in ob.data.edges]);b=np.array([e.vertices[1] for e in ob.data.edges])
-            count=np.bincount(np.concatenate([a,b]),minlength=len(xyz))[:,None]
-            for iteration in range(26):
-                sums=np.zeros_like(xyz)
-                np.add.at(sums,a,xyz[b]);np.add.at(sums,b,xyz[a])
-                xyz+=(sums/count-xyz)*(.52*weight[:,None])
-            ob.data.vertices.foreach_set('co',xyz.astype(np.float32).ravel())
-            ob.data.update()
-    if post:
-        from mathutils.bvhtree import BVHTree
-        bpy.context.view_layer.update()
-        graph=bpy.context.evaluated_depsgraph_get()
-        for tag in ('L','R'):
-            cloth=bpy.data.objects[tag+' | gathered work trousers']
-            seam=bpy.data.objects[tag+' | trouser seam']
-            tree=BVHTree.FromObject(cloth,graph)
-            for i in range(0,len(seam.data.vertices),5):
-                ring=[seam.data.vertices[i+j] for j in range(5)]
-                center=sum((v.co for v in ring),V())/5
-                point,normal,index,distance=tree.find_nearest(center)
-                shift=point+normal*.00025-center
-                for v in ring:v.co+=shift
-            seam.data.update()
 
 
 def settle_from_cache():
@@ -182,16 +145,6 @@ def settle_from_cache():
             q=np.clip((xyz[:,2]-(knee-.005))/.092,0,1)
             weight=(q*q*(3-2*q))[:,None]
             settled=xyz+(stored[tag]-xyz)*weight
-            delta=settled-xyz
-            seam=bpy.data.objects.get(tag+' | trouser seam')
-            if seam:
-                fraction=((1.62 if tag=='L' else -1.62)%tau)/tau*96
-                column=int(fraction);weight=fraction-column
-                for i,v in enumerate(seam.data.vertices):
-                    row=i//5+4
-                    change=delta[row*96+column]*(1-weight)+delta[row*96+(column+1)%96]*weight
-                    v.co+=V(change)
-                seam.data.update()
             ob.data.vertices.foreach_set('co',settled.ravel())
             ob.data.update()
             ob['drape']='gravity settled, static bake'

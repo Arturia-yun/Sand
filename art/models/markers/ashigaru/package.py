@@ -75,7 +75,7 @@ def reduce_for_map(parts):
     bpy.context.view_layer.update()
 
 def export(parts,path,lite=False):
-    asset={'asset':{'version':'2.0','generator':'Sand / Ashigaru 04'},'scene':0,'scenes':[{'nodes':list(range(len(parts)))}],
+    asset={'asset':{'version':'2.0','generator':'Sand / Ashigaru 05'},'scene':0,'scenes':[{'nodes':list(range(len(parts)))}],
            'nodes':[],'meshes':[],'accessors':[],'bufferViews':[],'materials':[],'buffers':[]}
     for title,rough,metal in FINISHES:
         asset['materials'].append({'name':title,'doubleSided':True,'pbrMetallicRoughness':{'metallicFactor':metal,'roughnessFactor':rough}})

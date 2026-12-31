@@ -132,47 +132,6 @@ def settle_from_cache():
             blend=np.clip((xyz[:,2]-.490)/.075,0,1)
             blend=blend*blend*(3-2*blend)
             delta*=blend[:,None]
-            seam=bpy.data.objects.get(tag+' | trouser seam')
-            if seam:
-                fraction=((1.62 if tag=='L' else -1.62)%tau)/tau*96
-                column=int(fraction);weight=fraction-column
-                for i,v in enumerate(seam.data.vertices):
-                    row=i//5+4
-                    change=delta[row*96+column]*(1-weight)+delta[row*96+(column+1)%96]*weight
-                    v.co+=V(change)
-                seam.data.update()
             ob.data.vertices.foreach_set('co',(xyz+delta).ravel())
             ob.data.update()
             ob['drape']='gravity settled, static bake'
-
-
-def finish_fit():
-    """Tuck the hem and give the settled cloth a soft clearance under the skirt."""
-    for ob in objects:
-        if not ('gathered work trousers' in ob.name or 'trouser seam' in ob.name):continue
-        side=1 if ob.name.startswith('L') else -1
-        ankle=V((.319,.019,.143) if side==1 else (-.305,.035,.143))
-        knee=V((.235,-.034,.500) if side==1 else (-.221,-.014,.503))
-        envelope=[(.60,.40,.33,.31),(.65,.315,.231,.225),
-                  (.68,.270,.186,.202),(.75,.231,.157,.163),
-                  (.82,.201,.140,.138),(.89,.170,.117,.114),(.957,.148,.105,.102)]
-        for vertex in ob.data.vertices:
-            p=vertex.co
-            # The bound opening continues inside the linen and shin backing.
-            if p.z<knee.z-.044:
-                t=(p.z-ankle.z)/(knee.z-ankle.z);center=ankle.lerp(knee,t)
-                d=V((p.x-center.x,p.y-center.y,0));r=d.length
-                q=max(0,min(1,(p.z-(knee.z-.069))/.025))
-                q=q*q*(3-2*q);limit=.030+.039*q
-                if r>limit:
-                    p.x=center.x+d.x*limit/r;p.y=center.y+d.y*limit/r
-            if p.z<.60:continue
-            w,front,back=smooth_rows(envelope,p.z)
-            d=V((p.x,p.y+.004,0));r=d.length
-            if not r:continue
-            depth=front if d.y<0 else back
-            limit=r/sqrt((d.x/w)**2+(d.y/depth)**2)
-            k=.014;t=max(0,min(1,.5+.5*(limit-r)/k))
-            fitted=limit*(1-t)+r*t-k*t*(1-t)
-            if fitted<r:p.x=d.x*fitted/r;p.y=-.004+d.y*fitted/r
-        ob.data.update()

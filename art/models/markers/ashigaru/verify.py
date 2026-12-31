@@ -23,7 +23,7 @@ from pose import D, FRONT, LEAD, REAR, TRAIL
 if not bpy.app.background:
     raise RuntimeError('Run this audit in a fresh Blender --background process.')
 
-report = {'revision': 4, 'grips': {}, 'trousers': {}, 'models': {}}
+report = {'revision': 5, 'grips': {}, 'trousers': {}, 'models': {}}
 bpy.ops.wm.open_mainfile(filepath=str(HERE / 'ashigaru.blend'))
 bpy.context.view_layer.update()
 graph = bpy.context.evaluated_depsgraph_get()

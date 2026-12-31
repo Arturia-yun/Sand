@@ -4,31 +4,8 @@ from fittings import grip
 
 LS=V((.178,-.040,1.355)); LE=V((.449,-.121,1.382)); LW=GRIP-F*.076-R*.025-U*.027
 RS=V((-.178,.004,1.355)); RE=V((-.444,-.121,1.474)); RW=NOCK-F*.107+R*.014-U*.024
-CHIN=V((-.002,-.074,1.431))
+CHIN=V((.009,-.057,1.431))
 HEAD=Matrix.Translation(CHIN) @ Matrix.Rotation(radians(73),4,'Z') @ Matrix.Rotation(radians(1.4),4,'X')
-
-def neck():
-    # The upper section follows the skull, while the concealed base remains
-    # centred in the kosode. The occipital join ends inside the portrait mesh.
-    rows=[]
-    sections=[(1.348,0,-.020,.061,.049,0),
-              (1.373,-.003,-.026,.055,.046,.17),
-              (1.399,-.009,-.036,.048,.043,.40),
-              (1.423,-.015,-.046,.044,.041,.65),
-              (1.447,-.021,-.054,.043,.040,.83),
-              (1.471,-.026,-.061,.043,.039,.96),
-              (1.491,-.029,-.065,.044,.039,1),
-              (1.510,-.030,-.066,.041,.035,1)]
-    for z,x,y,w,d,turn in sections:
-        a=radians(73)*turn;ring=[]
-        for i in range(64):
-            q=tau*i/64
-            # Shallow paired sternocleidomastoid planes, no separate cords.
-            hollow=.0014*exp(-((z-1.439)/.044)**2)*cos(2*q+.30)
-            xx=(w+hollow)*sin(q);yy=-(d+hollow)*cos(q)
-            ring.append((x+xx*cos(a)-yy*sin(a),y+xx*sin(a)+yy*cos(a),z))
-        rows.append(ring)
-    surface('Neck | turned',rows,'skin',caps=True,sub=2)
 
 def arms():
     for s,S,E,W in [(1,LS,LE,LW),(-1,RS,RE,RW)]:

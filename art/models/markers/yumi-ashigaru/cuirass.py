@@ -25,18 +25,27 @@ def build():
             (1.279,.167,.111),(1.32,.186,.099),(1.351,.182,.093),
             (1.372,.159,.082),(1.39,.126,.074),(1.403,.078,.068),(1.407,.064,.065)]
     surface('Kosode | quilted core', [ring(*p) for p in body], 'cloth', caps=True, sub=1)
-    for side in (-1,1):
-        # Left lapel crosses over the right.
-        collar = [(0,.054,1.402),(.044,.038,1.4),(.068,-.002,1.397),
-                  (.068,-.044,1.39),(.054,-.079,1.379),(.023,-.097,1.357),
-                  (-.009,-.105,1.335),(-.046,-.109,1.308),(-.065,-.099,1.293)]
-        def eri(v):
-            return spline([frame((x-.008*v)*side, y+.003*v-.004*side*(j/8), z+.017*v)
-                           for j,(x,y,z) in enumerate(collar)],4)
-        band('Eri | crossed collar', [eri(k) for k in (-1,0,1)],
-             'silk' if side>0 else 'twill',.006,.0014)
-        tube('Eri | piping', eri(.96), .0025, 'linen', 7)
-        tube('Eri | piping', eri(-.94), .0022, 'clothDark', 7)
+    # One folded band from the lower lapel around the nape to the upper lapel.
+    # Use a continuous tangent at the back of the neck and tuck both ends in.
+    collar = [(0,.051,1.415),(.033,.042,1.413),(.055,.022,1.409),
+              (.068,-.010,1.403),(.066,-.049,1.392),(.054,-.079,1.379),
+              (.023,-.097,1.357),(-.009,-.105,1.335),
+              (-.046,-.109,1.308),(-.065,-.099,1.293)]
+    def eri(v):
+        path=[]
+        for j in range(1-len(collar),len(collar)):
+            side = 1 if j>=0 else -1
+            n = abs(j)
+            x,y,z = collar[n]
+            f=min(1,n/5)
+            roll=.0013*(1-v*v)
+            dx=(roll-.008*v)*min(1,n/3)
+            dy=(-.008+.011*f)*v-.004*side*f*(n/9)
+            path.append(frame((x+dx)*side, y+dy+roll*(1-2*f), z+(.019-.002*f)*v))
+        return spline(path,5)
+    band('Eri | crossed collar', [eri(k) for k in (-1,-.7,0,.7,1)], 'twill',.006,.0014)
+    tube('Eri | piping', eri(.96), .0025, 'linen', 7)
+    tube('Eri | piping', eri(-.94), .0022, 'clothDark', 7)
 
     # Each side of the yokohagi dō has six overlapping, cambered lames.
     # There is a slight hollow above the obi, with broadening over the ribs.

@@ -71,8 +71,9 @@ def build():
     angles=[i*.022 for i in range(-36,37)]
     rim=[.83,.88,.94,1.01,1.09,1.18,1.28,1.38,1.48,pi/2]
     angles=[-t for t in reversed(rim)]+angles+rim+[pi*(.5+i/24) for i in range(1,24)]
-    patch('Portrait • facial planes',[[cranial_point(t,z,0,sec) for t in angles]
-          for z in zs for sec in [interp(outline,z)]],'skin',False,True,True)
+    from neckline import join_neck
+    join_neck([[cranial_point(t,z,0,sec) for t in angles]
+               for z in zs for sec in [interp(outline,z)]], zs, angles)
 
     def eye(s):
         # Eyeball rotates ten degrees toward +X. Pupil offset is shared across eyes.

@@ -1,5 +1,5 @@
 {
-  "revision": 4,
+  "revision": 5,
   "grips": {
     "L": {
       "components": 377,
@@ -40,17 +40,17 @@
   "models": {
     "ashigaru": {
       "triangles": 894150,
-      "bytes": 19556484,
+      "bytes": 19556480,
       "reimported": true
     },
     "ashigaru-map": {
-      "triangles": 22819,
-      "bytes": 430128,
+      "triangles": 22820,
+      "bytes": 430016,
       "reimported": true
     }
   },
   "master": {
-    "bytes": 5618808,
+    "bytes": 5611380,
     "meshes": 1698
   },
   "status": "passed"

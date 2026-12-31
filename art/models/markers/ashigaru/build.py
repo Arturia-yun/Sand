@@ -7,6 +7,7 @@ HERE=Path(__file__).resolve().parent
 ROOT=HERE.parents[3]
 sys.dont_write_bytecode=True
 sys.path.insert(0,str(HERE))
+sys.path.insert(1,str(HERE.parent))
 bpy.ops.wm.read_factory_settings(use_empty=True)
 from kit import *
 import kit, body, portrait, legs, hands, equipment, weapons, pose, kote
@@ -58,7 +59,8 @@ import trousers
 trousers.fit_under_armour()
 if 'settle' not in opts:
     trousers.settle_from_cache()
-    trousers.fit_under_armour(post=True)
+    from fitted_hakama import tailor
+    tailor('yari')
 group('04 · Kosode & kote',person); kote.build()
 group('05 · Grip',person); hands.build()
 group('06 · Portrait',person)

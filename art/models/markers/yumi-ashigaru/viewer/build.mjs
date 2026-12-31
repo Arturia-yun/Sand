@@ -21,7 +21,7 @@ function embed(source) {
   for (const { uri } of [...manifest.buffers, ...(manifest.images || [])]) {
     if (uri && !uri.startsWith('data:')) throw new Error('Input GLB must be self-contained in ' + source);
   }
-  return glb.toString('base64');
+  return glb.toString('base64').match(/.{1,32}/g).join(String.fromCharCode(10));
 }
 const full = embed(process.argv[2] || join(assets, 'yumi-ashigaru.glb'));
 const map = embed(process.argv[3] || join(assets, 'yumi-ashigaru-map.glb'));
